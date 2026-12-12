@@ -1,0 +1,408 @@
+{
+  "basins": {
+    "ZL": {
+      "vocabulary": 0.65,
+      "length": 0.6,
+      "assignments": 60,
+      "tail_count": 29,
+      "f82r": {
+        "lines_per_window": 8,
+        "upper_words": 66,
+        "lower_words": 69,
+        "upper": -0.054035,
+        "lower": -0.093102,
+        "change": -0.039067
+      },
+      "f82v": {
+        "lines_per_window": 8,
+        "upper_words": 78,
+        "lower_words": 67,
+        "upper": -0.029772,
+        "lower": -0.059512,
+        "change": -0.02974
+      }
+    },
+    "IT": {
+      "vocabulary": 0.85,
+      "length": 0.6,
+      "assignments": 60,
+      "tail_count": 23,
+      "f82r": {
+        "lines_per_window": 8,
+        "upper_words": 65,
+        "lower_words": 69,
+        "upper": -0.056366,
+        "lower": -0.106906,
+        "change": -0.05054
+      },
+      "f82v": {
+        "lines_per_window": 8,
+        "upper_words": 79,
+        "lower_words": 65,
+        "upper": -0.012971,
+        "lower": -0.027114,
+        "change": -0.014143
+      }
+    },
+    "V13": {
+      "vocabulary": 0.45,
+      "length": 0.65,
+      "assignments": 60,
+      "tail_count": 54,
+      "f82r": {
+        "lines_per_window": 8,
+        "upper_words": 65,
+        "lower_words": 70,
+        "upper": 0.021773,
+        "lower": 0.069361,
+        "change": 0.047588
+      },
+      "f82v": {
+        "lines_per_window": 8,
+        "upper_words": 78,
+        "lower_words": 66,
+        "upper": -0.021005,
+        "lower": -0.019109,
+        "change": 0.001896
+      }
+    },
+    "V12-20261202": {
+      "vocabulary": 0.75,
+      "length": 0.65,
+      "assignments": 60,
+      "tail_count": 27,
+      "f82r": {
+        "lines_per_window": 8,
+        "upper_words": 71,
+        "lower_words": 69,
+        "upper": -0.055725,
+        "lower": -0.035299,
+        "change": 0.020426
+      },
+      "f82v": {
+        "lines_per_window": 8,
+        "upper_words": 78,
+        "lower_words": 62,
+        "upper": -0.139755,
+        "lower": 0.029305,
+        "change": 0.16906
+      }
+    },
+    "V12-20261203": {
+      "vocabulary": 0.7,
+      "length": 0.65,
+      "assignments": 60,
+      "tail_count": 29,
+      "f82r": {
+        "lines_per_window": 8,
+        "upper_words": 69,
+        "lower_words": 66,
+        "upper": -0.142107,
+        "lower": -0.030722,
+        "change": 0.111385
+      },
+      "f82v": {
+        "lines_per_window": 8,
+        "upper_words": 80,
+        "lower_words": 68,
+        "upper": -0.151246,
+        "lower": -0.17752,
+        "change": -0.026274
+      }
+    },
+    "V12-20261204": {
+      "vocabulary": 0.15,
+      "length": 0.65,
+      "assignments": 60,
+      "tail_count": 57,
+      "f82r": {
+        "lines_per_window": 8,
+        "upper_words": 61,
+        "lower_words": 67,
+        "upper": -0.026094,
+        "lower": 0.008176,
+        "change": 0.03427
+      },
+      "f82v": {
+        "lines_per_window": 8,
+        "upper_words": 79,
+        "lower_words": 64,
+        "upper": 0.103998,
+        "lower": 0.013202,
+        "change": -0.090796
+      }
+    },
+    "V12-20261205": {
+      "vocabulary": 0.4,
+      "length": 0.6,
+      "assignments": 60,
+      "tail_count": 41,
+      "f82r": {
+        "lines_per_window": 8,
+        "upper_words": 61,
+        "lower_words": 63,
+        "upper": -0.008703,
+        "lower": -0.10993,
+        "change": -0.101227
+      },
+      "f82v": {
+        "lines_per_window": 8,
+        "upper_words": 84,
+        "lower_words": 63,
+        "upper": 0.014372,
+        "lower": -0.090277,
+        "change": -0.104649
+      }
+    },
+    "V12-20261206": {
+      "vocabulary": 0.4,
+      "length": 0.65,
+      "assignments": 60,
+      "tail_count": 48,
+      "f82r": {
+        "lines_per_window": 8,
+        "upper_words": 67,
+        "lower_words": 69,
+        "upper": 0.009724,
+        "lower": 0.011023,
+        "change": 0.0013
+      },
+      "f82v": {
+        "lines_per_window": 8,
+        "upper_words": 79,
+        "lower_words": 71,
+        "upper": -0.050067,
+        "lower": -0.117139,
+        "change": -0.067072
+      }
+    }
+  },
+  "rings": {
+    "whole_file_counts_ZL_IT": {
+      "aiin": [
+        504,
+        469
+      ],
+      "al": [
+        261,
+        260
+      ],
+      "cheol": [
+        170,
+        172
+      ],
+      "okeodaly": [
+        2,
+        2
+      ],
+      "oteey": [
+        145,
+        140
+      ]
+    },
+    "consensus": {
+      "both_signs": {
+        "possible": 45,
+        "at_least": 22
+      },
+      "Taurus": {
+        "common": 5,
+        "union": 52,
+        "at_least": 1,
+        "adjacent_at_least": 1
+      },
+      "Aries": {
+        "common": 1,
+        "union": 44,
+        "at_least": 54,
+        "adjacent_at_least": 11
+      }
+    },
+    "without_candidate": {
+      "both_signs": {
+        "possible": 45,
+        "at_least": 26
+      },
+      "Taurus": {
+        "common": 4,
+        "union": 51,
+        "at_least": 11,
+        "adjacent_at_least": 3
+      },
+      "Aries": {
+        "common": 1,
+        "union": 44,
+        "at_least": 54,
+        "adjacent_at_least": 11
+      }
+    },
+    "ZL": {
+      "both_signs": {
+        "possible": 45,
+        "at_least": 5
+      },
+      "Taurus": {
+        "common": 5,
+        "union": 63,
+        "at_least": 5,
+        "adjacent_at_least": 2
+      },
+      "Aries": {
+        "common": 4,
+        "union": 63,
+        "at_least": 18,
+        "adjacent_at_least": 4
+      }
+    },
+    "IT": {
+      "both_signs": {
+        "possible": 45,
+        "at_least": 13
+      },
+      "Taurus": {
+        "common": 7,
+        "union": 63,
+        "at_least": 1,
+        "adjacent_at_least": 1
+      },
+      "Aries": {
+        "common": 1,
+        "union": 62,
+        "at_least": 55,
+        "adjacent_at_least": 10
+      }
+    },
+    "V13": {
+      "both_signs": {
+        "possible": 45,
+        "at_least": 16
+      },
+      "Taurus": {
+        "common": 6,
+        "union": 61,
+        "at_least": 36,
+        "adjacent_at_least": 6
+      },
+      "Aries": {
+        "common": 7,
+        "union": 62,
+        "at_least": 24,
+        "adjacent_at_least": 4
+      }
+    },
+    "V12-20261202": {
+      "both_signs": {
+        "possible": 45,
+        "at_least": 23
+      },
+      "Taurus": {
+        "common": 3,
+        "union": 71,
+        "at_least": 40,
+        "adjacent_at_least": 8
+      },
+      "Aries": {
+        "common": 4,
+        "union": 67,
+        "at_least": 19,
+        "adjacent_at_least": 5
+      }
+    },
+    "V12-20261203": {
+      "both_signs": {
+        "possible": 45,
+        "at_least": 12
+      },
+      "Taurus": {
+        "common": 6,
+        "union": 68,
+        "at_least": 2,
+        "adjacent_at_least": 1
+      },
+      "Aries": {
+        "common": 2,
+        "union": 68,
+        "at_least": 57,
+        "adjacent_at_least": 9
+      }
+    },
+    "V12-20261204": {
+      "both_signs": {
+        "possible": 45,
+        "at_least": 10
+      },
+      "Taurus": {
+        "common": 9,
+        "union": 66,
+        "at_least": 3,
+        "adjacent_at_least": 1
+      },
+      "Aries": {
+        "common": 1,
+        "union": 68,
+        "at_least": 66,
+        "adjacent_at_least": 11
+      }
+    },
+    "V12-20261205": {
+      "both_signs": {
+        "possible": 45,
+        "at_least": 38
+      },
+      "Taurus": {
+        "common": 3,
+        "union": 71,
+        "at_least": 49,
+        "adjacent_at_least": 7
+      },
+      "Aries": {
+        "common": 2,
+        "union": 69,
+        "at_least": 60,
+        "adjacent_at_least": 10
+      }
+    },
+    "V12-20261206": {
+      "both_signs": {
+        "possible": 45,
+        "at_least": 23
+      },
+      "Taurus": {
+        "common": 1,
+        "union": 65,
+        "at_least": 59,
+        "adjacent_at_least": 9
+      },
+      "Aries": {
+        "common": 3,
+        "union": 62,
+        "at_least": 31,
+        "adjacent_at_least": 3
+      }
+    }
+  },
+  "plants": {
+    "ZL": {
+      "sheets": [
+        "O2",
+        "S1",
+        "S2"
+      ],
+      "paragraph_hits": {
+        "koldarod": 0,
+        "odalydary": 0
+      }
+    },
+    "IT": {
+      "sheets": [
+        "O2",
+        "S1",
+        "S2"
+      ],
+      "paragraph_hits": {
+        "koldarod": 0,
+        "odalydary": 0
+      }
+    }
+  }
+}

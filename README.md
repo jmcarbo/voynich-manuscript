@@ -17,6 +17,9 @@ encodings are allowed, exactly the same visible texts can arise with or
 without a recoverable natural-language message. This logical limit supplies
 no historical evidence for a particular encoding. The study is exploratory.
 
+A separate [illustrated study of text and image](grounding.md) tests two links
+between words and drawings and proposes a blind test with plant specimens.
+
 ## Reproduce the study
 
 Use Python 3.14 and Make. The reference environment used CPython 3.14.6
