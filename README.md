@@ -17,8 +17,25 @@ encodings are allowed, exactly the same visible texts can arise with or
 without a recoverable natural-language message. This logical limit supplies
 no historical evidence for a particular encoding. The study is exploratory.
 
-A separate [illustrated study of text and image](grounding.md) tests two links
-between words and drawings and proposes a blind test with plant specimens.
+## Can pictures identify words in the Voynich manuscript?
+
+[Read the separate seven-page article](visual/article.pdf) · [LaTeX source](visual/article.tex) · [Pilot study](grounding.md)
+
+A hook-shaped root appears on f18v and f102r2. Could the writing beside one
+lead us to the other? Across eight proposed picture pairs, **no label shared
+a complete word with any of the eight target passages** in either reading.
+The article proves why rearranging those pictures cannot rescue this specific
+rule. It also examines a rare word on both bull panels and tests a spatial
+prediction on f82. These findings leave the broader question of meaning open.
+
+After setting up Python as below, run `make verify-visual` to test the
+[plant search](retrieval.py), write every label's candidate pages and both
+matrices to `build/retrieval.json`, and compare the numerical replay to
+[the pilot results](grounding-results.json). The [proof checks](tests/test_visual_article.py)
+exercise finite examples. General proofs are in the article. Run `make visual`
+with TeX Live to verify and cache [six Yale image regions](visual/plates.py),
+generate the four tables and typeset the second paper. The first paper
+has its own independent build.
 
 ## Reproduce the study
 

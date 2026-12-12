@@ -1,0 +1,229 @@
+\pdftrailerid{}
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{newtxtext,newtxmath}
+\usepackage[scale=.93]{sourcesans}
+\usepackage{microtype,booktabs,xcolor,graphicx,fancyhdr,titlesec,enumitem}
+\definecolor{ink}{HTML}{183348}
+\definecolor{teal}{HTML}{006862}
+\definecolor{rust}{HTML}{943F22}
+\usepackage[colorlinks,urlcolor=teal,linkcolor=teal,citecolor=teal,
+pdftitle={Can pictures identify words in the Voynich manuscript?}]{hyperref}
+\input{build/visual-tables.tex}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{teal}\bfseries BEINECKE MS 408}
+\fancyhead[R]{\sffamily\small\color{ink}Text and image \quad / \quad 12 December 2026}
+\fancyfoot[L]{\sffamily\small\color{ink}Working paper \enspace$\cdot$\enspace Exploratory study}
+\fancyfoot[R]{\sffamily\bfseries\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\titleformat{\section}{\sffamily\Large\bfseries\color{ink}}{\thesection}{.6em}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{teal}}{}{0em}{}
+\titlespacing*{\section}{0pt}{11pt}{5pt}
+\titlespacing*{\subsection}{0pt}{9pt}{3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\renewcommand{\arraystretch}{1.12}
+\newcommand{\eva}[1]{\texttt{#1}}
+\newcommand{\prop}[2]{\textbf{\color{teal}Proposition #1.} \emph{#2}}
+\newcommand{\capline}[2]{\par{\small\sffamily\textbf{\color{teal}#1.} #2\par}}
+\newenvironment{gridtable}[1]{\par\begingroup\centering\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#1@{}}\toprule}{\bottomrule\end{tabular*}\par\endgroup}
+\newcommand{\iiif}[2]{\href{https://collections.library.yale.edu/iiif/2/#1/default.jpg}{#2}}
+\graphicspath{{build/plates/}}
+\raggedbottom
+\begin{document}
+{\sffamily\bfseries\color{ink}\fontsize{25}{28}\selectfont
+Can pictures identify words\\in the Voynich manuscript?\par}
+{\sffamily\large\color{teal}Exact retrieval, competing readings and the design of a blind test\par}
+
+\subsection*{Abstract}
+Can a reader use the writing beside a pictured root to find the page showing the whole plant? We compared plant-fragment labels with the prose of 128 herbal pages in two transcriptions of Beinecke MS 408. Of 187 label records readable in both, 70 shared at least one candidate page across transcriptions. Only eight returned the same unique page in each transcription. For eight proposed visual correspondences, no label shared a word with any of the eight passages in either transcription. We prove that rearranging these pairs cannot rescue an exact-word explanation. A rare word on both bull panels illustrates a different limit. The pictures and month annotations make identical predictions there. A further test of prose near shared basins failed on both sides of one leaf. These results restrict specific ways of linking writing to images. We derive conditions under which a blind comparison could distinguish competing readings.
+
+\section{A repeated drawing as a test}
+A long root bends back underneath itself. A row of short spikes rises from its upper edge. The two drawings below share these features, down to the wavy projections near the bend. One drawing has four short spikes and the other has three. The resemblance offers a test without requiring a species identification.
+
+\begin{center}
+\iiif{1006109/830,2480,1780,1180/!1000,1000/0}{\includegraphics[height=48mm]{1006109-0.jpg}}\hspace{3mm}%
+\iiif{1006251/5220,2470,1610,980/!1000,1000/0}{\includegraphics[height=48mm]{1006251-0.jpg}}
+\end{center}
+\capline{Figure 1}{A detail of the plant on f18v (left) and specimen 212 on f102r2 (right). The short inscription above the smaller root reads \eva{koldarod} in both editions. Images at different scales. All photographs are details of Yale, Beinecke Library, MS 408 \cite{yale}. Click each image for its source.}
+
+Montemurro and Zanette found the strongest link in their section-level vocabulary analysis between the herbal and pharmacological sections \cite{mont}. Such a link could arise from shared conventions of writing. A more specific claim predicts a relationship between a particular specimen and a particular passage. We test the simplest version first. If the short inscription supplies a name repeated intact in the corresponding herbal prose, the two locations must share a word. We then ask what evidence could discriminate two readings even when a word does recur.
+
+\subsection*{Three levels of inference}
+A resemblance can suggest which two drawings to compare. Retrieving the correct drawing from text alone would establish a stronger association. A translation would go further still. The same inscription might identify a plant, one of its parts or a preparation made from it. Each step needs evidence that separates those possibilities.
+
+\newpage
+\section{Which labels could retrieve a herbal page?}
+\subsection*{Material and unit of analysis}
+We used the Zandbergen--Landini (ZL3b-n) and Takahashi (IT2a-n) transcriptions \cite{editions,format}. Both describe the same object. Agreement measures robustness to editorial choices. It cannot provide an independent manuscript.
+
+We took every record marked \eva{Lf}, a label associated with a plant fragment. A record is a line of transcription. For example, f99r.6 and f99r.7 both refer to specimen 72. We therefore count records and make no assumption of one label per plant. Of 194 records in ZL and 195 in IT, five in each yielded no retained token. The target set consists of page identifiers with illustration code \eva{H} and a nonempty paragraph record (type \eva{P}). There were 129 herbal headers in each file. Excluding f65r, which lacks paragraph text, leaves the same 128 targets. Separate foldout panels retain their identifiers.
+
+The reader removes editorial markup, uses the first listed alternative, discards grouping braces and splits at spaces, dots, commas and marked gaps. It lowercases tokens, strips outer punctuation and retains only alphabetic strings from a to z. We used every surviving token, even on a partly illegible line. These are operational words in a transcription. Their boundaries and their correspondence to units of meaning remain open.
+
+\subsection*{A deliberately permissive rule}
+For edition $e$, write $L_e(i)$ for the set of words in label record $i$ and $P_e(p)$ for those in the prose of page $p$. Give a label credit for \emph{any} shared token, however frequent. Define its candidate pages by
+\[
+  C_e(i)=\{p:L_e(i)\cap P_e(p)\ne\varnothing\},\qquad
+  C(i)=C_{\rm ZL}(i)\cap C_{\rm IT}(i).
+\]
+We align nonempty records by page and locus number. The same candidate page may qualify through different words in the two editions. Requiring the same normalized label sequence in both gives a sensitivity analysis.
+
+\capline{Table 1}{Candidate pages per label record. The final row restricts the common-target calculation to identical label sequences. Rows overlap.}
+\begin{gridtable}{lrrrr}
+Rule & Records & No page & One page & Several pages\\\midrule
+\Coverage
+\end{gridtable}
+
+\prop{1}{At most 70 of the 187 jointly readable records can be assigned a page supported by exact word overlap in both readings. This bound is attained if targets may be reused and no visual constraints are imposed.}
+\begin{proof}
+For any proposed assignment $g$, the number of supported records satisfies
+\[
+  \sum_i \mathbf{1}\{g(i)\in C(i)\}\leq\sum_i \mathbf{1}\{C(i)\ne\varnothing\}=15+55.
+\]
+Choose one member of each nonempty set and assign any page to the other records. This attains the bound.
+\end{proof}
+A single common page can arise even when each edition supplies several candidates. Only eight records had the same singleton in each edition. The remaining seven singleton intersections involved at least one larger candidate set. Even the eight reduce to seven spellings, since \eva{otaly} at f88r.6 and f99v.6 points to f94r twice. The upper bound is therefore a limit on the coverage of an exact-word search. Its accuracy remains unknown until someone checks the visual correspondence independently.
+
+\newpage
+\section{Testing eight proposed visual correspondences}
+We retained the five primary and three reserve comparisons from the project's earlier spelling substitution study. They form a subset of the illustrated inventory. The catalogue proposes several of these resemblances \cite{plants}. All eight are hypotheses. The last three are especially tentative. Specimen 83 shares a tapering coil with the left plant on f43v, 131 shares a jointed lateral extension with f3v, and 133 has inward-curving blades like those on f13v. Differences in crowns, colors or foliage weaken these matches. We use them as a retrospective case series.
+
+\capline{Table 2}{Label records and proposed plant pages. Numbers are modern inventory identifiers. The last two columns count pages containing a label word anywhere in the 128-page search. No row retrieves its proposed target.}
+\begin{gridtable}{rlllrr}
+Specimen & Record & Target & Label (ZL / IT if different) & ZL & IT\\\midrule
+\Anchors
+\end{gridtable}
+
+The two lower specimens 212 and 213 on f102r2 have proposed counterparts on f18v and f23r. These pages lie side by side on one face of the unfolded sheet \cite{sheet}. Thus the preserved order supplies one paired observation. Five of the eight labels, including both of these, have no match in any herbal prose. Three labels retrieve at least one of the 128 pages. For example, \eva{choky} occurs on about twenty pages, yet none is f43v. The word \eva{opchor} appears on f13r in both readings. The proposed picture is on the other side, f13v. Counting leaves instead of faces after seeing this result would change the question.
+
+\subsection*{Could the captions have been assigned to the wrong plants?}
+Number the rows and targets of Table 2 in the order shown. Form a binary matrix $M^e$ with $M^e_{ij}=1$ if target $j$ belongs to the candidate set of label $i$. Enumerating all $8\times8$ entries gives
+\[
+  \sum_{i,j} M^{\rm ZL}_{ij}=0,\qquad \sum_{i,j} M^{\rm IT}_{ij}=0 .
+\]
+This check searches the entire prose of each target. It makes no assumption that a name begins a paragraph. For specimen 54 the writing lies between neighboring drawings. Substituting the adjacent record f89v2.5, \eva{sheol}, for f89v2.6 leaves both matrix sums zero despite 16 ZL and 14 IT hits elsewhere.
+
+\prop{2}{For these inputs, every reassignment of the eight labels among the eight targets has zero exact matches. The result also holds for every subset and every stricter rule that requires at least one shared word.}
+\begin{proof}
+All entries are nonnegative, so a zero total forces each entry to be zero. Every assignment selects entries of this matrix. Removing rows or columns cannot add a one. Any binary rule requiring word overlap is bounded entrywise by $M^e$ and must also vanish.
+\end{proof}
+
+All $8!=40{,}320$ permutations therefore tie. The failure rules out unchanged word repetition for these proposed pairs under the stated transcription rules. It gives no evidence that the proposed order is unusually poor relative to other orders. Wrong picture matches, abbreviations, inflection, separate vocabularies for parts and wholes, or a label naming a preparation could each break the test.
+
+\newpage
+\section{A repeated word with two indistinguishable readings}
+The bull on f71v reappears on f72r1. Each panel has fifteen short inscriptions near star-bearing figures and a May annotation in a hand distinct from the main writing \cite{zodiac}. These are the only two of twelve surviving zodiac panels with a bull and the only two annotated for May. In the first circular inscription of each, both ZL and IT read \eva{okeodaly}. Its only two occurrences in each complete file are here.
+
+\begin{center}
+\iiif{1006203/630,1920,530,425/full/143}{\includegraphics[width=.46\linewidth,trim=125bp 293bp 119bp 248bp,clip]{1006203-143.jpg}}\hfill
+\iiif{1006203/3580,510,560,550/full/310}{\includegraphics[width=.46\linewidth,trim=164bp 354bp 100bp 289bp,clip]{1006203-310.jpg}}
+\end{center}
+\capline{Figure 2}{Circular writing on f71v.1 (left) and f72r1.1 (right), rotated for reading. Claston's finer transcription gives \eva{ohco8ae9} and \eva{ohco7ae9} \cite{editions}. The distinct symbols 8 and 7 leave the identity of the two written forms open. Neither word sits on the central animal.}
+
+\subsection*{How exceptional is the recurrence?}
+For each panel we took the first circular record (type \eva{C}) and retained the set of words present there in both editions. For each panel pair we divided the intersection size by the union size. The panels run in manuscript order from f70v2 to f73v, without wraparound. We selected this record and spelling retrospectively.
+
+\capline{Table 3}{Jaccard overlap and numbers of pairs scoring at least as highly, including the pair itself. The removal deletes \eva{okeodaly} everywhere.}
+\begin{gridtable}{lrrr}
+Panel comparison & Overlap & All pairs & Adjacent pairs\\\midrule
+\Rings
+\end{gridtable}
+
+The bulls share one folded sheet. The two rams, f70v1 and f71r, cross a sheet boundary \cite{sheet}. To include both split signs, sum their two overlaps. Of $\binom{11}{2}-10=45$ choices of two disjoint neighboring pairs, 22 score at least as highly, rising to 26 after deletion. These ranks describe selected comparisons. They are unsuitable as significance tests.
+
+\prop{3}{Suppose two proposed readings predict binary occurrence vectors $x,y$ across fixed sites. Assume one rule holds up to $e$ errors, where $e$ is a nonnegative integer. The readings are guaranteed distinguishable exactly when the number of sites where their predictions differ, the Hamming distance $d(x,y)$, exceeds $2e$.}
+\begin{proof}
+A vector within $e$ changes of both would imply $d(x,y)\le 2e$ by the triangle inequality. Conversely, if $d\le 2e$, copy the common sites and divide the $d$ disagreements as evenly as possible between the two predictions. The resulting vector lies within $\lceil d/2\rceil\le e$ of both.
+\end{proof}
+For rules predicting the word exactly on bull panels or exactly on May panels, $d=0$. Even perfect readings cannot choose between them. A decisive test requires independently identified sites where the predictions diverge. To tolerate one error we would need at least three such sites. More copies of the same pairing cannot help.
+
+\newpage
+\section{Does the nearest prose distinguish a shared basin?}
+Both sides of f82 contain separate vessels above a larger shared enclosure \cite{bath}. An earlier screen with different token filtering missed both faces. Table 4 recomputes whole-page scores with the reader in Section 2. We selected this leaf for a follow-up test and fixed the window and direction before scoring it. We predicted that the later prose on each side would resemble shared-basin pages more closely, relative to other pages, than the earlier prose did.
+
+\noindent\begin{minipage}[t]{.29\linewidth}\vspace{0pt}
+\iiif{1006222/full/600,/0}{\includegraphics[width=.96\linewidth]{1006222-0.jpg}}\par\vspace{2pt}
+\iiif{1006223/full/600,/0}{\includegraphics[width=.96\linewidth]{1006223-0.jpg}}
+\capline{Figure 3}{f82r above and f82v below. The last lines are still above the green enclosures. Record order is a proxy for proximity.}
+\end{minipage}\hfill
+\begin{minipage}[t]{.675\linewidth}\vspace{0pt}\setlength{\parskip}{5pt}
+Two earlier sets of ratings of anonymized page images agreed on ten of twenty faces in quire 13 showing at least two people sharing water or an enclosure. They agreed on five negatives. We omitted the five unresolved cases. Holding out both sides of f77 and f82 leaves eight positive and three negative faces. The negatives include text-only f76r and all come from one other sheet.
+
+For a window $w$, let $D(w)$ be its mean cosine similarity to positive pages minus the corresponding mean for negative pages. Each vector counts complete tokens in paragraph records. For $n$ nonempty records, compare the last and first $\lfloor n/4\rfloor$ records, eight at each end here. Success requires $\Delta=D(\mathrm{last})-D(\mathrm{first})>0$ on both sides. Both editions must pass.
+
+\capline{Table 4}{Whole-page balanced accuracy by vocabulary (V) and length (L), sheet reassignments reaching the observed advantage (R), and signed window contrasts.}
+{\setlength{\tabcolsep}{1pt}
+\begin{gridtable}{lrrrrr}
+Text & V & L & R & f82r & f82v\\\midrule
+\Pools
+\end{gridtable}}
+\textbf{All four observed changes were negative.} Two synthetic streams passed on both sides. Five V12 runs sample correlated page effects and local reuse, while V13 combines table entries. The generators use fitted states derived from 177 ZL pages and a layout supplied by the manuscript. Neither takes a plaintext message as input. Their related outputs illustrate a possible false lead. Six runs cannot calibrate a general false-positive rate.
+\end{minipage}
+
+\subsection*{Why whole-page accuracy offers little reassurance}
+For each folded sheet in turn, we withheld all four faces and classified each rated page by the sign of $D$ for its full text. The length rule selects the nearer class mean of $\log(1+\text{word count})$. We averaged the two class accuracies, giving ties half credit. Two of five four-face rating blocks are identical, so there are $5!/2!=60$ distinct placements. In 29 for ZL and 23 for IT, the vocabulary advantage over length equaled or exceeded the observed one. Reassignment moves unresolved faces too. These counts describe the selected material.
+
+The two target faces belong to a single leaf. They cannot establish a general absence of image--text relationships. The observed directions also depend on how records approximate physical space. A stronger test would locate words on the page and specify the relevant region from the image before examining any text.
+
+\newpage
+\section{Designing a test that can distinguish the alternatives}
+The experiments above used familiar images. The following protocol is prospective. Its first purpose is to detect a reproducible relation between a label and a passage. The second is to test a specific reading where two explanations make different predictions.
+
+\subsection*{Separate the answer key from the text}
+Begin with an illustrated book whose words can be read, such as the \emph{Tractatus de herbis} in British Library Egerton MS 747 \cite{egerton}. Where a headword and description can be separated, keep the headword as the query and hide it in the candidate passages. Replace letters consistently by arbitrary symbols. Compare exact overlap with the fraction of the query's distinct three-letter sequences found inside words of a description. Exclude queries shorter than three letters for that comparison. Choose a rule on training material and require successful retrieval on reserved entries against alternatives matched for length and endings. A simple substitution preserves spelling relations. Passing this calibration cannot establish that the Voynich writing preserves them.
+
+Next have two readers independently propose correspondences from unidentified image crops alone. Allow abstention. Exclude previously studied matches, ambiguous caption placements and any sheet already used for tuning. Before revealing the key, fix the candidate groups, spelling rules, score and handling of ties. Give the text analyst only coded passages and captions. Match alternatives for hand, gathering and length wherever possible. Test the identical procedure on shuffled keys and on fitted synthetic texts. Publish all exclusions. If there are no eligible groups, there is no blind result. In particular, Table 2 already uses all three fragment-bearing sheets. Tuning on that table would leave no untouched source sheet. The proof on the next page gives a design calculation for future material.
+
+\subsection*{Separate shared preferences from pair-specific information}
+For $m$ labels and $m$ target pages, let $s_{ij}$ be a fixed text score. A proposed one-to-one pairing $\pi$ has total $T(\pi)=\sum_i s_{i,\pi(i)}$. For two pairs, the comparison reduces to
+\[
+  T(\mathrm{original})-T(\mathrm{swapped})=s_{11}+s_{22}-s_{12}-s_{21}.
+\]
+This construction removes a preference for a caption or a page that helps equally against all its opponents. It also reveals when no assignment can win.
+
+\prop{4}{When all $m!$ permutations are allowed, their totals are equal if and only if $s_{ij}=a_i+b_j$ for some row and column effects.}
+\begin{proof}
+With this form every total is $\sum_i a_i+\sum_j b_j$. Conversely, for $i,j>1$ compare a pairing with $1\mapsto1$, $i\mapsto j$ to the one swapping those two targets. The other rows cancel. Equality gives $s_{ij}=s_{i1}+s_{1j}-s_{11}$. Set $a_i=s_{i1}$ and $b_j=s_{1j}-s_{11}$. These formulas also hold along row and column one.
+\end{proof}
+
+Thus one needs an interaction to rank pairings. A common ending distinctive of a scribal hand could supply one. Physical separation, matched alternatives and synthetic controls remain important even when this test gives a clear winner.
+
+\subsection*{What would a successful test establish?}
+A convincing match would show that the words help locate a related image in the tested material. A name requires further evidence. For example, a plant name should follow the species across depictions of distinct organs. A term for a root should recur across distinct species. With roots alone one cannot test whether the same plant name follows a leaf or flower. Reserve examples where the proposed readings disagree.
+
+\newpage
+\section{How much evidence can three sheets supply?}
+All fragment-label records occur on three folded sheets, 88/89, 99/102 and 100/101 \cite{sheet}. One binary comparison per sheet gives only eight possible keys. Even under independent fair choices, three correct guesses have probability $1/8$. Consider instead one previously unseen query per sheet and four candidate pages for each. This loses the protection against page preferences in Section 6. Ties or disagreement between editions count as failures.
+
+\prop{5}{Condition on the retained candidate sets and frozen predictions. Suppose each sheet has a unique common prediction and its correct answer is marginally uniform over four choices. The sharp upper bound on the chance of three successes is $1/4$. With pairwise independence it is $1/16$. With mutual independence the chance is exactly $1/64$.}
+\begin{proof}
+Number each sheet's options modulo four with the predicted option at zero. Write $X_i$ for the true option. Success on all sheets implies $X_1=0$, so its probability is at most $1/4$. A shared uniform variable $U$ with $(X_1,X_2,X_3)=(U,U,U)$ attains this. With pairwise independence the event implies $X_1=X_2=0$, of probability $1/16$. For independent uniform $U,V$, the triple $(U,V,U+V\bmod 4)$ attains that bound. Any two coordinates determine $U,V$ uniquely, so each pair is uniform. Mutual independence gives $(1/4)^3$ by multiplication.
+\end{proof}
+
+Random display order does not make the correct option uniform conditional on the scores. Nor does using different sheets guarantee independent keys. Four matched queries and four matched targets within one sheet-level comparison would offer $4!=24$ assignments. If each assignment is conditionally equally likely, a unique predicted winner succeeds with probability $1/24$. Even with arbitrary dependence, winning every such comparison implies winning the first. We have yet to establish enough unexamined matches or justify this symmetry.
+
+\section{Discussion}
+A recurrent drawing supplies a question that can be scored before a reader proposes a translation. The plant test bounds how often an unchanged word could supply the link. The bull panels show why even an unusually specific recurrence can leave two interpretations tied. The basin comparison shows how a spatial prediction can fail on the manuscript and succeed on text generated from page structure. None of these findings determines whether the manuscript encodes natural language.
+
+\subsection*{Data and reproducibility}
+The local companion files include the record rules, fixed ratings (\eva{LABELS} in \eva{grounding.py}), generator inputs and tests. Run \eva{make verify-visual} for the page sets and pilot scores, then \eva{make visual} for this article. This exploratory draft has not undergone journal review.
+
+\begingroup\small
+\renewcommand{\refname}{Sources}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\bibitem{yale} Yale University, Beinecke Rare Book and Manuscript Library. \href{https://collections.library.yale.edu/catalog/2002046}{Voynich manuscript, MS 408}. Digital facsimile.
+\bibitem{mont} M. A. Montemurro and D. H. Zanette. \href{https://doi.org/10.1371/journal.pone.0066344}{Keywords and co-occurrence patterns in the Voynich manuscript: an information-theoretic analysis}. \emph{PLOS ONE} 8, e66344 (2013), Fig.~4.
+\bibitem{editions} R. Zandbergen. \href{https://www.voynich.nu/transcr.html}{Transliteration of the text}. \href{https://www.voynich.nu/data/ZL3b-n.txt}{ZL3b-n}, \href{https://www.voynich.nu/data/IT2a-n.txt}{IT2a-n} and \href{https://www.voynich.nu/data/GC2a-n.txt}{GC2a-n}, 2025 files.
+\bibitem{format} R. Zandbergen. \href{https://www.voynich.nu/software/ivtt/IVTFF_format.pdf}{IVTFF, Intermediate Voynich MS Transliteration File Format}. Issue 2.0.2 (2025).
+\bibitem{plants} R. Zandbergen. Illustrated inventory, \href{https://www.voynich.nu/q15/index.html}{quire 15} and \href{https://www.voynich.nu/q19/index.html}{quire 19}. See f89v2, f99r, f100v, f102r2 and f102v1.
+\bibitem{sheet} C. Layfield and L. F. Davis. \href{https://journals.openedition.org/digitalmedievalist/2331}{Singulion structure and the Voynich manuscript}. \emph{Digital Medievalist} 19 (2026), Table~5.
+\bibitem{zodiac} R. Zandbergen. \href{https://www.voynich.nu/q11/index.html}{Quire 11, f71r through f72v3} and \href{https://www.voynich.nu/writing.html}{ordinary-script inscriptions}.
+\bibitem{bath} R. Zandbergen. \href{https://www.voynich.nu/q13/index.html}{Quire 13, illustrated inventory}, especially f82r and f82v.
+\bibitem{egerton} British Library. \href{https://searcharchives.bl.uk/catalog/032-001983805}{Egerton MS 747}, \emph{Tractatus de herbis}, ff.~1r--106v. Catalogue record.
+\end{thebibliography}
+\endgroup
+\end{document}
