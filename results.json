@@ -1,0 +1,1036 @@
+{
+  "IT": {
+    "dropped": 80,
+    "interrupted": 636,
+    "log2_floor": 6179,
+    "pages": 225,
+    "positions": {
+      "across": [
+        161,
+        852,
+        219,
+        1393
+      ],
+      "final_m": 561,
+      "lines": 3438,
+      "other_m": 213,
+      "tokens": 28500,
+      "types": 6156,
+      "within": [
+        3085,
+        7470,
+        1089,
+        13418
+      ]
+    },
+    "primary": {
+      "fixed_endpoints": {
+        "expected": "7056882713/3423420",
+        "expected_decimal": 2061.3546433099064,
+        "log10_upper": -94.286,
+        "sum_range_squared": 9653
+      },
+      "lines": 3438,
+      "observed": 3085,
+      "shuffle": {
+        "expected": "3224940743/1657656",
+        "expected_decimal": 1945.4825024009806,
+        "log10_upper": -100.738,
+        "sum_range_squared": 11196
+      },
+      "swaps": {
+        "losses": 78,
+        "pairs": 1151,
+        "tail": 1.4062919856634688e-52,
+        "wins": 396
+      }
+    },
+    "records": 4118,
+    "sheets": {
+      "affinity": {
+        "at_least": 79588,
+        "excess": 0.02037438888888889,
+        "expected": 0.37896648371111114,
+        "observed": 0.3993408726,
+        "p": 0.0005552887535008002
+      },
+      "assignments": 143327232,
+      "excluded": {
+        "A/1": "mixed or unknown metadata",
+        "B/4": "not two ordinary leaves with both sides",
+        "D/2": "no alternative partner",
+        "F/1": "no alternative partner",
+        "F/3": "no alternative partner",
+        "G/2": "no alternative partner",
+        "H/1": "side without prose",
+        "H/2": "side without prose",
+        "I/1": "not two ordinary leaves with both sides",
+        "J/1": "not two ordinary leaves with both sides",
+        "K/1": "not two ordinary leaves with both sides",
+        "L/1": "not two ordinary leaves with both sides",
+        "M/2": "mixed or unknown metadata",
+        "N/1": "not two ordinary leaves with both sides",
+        "O/1": "not two ordinary leaves with both sides",
+        "O/2": "not two ordinary leaves with both sides",
+        "Q/1": "no alternative partner",
+        "Q/2": "not two ordinary leaves with both sides",
+        "S/1": "not two ordinary leaves with both sides",
+        "S/2": "no alternative partner",
+        "T/1": "not two ordinary leaves with both sides",
+        "T/2": "mixed or unknown metadata"
+      },
+      "match": {
+        "at_least": 22091,
+        "excess": 0.0007753461455791667,
+        "expected": 0.00729846997671329,
+        "observed": 0.008073816122292457,
+        "p": 0.00015412981672596594
+      },
+      "pairs": 30,
+      "strata": {
+        "A/H/A/1": {
+          "affinity": {
+            "at_least": 3,
+            "excess": 0.0030457765555555556,
+            "expected": 0.30185967044444445,
+            "observed": 0.304905447,
+            "p": 0.5
+          },
+          "assignments": 6,
+          "match": {
+            "at_least": 2,
+            "excess": 0.0005748994343005815,
+            "expected": 0.006707935221062659,
+            "observed": 0.0072828346553632396,
+            "p": 0.3333333333333333
+          },
+          "pairs": [
+            [
+              "A/2",
+              2,
+              7
+            ],
+            [
+              "A/3",
+              3,
+              6
+            ],
+            [
+              "A/4",
+              4,
+              5
+            ]
+          ]
+        },
+        "B/H/A/1": {
+          "affinity": {
+            "at_least": 3,
+            "excess": 0.010724009,
+            "expected": 0.360447781,
+            "observed": 0.37117179,
+            "p": 0.5
+          },
+          "assignments": 6,
+          "match": {
+            "at_least": 1,
+            "excess": 0.0007636439132820571,
+            "expected": 0.009599744294933737,
+            "observed": 0.010363388208215795,
+            "p": 0.16666666666666666
+          },
+          "pairs": [
+            [
+              "B/1",
+              9,
+              16
+            ],
+            [
+              "B/2",
+              10,
+              15
+            ],
+            [
+              "B/3",
+              11,
+              14
+            ]
+          ]
+        },
+        "C/H/A/1": {
+          "affinity": {
+            "at_least": 1,
+            "excess": 0.049247311875,
+            "expected": 0.312836173875,
+            "observed": 0.36208348575,
+            "p": 0.041666666666666664
+          },
+          "assignments": 24,
+          "match": {
+            "at_least": 1,
+            "excess": 0.0017403546447087627,
+            "expected": 0.006379020321145149,
+            "observed": 0.008119374965853911,
+            "p": 0.041666666666666664
+          },
+          "pairs": [
+            [
+              "C/1",
+              17,
+              24
+            ],
+            [
+              "C/2",
+              18,
+              23
+            ],
+            [
+              "C/3",
+              19,
+              22
+            ],
+            [
+              "C/4",
+              20,
+              21
+            ]
+          ]
+        },
+        "D/H/A/1": {
+          "affinity": {
+            "at_least": 4,
+            "excess": -0.005943077333333334,
+            "expected": 0.3064836516666667,
+            "observed": 0.3005405743333333,
+            "p": 0.6666666666666666
+          },
+          "assignments": 6,
+          "match": {
+            "at_least": 2,
+            "excess": 0.0013788087406739835,
+            "expected": 0.009416145921348835,
+            "observed": 0.010794954662022817,
+            "p": 0.3333333333333333
+          },
+          "pairs": [
+            [
+              "D/1",
+              25,
+              32
+            ],
+            [
+              "D/3",
+              27,
+              30
+            ],
+            [
+              "D/4",
+              28,
+              29
+            ]
+          ]
+        },
+        "E/H/A/1": {
+          "affinity": {
+            "at_least": 1,
+            "excess": 0.029531363,
+            "expected": 0.314816274,
+            "observed": 0.344347637,
+            "p": 0.5
+          },
+          "assignments": 2,
+          "match": {
+            "at_least": 1,
+            "excess": 0.00016639851302797273,
+            "expected": 0.013403431655693753,
+            "observed": 0.013569830168721727,
+            "p": 0.5
+          },
+          "pairs": [
+            [
+              "E/3",
+              35,
+              38
+            ],
+            [
+              "E/4",
+              36,
+              37
+            ]
+          ]
+        },
+        "E/H/B/2": {
+          "affinity": {
+            "at_least": 2,
+            "excess": -0.00441498475,
+            "expected": 0.41164383225,
+            "observed": 0.4072288475,
+            "p": 1.0
+          },
+          "assignments": 2,
+          "match": {
+            "at_least": 2,
+            "excess": -0.0004067576390140497,
+            "expected": 0.006539460782859599,
+            "observed": 0.006132703143845549,
+            "p": 1.0
+          },
+          "pairs": [
+            [
+              "E/1",
+              33,
+              40
+            ],
+            [
+              "E/2",
+              34,
+              39
+            ]
+          ]
+        },
+        "F/H/A/1": {
+          "affinity": {
+            "at_least": 1,
+            "excess": 0.03115041025,
+            "expected": 0.32550410375,
+            "observed": 0.356654514,
+            "p": 0.5
+          },
+          "assignments": 2,
+          "match": {
+            "at_least": 1,
+            "excess": 0.0012830190201335763,
+            "expected": 0.005982141736068562,
+            "observed": 0.007265160756202138,
+            "p": 0.5
+          },
+          "pairs": [
+            [
+              "F/2",
+              42,
+              47
+            ],
+            [
+              "F/4",
+              44,
+              45
+            ]
+          ]
+        },
+        "G/H/A/1": {
+          "affinity": {
+            "at_least": 2,
+            "excess": 0.031030562333333334,
+            "expected": 0.2646351453333333,
+            "observed": 0.29566570766666667,
+            "p": 0.3333333333333333
+          },
+          "assignments": 6,
+          "match": {
+            "at_least": 2,
+            "excess": 0.0006437004532081888,
+            "expected": 0.00500458353163066,
+            "observed": 0.005648283984838848,
+            "p": 0.3333333333333333
+          },
+          "pairs": [
+            [
+              "G/1",
+              49,
+              56
+            ],
+            [
+              "G/3",
+              51,
+              54
+            ],
+            [
+              "G/4",
+              52,
+              53
+            ]
+          ]
+        },
+        "M/B/B/2": {
+          "affinity": {
+            "at_least": 3,
+            "excess": 0.018059143,
+            "expected": 0.60014524825,
+            "observed": 0.61820439125,
+            "p": 0.125
+          },
+          "assignments": 24,
+          "match": {
+            "at_least": 2,
+            "excess": 0.0007568390636832989,
+            "expected": 0.0088368104389019,
+            "observed": 0.009593649502585198,
+            "p": 0.08333333333333333
+          },
+          "pairs": [
+            [
+              "M/1",
+              75,
+              84
+            ],
+            [
+              "M/3",
+              77,
+              82
+            ],
+            [
+              "M/4",
+              78,
+              81
+            ],
+            [
+              "M/5",
+              79,
+              80
+            ]
+          ]
+        },
+        "T/S/B/3": {
+          "affinity": {
+            "at_least": 2,
+            "excess": 0.028225114625,
+            "expected": 0.478215414375,
+            "observed": 0.506440529,
+            "p": 0.08333333333333333
+          },
+          "assignments": 24,
+          "match": {
+            "at_least": 6,
+            "excess": 0.0002757830302793302,
+            "expected": 0.0035138702512597523,
+            "observed": 0.0037896532815390824,
+            "p": 0.25
+          },
+          "pairs": [
+            [
+              "T/3",
+              105,
+              114
+            ],
+            [
+              "T/4",
+              106,
+              113
+            ],
+            [
+              "T/5",
+              107,
+              112
+            ],
+            [
+              "T/6",
+              108,
+              111
+            ]
+          ]
+        }
+      }
+    },
+    "strict": {
+      "fixed_endpoints": {
+        "expected": "7056882713/3423420",
+        "expected_decimal": 2061.3546433099064,
+        "log10_upper": -94.286,
+        "sum_range_squared": 9653
+      },
+      "lines": 3438,
+      "observed": 3085,
+      "shuffle": {
+        "expected": "3224940743/1657656",
+        "expected_decimal": 1945.4825024009806,
+        "log10_upper": -100.738,
+        "sum_range_squared": 11196
+      },
+      "swaps": {
+        "losses": 78,
+        "pairs": 1151,
+        "tail": 1.4062919856634688e-52,
+        "wins": 396
+      }
+    },
+    "tokens": 34411,
+    "types": 7069
+  },
+  "V12": {
+    "20261202": {
+      "final_m": 566,
+      "lines": 3298,
+      "other_m": 292,
+      "sheet_match": {
+        "at_least": 8720,
+        "excess": 0.0005717433605776274,
+        "expected": 0.007382716934995544,
+        "observed": 0.007954460295573172,
+        "p": 6.083979909693644e-05
+      },
+      "tokens": 27086,
+      "types": 5798,
+      "within": [
+        3027,
+        7127,
+        733,
+        12901
+      ]
+    },
+    "20261203": {
+      "final_m": 561,
+      "lines": 3298,
+      "other_m": 321,
+      "sheet_match": {
+        "at_least": 14226,
+        "excess": 0.000575823996130916,
+        "expected": 0.004984426232262075,
+        "observed": 0.005560250228392991,
+        "p": 9.925538783864884e-05
+      },
+      "tokens": 26949,
+      "types": 5992,
+      "within": [
+        2806,
+        6885,
+        710,
+        13250
+      ]
+    },
+    "20261204": {
+      "final_m": 591,
+      "lines": 3298,
+      "other_m": 315,
+      "sheet_match": {
+        "at_least": 13096,
+        "excess": 0.0005252608779556829,
+        "expected": 0.006561645293599658,
+        "observed": 0.007086906171555341,
+        "p": 9.137133130429813e-05
+      },
+      "tokens": 26717,
+      "types": 6000,
+      "within": [
+        3116,
+        7029,
+        845,
+        12429
+      ]
+    },
+    "20261205": {
+      "final_m": 560,
+      "lines": 3298,
+      "other_m": 327,
+      "sheet_match": {
+        "at_least": 792186,
+        "excess": 0.00030869501641252997,
+        "expected": 0.00554460568577758,
+        "observed": 0.0058533007021901095,
+        "p": 0.005527114344885974
+      },
+      "tokens": 27001,
+      "types": 5885,
+      "within": [
+        3026,
+        7621,
+        727,
+        12329
+      ]
+    },
+    "20261206": {
+      "final_m": 576,
+      "lines": 3298,
+      "other_m": 308,
+      "sheet_match": {
+        "at_least": 5111,
+        "excess": 0.000614259402815652,
+        "expected": 0.007294390279197932,
+        "observed": 0.007908649682013583,
+        "p": 3.565965747528006e-05
+      },
+      "tokens": 27170,
+      "types": 5824,
+      "within": [
+        2627,
+        7633,
+        682,
+        12930
+      ]
+    }
+  },
+  "V13": {
+    "final_m": 611,
+    "lines": 3298,
+    "other_m": 548,
+    "sheet_match": {
+      "at_least": 1366,
+      "excess": 0.0004457305036654733,
+      "expected": 0.007619405818935424,
+      "observed": 0.008065136322600898,
+      "p": 9.530638253029264e-06
+    },
+    "tokens": 27676,
+    "types": 2806,
+    "within": [
+      4004,
+      7260,
+      1397,
+      11717
+    ]
+  },
+  "ZL": {
+    "dropped": 290,
+    "interrupted": 616,
+    "log2_floor": 6052,
+    "pages": 227,
+    "positions": {
+      "across": [
+        151,
+        802,
+        186,
+        1287
+      ],
+      "final_m": 508,
+      "lines": 3298,
+      "other_m": 197,
+      "tokens": 27717,
+      "types": 5898,
+      "within": [
+        2961,
+        7181,
+        1049,
+        13228
+      ]
+    },
+    "primary": {
+      "fixed_endpoints": {
+        "expected": "139437611/70840",
+        "expected_decimal": 1968.3457227555054,
+        "log10_upper": -91.713,
+        "sum_range_squared": 9332
+      },
+      "lines": 3298,
+      "observed": 2961,
+      "shuffle": {
+        "expected": "6339666793/3403400",
+        "expected_decimal": 1862.7451351589586,
+        "log10_upper": -96.683,
+        "sum_range_squared": 10836
+      },
+      "swaps": {
+        "losses": 62,
+        "pairs": 1080,
+        "tail": 1.2111139752600099e-61,
+        "wins": 399
+      }
+    },
+    "records": 4130,
+    "sheets": {
+      "affinity": {
+        "at_least": 178631,
+        "excess": 0.020576135894444444,
+        "expected": 0.3885206896055556,
+        "observed": 0.4090968255,
+        "p": 0.0012463158431748685
+      },
+      "assignments": 143327232,
+      "excluded": {
+        "A/1": "mixed or unknown metadata",
+        "B/4": "not two ordinary leaves with both sides",
+        "D/2": "no alternative partner",
+        "F/1": "no alternative partner",
+        "F/3": "no alternative partner",
+        "G/2": "no alternative partner",
+        "H/1": "side without prose",
+        "H/2": "side without prose",
+        "I/1": "not two ordinary leaves with both sides",
+        "J/1": "not two ordinary leaves with both sides",
+        "K/1": "not two ordinary leaves with both sides",
+        "L/1": "not two ordinary leaves with both sides",
+        "M/2": "mixed or unknown metadata",
+        "N/1": "not two ordinary leaves with both sides",
+        "O/1": "not two ordinary leaves with both sides",
+        "O/2": "not two ordinary leaves with both sides",
+        "Q/1": "no alternative partner",
+        "Q/2": "not two ordinary leaves with both sides",
+        "S/1": "not two ordinary leaves with both sides",
+        "S/2": "no alternative partner",
+        "T/1": "side without prose",
+        "T/2": "mixed or unknown metadata"
+      },
+      "match": {
+        "at_least": 12753,
+        "excess": 0.0008135116019596848,
+        "expected": 0.007257552226467936,
+        "observed": 0.00807106382842762,
+        "p": 8.897820617926955e-05
+      },
+      "pairs": 30,
+      "strata": {
+        "A/H/A/1": {
+          "affinity": {
+            "at_least": 3,
+            "excess": 0.007548975888888889,
+            "expected": 0.30860679411111114,
+            "observed": 0.31615577,
+            "p": 0.5
+          },
+          "assignments": 6,
+          "match": {
+            "at_least": 2,
+            "excess": 0.00065468922288894,
+            "expected": 0.006840150009813315,
+            "observed": 0.007494839232702255,
+            "p": 0.3333333333333333
+          },
+          "pairs": [
+            [
+              "A/2",
+              2,
+              7
+            ],
+            [
+              "A/3",
+              3,
+              6
+            ],
+            [
+              "A/4",
+              4,
+              5
+            ]
+          ]
+        },
+        "B/H/A/1": {
+          "affinity": {
+            "at_least": 4,
+            "excess": -0.006491495444444445,
+            "expected": 0.3712467691111111,
+            "observed": 0.36475527366666666,
+            "p": 0.6666666666666666
+          },
+          "assignments": 6,
+          "match": {
+            "at_least": 2,
+            "excess": 0.0004109602639013188,
+            "expected": 0.009755143575867408,
+            "observed": 0.010166103839768728,
+            "p": 0.3333333333333333
+          },
+          "pairs": [
+            [
+              "B/1",
+              9,
+              16
+            ],
+            [
+              "B/2",
+              10,
+              15
+            ],
+            [
+              "B/3",
+              11,
+              14
+            ]
+          ]
+        },
+        "C/H/A/1": {
+          "affinity": {
+            "at_least": 1,
+            "excess": 0.04950274625,
+            "expected": 0.32180784225,
+            "observed": 0.3713105885,
+            "p": 0.041666666666666664
+          },
+          "assignments": 24,
+          "match": {
+            "at_least": 1,
+            "excess": 0.001761955588889295,
+            "expected": 0.006394859294461724,
+            "observed": 0.00815681488335102,
+            "p": 0.041666666666666664
+          },
+          "pairs": [
+            [
+              "C/1",
+              17,
+              24
+            ],
+            [
+              "C/2",
+              18,
+              23
+            ],
+            [
+              "C/3",
+              19,
+              22
+            ],
+            [
+              "C/4",
+              20,
+              21
+            ]
+          ]
+        },
+        "D/H/A/1": {
+          "affinity": {
+            "at_least": 6,
+            "excess": -0.005337705777777778,
+            "expected": 0.30646162311111114,
+            "observed": 0.3011239173333333,
+            "p": 1.0
+          },
+          "assignments": 6,
+          "match": {
+            "at_least": 2,
+            "excess": 0.0013824330423072202,
+            "expected": 0.009271574496425516,
+            "observed": 0.010654007538732737,
+            "p": 0.3333333333333333
+          },
+          "pairs": [
+            [
+              "D/1",
+              25,
+              32
+            ],
+            [
+              "D/3",
+              27,
+              30
+            ],
+            [
+              "D/4",
+              28,
+              29
+            ]
+          ]
+        },
+        "E/H/A/1": {
+          "affinity": {
+            "at_least": 1,
+            "excess": 0.04604281675,
+            "expected": 0.33150373125,
+            "observed": 0.377546548,
+            "p": 0.5
+          },
+          "assignments": 2,
+          "match": {
+            "at_least": 1,
+            "excess": 0.0008041266479067829,
+            "expected": 0.01179981155873152,
+            "observed": 0.012603938206638302,
+            "p": 0.5
+          },
+          "pairs": [
+            [
+              "E/3",
+              35,
+              38
+            ],
+            [
+              "E/4",
+              36,
+              37
+            ]
+          ]
+        },
+        "E/H/B/2": {
+          "affinity": {
+            "at_least": 2,
+            "excess": -0.0043056785,
+            "expected": 0.4293127055,
+            "observed": 0.425007027,
+            "p": 1.0
+          },
+          "assignments": 2,
+          "match": {
+            "at_least": 2,
+            "excess": -0.00031718966867300667,
+            "expected": 0.007200547993687421,
+            "observed": 0.006883358325014415,
+            "p": 1.0
+          },
+          "pairs": [
+            [
+              "E/1",
+              33,
+              40
+            ],
+            [
+              "E/2",
+              34,
+              39
+            ]
+          ]
+        },
+        "F/H/A/1": {
+          "affinity": {
+            "at_least": 1,
+            "excess": 0.0279581305,
+            "expected": 0.329437721,
+            "observed": 0.3573958515,
+            "p": 0.5
+          },
+          "assignments": 2,
+          "match": {
+            "at_least": 1,
+            "excess": 0.0012988140171327645,
+            "expected": 0.006147804662153609,
+            "observed": 0.007446618679286372,
+            "p": 0.5
+          },
+          "pairs": [
+            [
+              "F/2",
+              42,
+              47
+            ],
+            [
+              "F/4",
+              44,
+              45
+            ]
+          ]
+        },
+        "G/H/A/1": {
+          "affinity": {
+            "at_least": 2,
+            "excess": 0.029579291777777777,
+            "expected": 0.2799416685555556,
+            "observed": 0.3095209603333333,
+            "p": 0.3333333333333333
+          },
+          "assignments": 6,
+          "match": {
+            "at_least": 2,
+            "excess": 0.0006892836858756191,
+            "expected": 0.004959478855729223,
+            "observed": 0.0056487625416048425,
+            "p": 0.3333333333333333
+          },
+          "pairs": [
+            [
+              "G/1",
+              49,
+              56
+            ],
+            [
+              "G/3",
+              51,
+              54
+            ],
+            [
+              "G/4",
+              52,
+              53
+            ]
+          ]
+        },
+        "M/B/B/2": {
+          "affinity": {
+            "at_least": 2,
+            "excess": 0.021209539375,
+            "expected": 0.607136176625,
+            "observed": 0.628345716,
+            "p": 0.08333333333333333
+          },
+          "assignments": 24,
+          "match": {
+            "at_least": 2,
+            "excess": 0.0008039438457964409,
+            "expected": 0.008741809718689438,
+            "observed": 0.009545753564485877,
+            "p": 0.08333333333333333
+          },
+          "pairs": [
+            [
+              "M/1",
+              75,
+              84
+            ],
+            [
+              "M/3",
+              77,
+              82
+            ],
+            [
+              "M/4",
+              78,
+              81
+            ],
+            [
+              "M/5",
+              79,
+              80
+            ]
+          ]
+        },
+        "T/S/B/3": {
+          "affinity": {
+            "at_least": 2,
+            "excess": 0.029786799375,
+            "expected": 0.490141433125,
+            "observed": 0.5199282325,
+            "p": 0.08333333333333333
+          },
+          "assignments": 24,
+          "match": {
+            "at_least": 6,
+            "excess": 0.0002895374205988065,
+            "expected": 0.0036011303746954844,
+            "observed": 0.003890667795294291,
+            "p": 0.25
+          },
+          "pairs": [
+            [
+              "T/3",
+              105,
+              114
+            ],
+            [
+              "T/4",
+              106,
+              113
+            ],
+            [
+              "T/5",
+              107,
+              112
+            ],
+            [
+              "T/6",
+              108,
+              111
+            ]
+          ]
+        }
+      }
+    },
+    "strict": {
+      "fixed_endpoints": {
+        "expected": "77629865/72072",
+        "expected_decimal": 1077.115453990454,
+        "log10_upper": -37.329,
+        "sum_range_squared": 4964
+      },
+      "lines": 1697,
+      "observed": 1539,
+      "shuffle": {
+        "expected": "727065847/720720",
+        "expected_decimal": 1008.8048715173716,
+        "log10_upper": -42.163,
+        "sum_range_squared": 5791
+      },
+      "swaps": {
+        "losses": 26,
+        "pairs": 460,
+        "tail": 4.895686403983155e-25,
+        "wins": 160
+      }
+    },
+    "tokens": 34785,
+    "types": 6985
+  }
+}

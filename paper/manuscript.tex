@@ -1,0 +1,199 @@
+\pdftrailerid{}
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=24mm,bottom=24mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{newtxtext,newtxmath}
+\usepackage[scale=.93]{sourcesans}
+\usepackage{microtype,booktabs,xcolor,tikz,fancyhdr,titlesec,enumitem}
+\definecolor{ink}{HTML}{162E42}
+\definecolor{teal}{HTML}{006862}
+\definecolor{rust}{HTML}{993F22}
+\usepackage[colorlinks,urlcolor=teal,linkcolor=teal,citecolor=teal,
+pdftitle={Word order and shared vocabulary in the Voynich manuscript}]{hyperref}
+\input{build/tables.tex}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{teal}\bfseries BEINECKE MS 408}
+\fancyhead[R]{\sffamily\small\color{ink}Computational study \quad / \quad 12 December 2026}
+\fancyfoot[L]{\sffamily\small\color{ink}Working paper \enspace$\cdot$\enspace Draft for public review}
+\fancyfoot[R]{\sffamily\bfseries\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\titleformat{\section}{\sffamily\Large\bfseries\color{ink}}{\thesection}{.6em}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{teal}}{}{0em}{}
+\titlespacing*{\section}{0pt}{11pt}{5pt}
+\titlespacing*{\subsection}{0pt}{8pt}{3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\eva}[1]{\texttt{#1}}
+\newcommand{\hit}{\eva{y}$\to$\eva{qo}}
+\newcommand{\prop}[2]{\textbf{\color{teal}Proposition #1.} \emph{#2}}
+\newcommand{\capline}[2]{\par{\small\sffamily\textbf{\color{teal}#1.} #2\par}}
+\newenvironment{gridtable}[1]{\par\begingroup\centering\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#1@{}}\toprule}{\bottomrule\end{tabular*}\par\endgroup}
+\raggedbottom
+\begin{document}
+{\sffamily\bfseries\color{ink}\fontsize{25}{28}\selectfont
+Word order and shared vocabulary\\in the Voynich manuscript\par}
+{\sffamily\large\color{teal}Conditional tests on two transcriptions and six synthetic texts\par}
+\subsection*{Abstract}
+Does word order in the Voynich manuscript carry information beyond the words on each line? We counted neighboring tokens in two transcriptions of Beinecke MS 408. In the Zandbergen--Landini transcription, a token ending in \eva{y} precedes one beginning with \eva{qo} 2,961 times on 3,298 uninterrupted lines. Shuffling interior tokens while keeping each line's endpoints fixed gives an expectation of 1,968.35. A second test that preserves token positions across matched lines favors the recorded order in 399 pairs and the alternative in 62, with 619 ties. At a larger scale, the two leaves of a folded sheet share slightly more vocabulary than matched alternatives, averaged over 30 eligible sheets. The order and sheet contrasts recur in the Takahashi transcription. Two generators supplied with manuscript layout and fitted parameters reproduce several directions of effect, with smaller sheet contrasts. We prove that at least $2^{6052}$ distinct token sequences preserve the measured Zandbergen--Landini patterns. We also show why, with unrestricted encodings, even the complete text cannot settle whether it conveys a natural-language message.
+
+\section{Introduction}
+On folio 15 verso, a short line ends with \eva{cthy qokaiin}. Is the juxtaposition of \eva{y} and \eva{qo} informative? It could be frequent simply because both forms favor neighboring positions. Currier drew attention to the line as a unit of organization \cite{currier}. Feaster showed why position can matter for the related, broader combination \eva{y} followed by \eva{q} \cite[Fig.~4]{feaster}. We ask how often the narrower pattern survives two different controls, one for each line's vocabulary and one for the positions of tokens on a page.
+
+The same distinction between content and arrangement applies at the scale of a sheet. A folded sheet, or \emph{bifolium}, gives two leaves, each with a front and back. Several sheets form a gathering, or \emph{quire}. Layfield and Davis examined similarity between leaves and proposed a different organization of the manuscript \cite{layfield}. We compare the actual partners with alternatives in the same quire, holding page classifications fixed. We then ask how much of the joint pattern two fitted generators can imitate.
+
+\section{Materials and scope}
+We use two computer-readable renderings of the same object, Zandbergen--Landini 3b (ZL) and Takahashi 2a (IT), in the Intermediate Voynich Transliteration File Format \cite{editions,format}. The letters in typewriter font are transcription symbols. A token is a string between the separators defined below, a type is a distinct token string, and a line is a paragraph-text record (code \eva{P}). These definitions assume neither a sound value nor a linguistic word boundary.
+
+The analyses are exploratory. We selected the features after earlier work on this manuscript. All tail probabilities refer to explicit randomization models for fixed statistics. They do not account for the full search across features or represent probabilities of historical hypotheses. Agreement between editions checks sensitivity to transcription of the same pages.
+
+\newpage
+\section{Tokens at and between line boundaries}
+We remove comments and text tags, keep the first bracketed reading, unwrap braces, lowercase the text and split on spaces, periods, commas and the two drawing interruptions \eva{<->} and \eva{<\string~>} \cite[\S6.7]{format}. We strip edge punctuation (\eva{' - ! ; :}) and discard remaining nonalphabetic or uncertain tokens, retaining only strings of letters a--z. For the sheet analysis we pool all retained paragraph tokens. For the line analysis we exclude entire records with a drawing interruption, a discarded token or no retained text. This prevents a false adjacency across a missing reading. A stricter variant also excludes records with commas or bracketed alternatives.
+
+\capline{Table 1}{From paragraph records to the line sample. Gaps counts interrupted records. Drops counts rejected tokens. These categories can overlap. The last two columns describe the line sample.}
+\begin{gridtable}{lrrrrrrr}
+Source & Records & Tokens & Types & Gaps & Drops & Lines & Tokens used\\\midrule
+\CorpusRows
+\end{gridtable}
+A hit is a directed adjacency \hit. Within lines we count every successive pair. Across lines we compare the last and first tokens only for consecutive records on the same page, excluding an outgoing \eva{<\$>} or an incoming \eva{<\%>}, \eva{@P} or \eva{*P} opening. These flags operationalize boundaries. A record can be a line fragment or a title. The odds ratio is $ad/(bc)$ in the column order below.
+
+\capline{Table 2}{The association weakens across successive records. The four counts describe the predecessor's ending and the successor's beginning. Overlapping pairs are descriptive observations.}
+\begin{gridtable}{lrrrrr}
+Boundary & Both $a$ & Only \eva{y} $b$ & Only \eva{qo} $c$ & Neither $d$ & Odds ratio\\\midrule
+\CellsRows
+\end{gridtable}
+Within ZL lines the next token starts with \eva{qo} after 29.2\% of \eva{y} endings and 7.3\% of other endings. At the seam the corresponding percentages are 15.8 and 12.6. A second position marker, \eva{m}, ends 508 of 3,298 final tokens and 197 of 24,419 other tokens. We count \eva{m} alone throughout.
+
+\subsection*{A reference distribution that keeps each line's words}
+Independently for each line, permute either all token occurrences or just the interior occurrences uniformly. Mark occurrences separately even when spellings coincide. In the pool of $m$ movable tokens let $A,B,C$ count respectively \eva{y} endings, \eva{qo} beginnings and tokens with both properties. When endpoints are fixed let $X$ indicate a \eva{y} ending on the first token and $Y$ a \eva{qo} beginning on the last. Otherwise set $X=Y=0$.
+
+\prop{1}{For $m\ge2$ the line's hit count $S_i$ has expectation and range bound}
+\[
+ E S_i=(AB-C+XB+YA)/m,\qquad 0\le S_i\le w_i=\min(A+X,B+Y).
+\]
+\begin{proof}
+A specified ordered pair of distinct movable occurrences forms one block in $(m-1)!$ permutations out of $m!$. There are $AB-C$ eligible ordered pairs after excluding self-pairs. The two fixed neighbors each see a uniform draw from the pool. Linearity gives the expectation, and each hit consumes a different eligible predecessor and a different eligible successor. If there are fewer than two movable tokens, use the observed count as the mean and zero as the range width.
+\end{proof}
+\newpage
+\section{How much order survives the controls?}
+Write $S=\sum_i S_i$, $\mu=ES$ and $D=\sum_i w_i^2$. The units of randomization are whole lines. No independence of adjacent pairs inside a line is required.
+
+\prop{2}{For $s>\mu$ and $D>0$, the independent line permutations give
+$\Pr(S\ge s)\le \exp[-2(s-\mu)^2/D]$.}
+\begin{proof}
+Let $g_i(t)=\log E\exp(t(S_i-ES_i))$. Then $g_i(0)=g_i'(0)=0$. Differentiating the finite sum twice gives the variance of $S_i$ under weights proportional to $\exp(tS_i)$. This variance is at most $w_i^2/4$, since the mean minimizes squared error and every value lies within $w_i/2$ of the interval midpoint. Integrating twice gives $g_i(t)\le t^2w_i^2/8$ for $t\ge0$. Independence and Markov's inequality give the bound $\exp(t^2D/8-t(s-\mu))$. Take $t=4(s-\mu)/D$.
+\end{proof}
+
+\capline{Table 3}{Observed hits and conditional means. The last column is an upper bound on the base-10 logarithm of the one-sided tail, rounded upward. The stricter filter leaves IT unchanged.}
+\begin{gridtable}{llrrrrr}
+Sample & Permuted & Lines & Hits & Mean & $D$ & $\log_{10}$ bound\\\midrule
+\OrderRows
+\end{gridtable}
+Keeping both endpoints increases the expected count by about 106 in ZL. An excess of about 993 hits remains. The stricter sample loses almost half the lines, yet still has 462 more hits than its fixed-endpoint mean. Interior positions could themselves have different preferences, so we next hold positions fixed in a different experiment.
+
+\subsection*{A control that keeps the position of every token}
+Group lines by page, token count and the two start and end flags defined above. In each group, pair the first two lines in file order, then the next two, dropping any unpaired last line. Score only the disjoint transitions $1\to2,3\to4,\ldots$ in both lines. Compare their total hits with those after exchanging the entire even-position vectors between the lines. A win means the recorded arrangement gives more hits. Every token keeps its ordinal position and distance in tokens from either end. Individual line vocabularies and ink positions can change.
+
+\prop{3}{If the two assignments in each pair are equally likely and independent across pairs, the number of wins among $n$ untied pairs has distribution $\mathrm{Binomial}(n,1/2)$.}
+\begin{proof}
+Exchanging the vectors twice restores the input. The exchange reverses the signed score difference and preserves ties. Conditional on the unordered alternatives, every nontie has one winning assignment out of two. Independence gives $2^{-n}\sum_{j=w}^n\binom nj$ for at least $w$ wins.
+\end{proof}
+
+\capline{Table 4}{Position-matched comparisons. Most pairs tie. The tail uses wins and losses only.}
+\begin{gridtable}{lrrrrr}
+Sample & Pairs & Wins & Losses & Ties & Upper tail\\\midrule
+\SwapsRows
+\end{gridtable}
+\newpage
+\section{Shared vocabulary across a folded sheet}
+We use the transcription headers to define a sheet by quire and bifolium codes. We require two ordinary numbered leaves with front and back, retained paragraph text on all four sides and a single known illustration class, Currier class and hand code across the four headers. These are editorial classifications. Currier A and B label textual varieties. We do not infer a hand from the text or override the headers with local annotations.
+
+Within each quire we group sheets by those three codes and drop groups with no alternative partner. This leaves 30 of 52 sheet identifiers in each edition. The ten groups span nine quires. For each sheet, pool the two sides of each leaf and place the lower-numbered leaf on the left of the comparison and its partner on the right. Only the matching across those lists will vary.
+
+For a token type $u$ let $p_i(u)$ and $q_j(u)$ be its relative frequencies on left leaf $i$ and right leaf $j$. Our main score is the probability of drawing the same string from the two leaves on independent uniform draws of token occurrences. A sensitivity score gives less emphasis to common tokens, using the Bhattacharyya affinity. They are
+\[
+ M_{ij}=\sum_u p_i(u)q_j(u),\qquad F_{ij}=\sum_u\sqrt{p_i(u)q_j(u)}.
+\]
+We average one score per sheet. For $M$ the code uses rational arithmetic. For $F$ it rounds each computed edge score to nine decimal places before forming totals.
+
+\subsection*{An exact test that keeps both sides of each leaf together}
+\prop{4}{Under independent uniform permutations of the right-hand lists, the expected mean in a group of size $k$ equals the mean of its $k^2$ possible edge scores. The pooled upper tail is the fraction of complete assignments scoring at least as high as the recorded one.}
+\begin{proof}
+Each possible edge occurs in $(k-1)!$ of $k!$ assignments. Its contribution to the expected group mean therefore has weight $1/k^2$. Weight each group mean by $k/30$. Independence makes each complete assignment equally likely. There are three groups of size two, four of size three and three of size four, giving
+\[
+ (2!)^3(3!)^4(4!)^3=143{,}327{,}232
+\]
+assignments. To count the tail, partition the groups in two. For each partial sum $x$ on one side, count complementary sums at least $T_{\rm obs}-x$ on the other, where $T_{\rm obs}$ is the observed total. Every assignment has a unique decomposition, including when several sums coincide.
+\end{proof}
+
+\capline{Table 5}{Observed and random-pairing means. Excess is observed minus expected. Counts include ties. Both scores use exactly the same eligible pairs.}
+\begin{gridtable}{llrrrrr}
+Source & Score & Observed & Expected & Excess & At least & Tail\\\midrule
+\SheetsRows
+\end{gridtable}
+For ZL the difference amounts to about eight extra matches per 10,000 draws. Nine groups have positive match excess in both editions. The exception is the pair of herbal sheets in quire E coded B and hand 2. Thus the association varies within the manuscript. Matching addresses recorded classes but does not control every spatial trend, subject subdivision or change of copying practice. A departure from uniform pairing does not determine the original binding order.
+\newpage
+\section{What two fitted generators reproduce}
+Both generators use fitted parameters and a ZL layout without a plaintext input. V12 samples character transitions and reuses words with sheet and page effects. V13 steps through tables of word parts, reuses forms and applies routing rules. Both model neighboring words and line endings.
+
+The earlier layout supplies local maximum widths for 3,346 lines, actual widths for 783 lines it marks as paragraph endings and token counts for 1,216 other records. Its paragraph flags differ from ours and its preprocessing could join tokens across drawings. We align all 4,129 nonempty ZL paragraph records by page and sequence, applying the ZL line exclusions only to line statistics. Sheet scores use all generated paragraph records on eligible leaves. Repeated evaluation on this manuscript makes these replays descriptive.
+
+\capline{Table 6}{Five V12 seeds and a deterministic V13 run. Percentages count \eva{m} endings on final and other tokens. OR is within-line. Excess is per 1,000 draws. IT uses its own sample.}
+\begin{gridtable}{lrrrrrr}
+Source & Tokens & Types & Final \% & Other \% & OR & Excess $\times 10^3$\\\midrule
+\ModelsRows
+\end{gridtable}
+All six runs put \eva{m} disproportionately at line ends and have positive sheet excess. Each underestimates that excess relative to ZL. V12 overstates the within-line odds ratio in every run. V13 comes closer on this measure but uses fewer than half as many types as ZL at a similar token count. Matching one feature gives limited assurance about the others.
+
+\subsection*{Many different sequences give the same measurements}
+\prop{5}{With the analysis sample and layout fixed, at least $2^{6052}$ distinct ZL token streams and $2^{6179}$ IT streams preserve the corpus summaries in Tables 1--6.}
+
+\par{\centering
+\begin{tikzpicture}[x=2.08cm,y=.55cm,font=\ttfamily\small]
+\foreach \x/\a/\b in {0/sor/sor,1/chor/cthoiin,2/cthoiin/chor,3/cthy/cthy,4/qokaiin/qokaiin}{
+\node at (\x,1) {\a};\node at (\x,-1) {\b};}
+\draw[teal,->,thick] (1,.62)--(2,-.62);
+\draw[teal,->,thick] (2,.62)--(1,-.62);
+\foreach \y in {-1,1}{\draw[rust,->,thick] (3.24,\y)--(3.64,\y);}
+\node[anchor=east,font=\small\sffamily] at (-.4,1){f15v.10};
+\node[anchor=east,font=\small\sffamily] at (-.4,-1){Variant};
+\end{tikzpicture}
+\par}
+\capline{Figure 1}{Exchange two interior strings of equal estimated width. The final \hit{} hit stays in place. The second row is a constructed variant.}
+
+\begin{proof}
+Fix endpoints. Group each retained line's interior positions by three indicators (ends in \eva{y}, starts with \eva{qo}, ends in \eva{m}) and width. Width counts units under greedy matching of the fixed list in \eva{model/\_\_init\_\_.py}, with unmatched letters counting singly. Within a group of size $n$ with multiplicities $c_u$, there are $n!/\prod_u c_u!$ distinct arrangements. Each preserves every position's indicators and width, each line's vocabulary and therefore the paired swaps, shuffle moments and leaf scores. Freeze all other records. Multiplying across disjoint groups gives an integer whose base-two logarithm has floor \ZLBits{} for ZL and \ITBits{} for IT, computed by integer bit length minus one.
+\end{proof}
+\newpage
+\section{Can the text rule out natural-language meaning?}
+We call a message a natural-language utterance selected by a sender and recoverable by a recipient with the agreed decoding information. Can the visible text alone establish that no such message was conveyed under \emph{any} encoding? The answer is no.
+
+\prop{6}{For any finite set of possible texts of size $N\ge2$ containing the observed text, there are two procedures with exactly the same distribution of visible texts. One communicates a recoverable natural-language message. The other chooses its output without a message.}
+
+\begin{proof}
+Fix a public enumeration $x_0,\ldots,x_{N-1}$ of the texts and assign distinct indices to $r$ utterances, $2\le r\le N$. Without a message, draw a uniform index and emit its text. For communication, agree in advance on a secret key $K$ uniform on $\{0,\ldots,N-1\}$, independent of the utterance. For code $m$, emit $x_{(m+K)\bmod N}$. The recipient subtracts $K$ modulo $N$ and inverts the code. For each fixed $m$ and each $j$ exactly one key gives $x_j$. Its probability is $1/N$, just as without a message. Thus every decision rule based only on what is visible has the same distribution in both procedures. It cannot be correct with certainty in both.
+\end{proof}
+
+This applies Shannon's perfect-secrecy criterion \cite[Theorem~6]{shannon}. One may take all strings of a given length over a fixed alphabet, or condition on the much smaller set of arrangements in Proposition~5. The latter construction even preserves the patterns measured here. Its large key and shared enumeration are deliberate allowances. We have no evidence for such an apparatus in the manuscript. A key chosen after seeing the text would give no independent support for a translation.
+
+\subsection*{What a narrower claim would require}
+For a fixed one-to-one substitution preserving spaces, equality of plaintext symbols is equivalent to equality of their images, by injectivity. Consequently a candidate aligned reading with two equal symbols mapped to different signs, or two distinct symbols mapped to the same sign, is impossible under that rule. A failure to find a key with a finite search does not supply such a contradiction for every possible plaintext. A persuasive reading would fix its rules independently and predict additional passages or external evidence without revising the key.
+
+\section{Conclusion}
+The recorded order has more \hit{} adjacencies than the line-wise shuffles predict. Its advantage also survives a comparison that matches ordinal position, although that comparison can detect differences between lines as well as local dependence. Paired leaves share a modest excess of vocabulary. Neither contrast specifies a unique sequence or a historical cause. The evidence leaves both the presence and absence of an intended linguistic message open.
+
+{\small\textbf{Data and code.} The \href{https://github.com/jmcarbo/voynich-manuscript}{public replication repository} contains input hashes, executable tests, generator states and all table data. It links to the source transcriptions.}
+
+\begingroup\small
+\begin{thebibliography}{9}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\bibitem{currier} P. H. Currier. \href{https://voynich.nu/extra/curr_main.html}{Papers on the Voynich manuscript}. Online transcription of seminar material, 1976.
+\bibitem{feaster} P. Feaster. \href{https://ceur-ws.org/Vol-3313/paper12.pdf}{Rightward and downward grapheme distributions in the Voynich manuscript}. \emph{CEUR Workshop Proceedings} 3313, 2022.
+\bibitem{layfield} C. Layfield and L. F. Davis. \href{https://journals.openedition.org/digitalmedievalist/2331}{Singulion structure and the Voynich manuscript}. \emph{Digital Medievalist} 19, 2026.
+\bibitem{editions} R. Zandbergen. \href{https://www.voynich.nu/transcr.html}{Transliteration of the text}. Files \href{https://www.voynich.nu/data/ZL3b-n.txt}{ZL3b-n} (13 May 2025) and \href{https://www.voynich.nu/data/IT2a-n.txt}{IT2a-n} (modified 25 June 2025).
+\bibitem{format} R. Zandbergen. \href{https://www.voynich.nu/software/ivtt/IVTFF_format.pdf}{IVTFF: Intermediate Voynich MS Transliteration File Format}. Issue 2.0.2, 2025.
+\bibitem{shannon} C. E. Shannon. \href{https://doi.org/10.1002/j.1538-7305.1949.tb00928.x}{Communication theory of secrecy systems}. \emph{Bell System Technical Journal} 28, 656--715, 1949.
+\end{thebibliography}
+\endgroup
+\end{document}
