@@ -1,0 +1,477 @@
+{
+ "IT HerbalA/hand1 page": {
+  "all": [
+   1.12,
+   1.0,
+   1.27
+  ],
+  "near": [
+   1.22,
+   1.13,
+   1.32
+  ],
+  "nearrare": [
+   1.33,
+   1.13,
+   1.63
+  ],
+  "rare": [
+   1.55,
+   1.19,
+   2.1
+  ],
+  "same_pairs_all": 2610,
+  "tokens": 7865,
+  "units": 95
+ },
+ "IT HerbalB/hand2 page": {
+  "all": [
+   1.13,
+   0.91,
+   1.36
+  ],
+  "near": [
+   1.06,
+   0.95,
+   1.2
+  ],
+  "nearrare": [
+   1.28,
+   1.02,
+   1.61
+  ],
+  "rare": [
+   1.01,
+   0.8,
+   1.39
+  ],
+  "same_pairs_all": 726,
+  "tokens": 2307,
+  "units": 20
+ },
+ "IT Stars/hand3 page": {
+  "all": [
+   1.16,
+   0.91,
+   1.59
+  ],
+  "near": [
+   1.1,
+   1.01,
+   1.18
+  ],
+  "nearrare": [
+   1.12,
+   0.9,
+   1.51
+  ],
+  "rare": [
+   1.64,
+   1.08,
+   3.01
+  ],
+  "same_pairs_all": 3993,
+  "tokens": 10229,
+  "units": 22
+ },
+ "IT Stars/hand3 para": {
+  "all": [
+   1.36,
+   1.03,
+   1.65
+  ],
+  "near": [
+   1.21,
+   1.06,
+   1.33
+  ],
+  "nearrare": [
+   0.88,
+   0.75,
+   1.05
+  ],
+  "rare": [
+   1.16,
+   0.88,
+   1.7
+  ],
+  "same_pairs_all": 1466,
+  "tokens": 10229,
+  "units": 276
+ },
+ "MSG it_artusi_recipes: recipe units": {
+  "all": [
+   1.08,
+   1.02,
+   1.12
+  ],
+  "near": [
+   0.99,
+   0.94,
+   1.03
+  ],
+  "nearrare": [
+   1.4,
+   1.01,
+   2.0
+  ],
+  "rare": [
+   2.03,
+   1.46,
+   2.69
+  ],
+  "same_pairs_all": 14397,
+  "tokens": 31991,
+  "units": 300
+ },
+ "MSG la_apicius_recipes: recipe units": {
+  "all": [
+   2.95,
+   2.67,
+   3.32
+  ],
+  "near": [
+   1.12,
+   0.98,
+   1.27
+  ],
+  "nearrare": [
+   1.1,
+   0.8,
+   1.45
+  ],
+  "rare": [
+   1.62,
+   1.27,
+   2.15
+  ],
+  "same_pairs_all": 14937,
+  "tokens": 22232,
+  "units": 300
+ },
+ "MSG macer: one plant per page": {
+  "all": [
+   1.1,
+   0.91,
+   1.34
+  ],
+  "near": [
+   1.14,
+   0.96,
+   1.39
+  ],
+  "nearrare": [
+   1.42,
+   0.86,
+   2.26
+  ],
+  "rare": [
+   1.01,
+   0.69,
+   1.57
+  ],
+  "same_pairs_all": 820,
+  "tokens": 6145,
+  "units": 77
+ },
+ "MSG macer: page cuts ignore plants": {
+  "all": [
+   0.93,
+   0.84,
+   1.07
+  ],
+  "near": [
+   1.04,
+   0.91,
+   1.2
+  ],
+  "nearrare": [
+   1.2,
+   0.82,
+   1.96
+  ],
+  "rare": [
+   1.02,
+   0.78,
+   1.24
+  ],
+  "same_pairs_all": 1177,
+  "tokens": 7941,
+  "units": 95
+ },
+ "MSG naibbe_pliny: HerbalA pages": {
+  "all": [
+   1.02,
+   0.9,
+   1.13
+  ],
+  "near": [
+   1.02,
+   0.95,
+   1.07
+  ],
+  "nearrare": [
+   0.94,
+   0.81,
+   1.08
+  ],
+  "rare": [
+   1.12,
+   0.65,
+   2.06
+  ],
+  "same_pairs_all": 952,
+  "tokens": 7040,
+  "units": 95
+ },
+ "MSG naibbe_pliny: Stars paras": {
+  "all": [
+   1.04,
+   0.93,
+   1.14
+  ],
+  "near": [
+   1.04,
+   0.98,
+   1.11
+  ],
+  "nearrare": [
+   1.07,
+   0.88,
+   1.27
+  ],
+  "rare": [
+   0.52,
+   0.25,
+   1.01
+  ],
+  "same_pairs_all": 963,
+  "tokens": 10304,
+  "units": 272
+ },
+ "NONE timm: HerbalA pages": {
+  "all": [
+   1.08,
+   0.96,
+   1.21
+  ],
+  "near": [
+   1.06,
+   0.99,
+   1.18
+  ],
+  "nearrare": [
+   1.29,
+   1.06,
+   1.6
+  ],
+  "rare": [
+   1.48,
+   1.09,
+   2.13
+  ],
+  "same_pairs_all": 2750,
+  "tokens": 6351,
+  "units": 85
+ },
+ "NONE v12: HerbalA pages": {
+  "all": [
+   1.14,
+   0.92,
+   1.39
+  ],
+  "near": [
+   1.06,
+   0.98,
+   1.15
+  ],
+  "nearrare": [
+   1.18,
+   0.98,
+   1.43
+  ],
+  "rare": [
+   2.28,
+   1.56,
+   3.61
+  ],
+  "same_pairs_all": 2719,
+  "tokens": 7415,
+  "units": 95
+ },
+ "NONE v12: Stars paras": {
+  "all": [
+   1.06,
+   0.92,
+   1.17
+  ],
+  "near": [
+   1.05,
+   0.96,
+   1.12
+  ],
+  "nearrare": [
+   0.75,
+   0.54,
+   1.0
+  ],
+  "rare": [
+   1.39,
+   1.01,
+   1.88
+  ],
+  "same_pairs_all": 1388,
+  "tokens": 10144,
+  "units": 272
+ },
+ "NONE v13: HerbalA pages": {
+  "all": [
+   1.05,
+   0.95,
+   1.15
+  ],
+  "near": [
+   1.0,
+   0.96,
+   1.05
+  ],
+  "nearrare": [
+   1.08,
+   0.92,
+   1.31
+  ],
+  "rare": [
+   2.4,
+   1.83,
+   3.72
+  ],
+  "same_pairs_all": 2345,
+  "tokens": 7755,
+  "units": 95
+ },
+ "NONE v13: Stars paras": {
+  "all": [
+   1.11,
+   0.96,
+   1.21
+  ],
+  "near": [
+   1.01,
+   0.97,
+   1.05
+  ],
+  "nearrare": [
+   0.91,
+   0.7,
+   1.17
+  ],
+  "rare": [
+   1.11,
+   0.66,
+   1.85
+  ],
+  "same_pairs_all": 1744,
+  "tokens": 10366,
+  "units": 272
+ },
+ "ZL HerbalA/hand1 page": {
+  "all": [
+   1.14,
+   1.03,
+   1.27
+  ],
+  "near": [
+   1.18,
+   1.1,
+   1.26
+  ],
+  "nearrare": [
+   1.4,
+   1.21,
+   1.63
+  ],
+  "rare": [
+   1.25,
+   0.89,
+   1.74
+  ],
+  "same_pairs_all": 2646,
+  "tokens": 7941,
+  "units": 95
+ },
+ "ZL HerbalB/hand2 page": {
+  "all": [
+   1.08,
+   0.91,
+   1.29
+  ],
+  "near": [
+   1.07,
+   0.95,
+   1.27
+  ],
+  "nearrare": [
+   1.23,
+   0.95,
+   1.65
+  ],
+  "rare": [
+   1.11,
+   0.86,
+   1.41
+  ],
+  "same_pairs_all": 778,
+  "tokens": 2344,
+  "units": 20
+ },
+ "ZL Stars/hand3 page": {
+  "all": [
+   1.05,
+   0.83,
+   1.37
+  ],
+  "near": [
+   1.11,
+   1.03,
+   1.21
+  ],
+  "nearrare": [
+   1.13,
+   0.95,
+   1.44
+  ],
+  "rare": [
+   1.77,
+   1.22,
+   3.02
+  ],
+  "same_pairs_all": 4137,
+  "tokens": 10361,
+  "units": 22
+ },
+ "ZL Stars/hand3 para": {
+  "all": [
+   1.39,
+   1.03,
+   1.63
+  ],
+  "near": [
+   1.24,
+   1.07,
+   1.35
+  ],
+  "nearrare": [
+   0.81,
+   0.69,
+   0.95
+  ],
+  "rare": [
+   1.3,
+   0.93,
+   2.09
+  ],
+  "same_pairs_all": 1588,
+  "tokens": 10361,
+  "units": 272
+ }
+}

@@ -1,0 +1,786 @@
+{
+ "f115r IT bits/word (1-12, 13-)": {
+  "bio h2": [
+   -11.621,
+   -11.536
+  ],
+  "herb h2": [
+   -11.73,
+   -11.675
+  ],
+  "stars h3 (no f115)": [
+   -11.218,
+   -11.237
+  ]
+ },
+ "f115r ZL bits/word (1-12, 13-)": {
+  "bio h2": [
+   -11.482,
+   -11.424
+  ],
+  "herb h2": [
+   -11.606,
+   -11.555
+  ],
+  "stars h3 (no f115)": [
+   -11.018,
+   -11.111
+  ]
+ },
+ "late herbal IT glyph (to main, to pharma, n)": {
+  "('O', '1')": [
+   -0.095,
+   0.144,
+   339
+  ],
+  "('Q', '1')": [
+   -0.039,
+   0.031,
+   250
+  ],
+  "main sheets nearer pharma": "1/22",
+  "main x main": 0.032,
+  "main x pharma": -0.09,
+  "pharma x pharma": 0.155
+ },
+ "late herbal IT word (to main, to pharma, n)": {
+  "('O', '1')": [
+   -0.564,
+   -0.084,
+   339
+  ],
+  "('Q', '1')": [
+   -0.422,
+   -0.215,
+   250
+  ],
+  "main sheets nearer pharma": "2/22",
+  "main x main": -0.166,
+  "main x pharma": -0.481,
+  "pharma x pharma": 0.05
+ },
+ "late herbal ZL glyph (to main, to pharma, n)": {
+  "('O', '1')": [
+   -0.095,
+   0.142,
+   336
+  ],
+  "('Q', '1')": [
+   -0.04,
+   0.029,
+   242
+  ],
+  "main sheets nearer pharma": "1/22",
+  "main x main": 0.033,
+  "main x pharma": -0.091,
+  "pharma x pharma": 0.157
+ },
+ "late herbal ZL word (to main, to pharma, n)": {
+  "('O', '1')": [
+   -0.576,
+   -0.08,
+   336
+  ],
+  "('Q', '1')": [
+   -0.43,
+   -0.217,
+   242
+  ],
+  "main sheets nearer pharma": "2/22",
+  "main x main": -0.158,
+  "main x pharma": -0.469,
+  "pharma x pharma": 0.076
+ },
+ "repeat IT Bio h2": {
+  "lag123": [
+   [
+    1.13,
+    0.87,
+    1.43,
+    62
+   ],
+   [
+    1.64,
+    1.27,
+    2.05,
+    78
+   ],
+   [
+    1.49,
+    1.17,
+    1.82,
+    60
+   ]
+  ],
+  "top5": [
+   [
+    "qokeedy",
+    7
+   ],
+   [
+    "qokedy",
+    7
+   ],
+   [
+    "ol",
+    6
+   ],
+   [
+    "qol",
+    4
+   ],
+   [
+    "shedy",
+    3
+   ]
+  ],
+  "without_top5": [
+   1.16,
+   0.91,
+   1.47,
+   35
+  ]
+ },
+ "repeat IT HerbA h1": {
+  "lag123": [
+   [
+    1.23,
+    0.86,
+    1.6,
+    44
+   ],
+   [
+    0.89,
+    0.56,
+    1.19,
+    25
+   ],
+   [
+    1.21,
+    0.81,
+    1.62,
+    25
+   ]
+  ],
+  "top5": [
+   [
+    "chol",
+    12
+   ],
+   [
+    "daiin",
+    9
+   ],
+   [
+    "chor",
+    3
+   ],
+   [
+    "shol",
+    2
+   ],
+   [
+    "shor",
+    2
+   ]
+  ],
+  "without_top5": [
+   1.15,
+   0.62,
+   1.68,
+   16
+  ]
+ },
+ "repeat IT HerbB h2": {
+  "lag123": [
+   [
+    0.88,
+    0.39,
+    1.32,
+    7
+   ],
+   [
+    0.58,
+    0.14,
+    1.04,
+    4
+   ],
+   [
+    1.35,
+    0.4,
+    2.43,
+    8
+   ]
+  ],
+  "top5": [
+   [
+    "qotedy",
+    1
+   ],
+   [
+    "okedy",
+    1
+   ],
+   [
+    "okaiin",
+    1
+   ],
+   [
+    "sheky",
+    1
+   ],
+   [
+    "chedy",
+    1
+   ]
+  ],
+  "without_top5": [
+   0.29,
+   0.0,
+   0.68,
+   2
+  ]
+ },
+ "repeat IT Pharma h1": {
+  "lag123": [
+   [
+    1.56,
+    0.96,
+    2.23,
+    16
+   ],
+   [
+    2.09,
+    1.45,
+    2.64,
+    19
+   ],
+   [
+    1.64,
+    0.75,
+    2.78,
+    13
+   ]
+  ],
+  "top5": [
+   [
+    "daiin",
+    3
+   ],
+   [
+    "okeol",
+    2
+   ],
+   [
+    "qoekol",
+    1
+   ],
+   [
+    "qokol",
+    1
+   ],
+   [
+    "ykeey",
+    1
+   ]
+  ],
+  "without_top5": [
+   1.14,
+   0.52,
+   2.05,
+   8
+  ]
+ },
+ "repeat IT Stars h3": {
+  "lag123": [
+   [
+    1.71,
+    1.28,
+    2.11,
+    77
+   ],
+   [
+    1.74,
+    1.35,
+    2.22,
+    70
+   ],
+   [
+    1.68,
+    1.36,
+    2.02,
+    59
+   ]
+  ],
+  "top5": [
+   [
+    "qokeedy",
+    11
+   ],
+   [
+    "qokeey",
+    10
+   ],
+   [
+    "ar",
+    7
+   ],
+   [
+    "chedy",
+    5
+   ],
+   [
+    "okeey",
+    3
+   ]
+  ],
+  "without_top5": [
+   1.24,
+   0.84,
+   1.7,
+   41
+  ]
+ },
+ "repeat ZL Bio h2": {
+  "lag123": [
+   [
+    1.11,
+    0.85,
+    1.42,
+    57
+   ],
+   [
+    1.64,
+    1.28,
+    2.1,
+    73
+   ],
+   [
+    1.51,
+    1.22,
+    1.78,
+    57
+   ]
+  ],
+  "top5": [
+   [
+    "qokeedy",
+    8
+   ],
+   [
+    "qokedy",
+    6
+   ],
+   [
+    "ol",
+    5
+   ],
+   [
+    "qol",
+    4
+   ],
+   [
+    "qotedy",
+    3
+   ]
+  ],
+  "without_top5": [
+   0.9,
+   0.72,
+   1.11,
+   31
+  ]
+ },
+ "repeat ZL HerbA h1": {
+  "lag123": [
+   [
+    0.98,
+    0.65,
+    1.33,
+    33
+   ],
+   [
+    0.94,
+    0.57,
+    1.3,
+    25
+   ],
+   [
+    1.31,
+    0.84,
+    1.79,
+    26
+   ]
+  ],
+  "top5": [
+   [
+    "chol",
+    8
+   ],
+   [
+    "dy",
+    3
+   ],
+   [
+    "chor",
+    3
+   ],
+   [
+    "daiin",
+    3
+   ],
+   [
+    "shol",
+    2
+   ]
+  ],
+  "without_top5": [
+   1.03,
+   0.59,
+   1.58,
+   14
+  ]
+ },
+ "repeat ZL HerbB h2": {
+  "lag123": [
+   [
+    0.88,
+    0.41,
+    1.4,
+    7
+   ],
+   [
+    0.57,
+    0.13,
+    1.09,
+    4
+   ],
+   [
+    1.0,
+    0.0,
+    2.0,
+    6
+   ]
+  ],
+  "top5": [
+   [
+    "qotedy",
+    1
+   ],
+   [
+    "okedy",
+    1
+   ],
+   [
+    "ar",
+    1
+   ],
+   [
+    "okaiin",
+    1
+   ],
+   [
+    "yty",
+    1
+   ]
+  ],
+  "without_top5": [
+   0.28,
+   0.0,
+   0.66,
+   2
+  ]
+ },
+ "repeat ZL Pharma h1": {
+  "lag123": [
+   [
+    1.16,
+    0.6,
+    1.92,
+    14
+   ],
+   [
+    1.57,
+    0.9,
+    2.3,
+    17
+   ],
+   [
+    1.56,
+    0.62,
+    2.87,
+    15
+   ]
+  ],
+  "top5": [
+   [
+    "chol",
+    2
+   ],
+   [
+    "okey",
+    2
+   ],
+   [
+    "qoekol",
+    1
+   ],
+   [
+    "qokol",
+    1
+   ],
+   [
+    "daiin",
+    1
+   ]
+  ],
+  "without_top5": [
+   0.94,
+   0.36,
+   1.77,
+   7
+  ]
+ },
+ "repeat ZL Stars h3": {
+  "lag123": [
+   [
+    1.67,
+    1.29,
+    2.07,
+    74
+   ],
+   [
+    1.87,
+    1.53,
+    2.29,
+    74
+   ],
+   [
+    1.67,
+    1.21,
+    2.1,
+    58
+   ]
+  ],
+  "top5": [
+   [
+    "qokeedy",
+    10
+   ],
+   [
+    "qokeey",
+    9
+   ],
+   [
+    "ar",
+    5
+   ],
+   [
+    "chedy",
+    5
+   ],
+   [
+    "okeey",
+    4
+   ]
+  ],
+  "without_top5": [
+   1.25,
+   0.87,
+   1.68,
+   41
+  ]
+ },
+ "slope IT EVA next line A": [
+  0.108,
+  -0.022,
+  0.261,
+  "perm p two-sided",
+  0.169,
+  706
+ ],
+ "slope IT EVA next line B": [
+  0.098,
+  -0.046,
+  0.256,
+  "perm p two-sided",
+  0.1,
+  1616
+ ],
+ "slope IT EVA next line all": [
+  0.097,
+  -0.002,
+  0.206,
+  "perm p two-sided",
+  0.066,
+  2359
+ ],
+ "slope IT EVA two lines on A": [
+  0.089,
+  -0.09,
+  0.249,
+  "perm p two-sided",
+  0.329,
+  556
+ ],
+ "slope IT EVA two lines on B": [
+  0.161,
+  0.012,
+  0.329,
+  "perm p two-sided",
+  0.03,
+  1195
+ ],
+ "slope IT EVA two lines on all": [
+  0.131,
+  0.014,
+  0.262,
+  "perm p two-sided",
+  0.053,
+  1769
+ ],
+ "slope IT ink next line A": [
+  0.106,
+  -0.077,
+  0.268,
+  "perm p two-sided",
+  0.216,
+  711
+ ],
+ "slope IT ink next line B": [
+  0.144,
+  -0.039,
+  0.323,
+  "perm p two-sided",
+  0.047,
+  1610
+ ],
+ "slope IT ink next line all": [
+  0.126,
+  -0.006,
+  0.261,
+  "perm p two-sided",
+  0.02,
+  2362
+ ],
+ "slope IT ink two lines on A": [
+  0.021,
+  -0.136,
+  0.172,
+  "perm p two-sided",
+  0.801,
+  559
+ ],
+ "slope IT ink two lines on B": [
+  0.269,
+  0.071,
+  0.459,
+  "perm p two-sided",
+  0.003,
+  1189
+ ],
+ "slope IT ink two lines on all": [
+  0.183,
+  0.045,
+  0.331,
+  "perm p two-sided",
+  0.003,
+  1766
+ ],
+ "slope ZL EVA next line A": [
+  0.066,
+  -0.077,
+  0.213,
+  "perm p two-sided",
+  0.412,
+  663
+ ],
+ "slope ZL EVA next line B": [
+  0.161,
+  0.019,
+  0.289,
+  "perm p two-sided",
+  0.017,
+  1484
+ ],
+ "slope ZL EVA next line all": [
+  0.135,
+  0.031,
+  0.243,
+  "perm p two-sided",
+  0.013,
+  2180
+ ],
+ "slope ZL EVA two lines on A": [
+  0.055,
+  -0.141,
+  0.241,
+  "perm p two-sided",
+  0.565,
+  512
+ ],
+ "slope ZL EVA two lines on B": [
+  0.205,
+  0.046,
+  0.373,
+  "perm p two-sided",
+  0.003,
+  1086
+ ],
+ "slope ZL EVA two lines on all": [
+  0.154,
+  0.03,
+  0.302,
+  "perm p two-sided",
+  0.02,
+  1615
+ ],
+ "slope ZL ink next line A": [
+  0.12,
+  -0.044,
+  0.254,
+  "perm p two-sided",
+  0.199,
+  664
+ ],
+ "slope ZL ink next line B": [
+  0.209,
+  0.038,
+  0.373,
+  "perm p two-sided",
+  0.01,
+  1478
+ ],
+ "slope ZL ink next line all": [
+  0.183,
+  0.047,
+  0.31,
+  "perm p two-sided",
+  0.003,
+  2175
+ ],
+ "slope ZL ink two lines on A": [
+  0.002,
+  -0.203,
+  0.184,
+  "perm p two-sided",
+  0.973,
+  515
+ ],
+ "slope ZL ink two lines on B": [
+  0.279,
+  0.119,
+  0.469,
+  "perm p two-sided",
+  0.007,
+  1079
+ ],
+ "slope ZL ink two lines on all": [
+  0.195,
+  0.062,
+  0.33,
+  "perm p two-sided",
+  0.003,
+  1609
+ ]
+}

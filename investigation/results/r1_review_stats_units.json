@@ -1,0 +1,286 @@
+{
+ "1 IT Bio h2": {
+  "exact | recto-verso, same leaf": [
+   2.02,
+   1.55,
+   2.76
+  ],
+  "exact | verso-recto, new leaf": [
+   1.43,
+   1.06,
+   2.02
+  ],
+  "near | recto-verso, same leaf": [
+   1.26,
+   1.04,
+   1.57
+  ],
+  "near | verso-recto, new leaf": [
+   1.15,
+   0.97,
+   1.43
+  ]
+ },
+ "1 IT HerbA h1": {
+  "exact | recto-verso, same leaf": [
+   1.06,
+   0.88,
+   1.31
+  ],
+  "exact | verso-recto, new leaf": [
+   1.12,
+   0.92,
+   1.43
+  ],
+  "near | recto-verso, same leaf": [
+   1.16,
+   1.05,
+   1.28
+  ],
+  "near | verso-recto, new leaf": [
+   1.22,
+   1.05,
+   1.46
+  ]
+ },
+ "1 IT Stars h3": {
+  "exact | recto-verso, same leaf": [
+   0.97,
+   0.63,
+   1.85
+  ],
+  "exact | verso-recto, new leaf": [
+   1.65,
+   1.22,
+   2.28
+  ],
+  "near | recto-verso, same leaf": [
+   1.05,
+   0.87,
+   1.32
+  ],
+  "near | verso-recto, new leaf": [
+   1.23,
+   0.94,
+   1.7
+  ]
+ },
+ "1 ZL Bio h2": {
+  "exact | recto-verso, same leaf": [
+   1.8,
+   1.42,
+   2.32
+  ],
+  "exact | verso-recto, new leaf": [
+   1.29,
+   0.93,
+   1.89
+  ],
+  "near | recto-verso, same leaf": [
+   1.22,
+   0.97,
+   1.51
+  ],
+  "near | verso-recto, new leaf": [
+   1.12,
+   0.91,
+   1.4
+  ]
+ },
+ "1 ZL HerbA h1": {
+  "exact | recto-verso, same leaf": [
+   1.06,
+   0.87,
+   1.31
+  ],
+  "exact | verso-recto, new leaf": [
+   1.2,
+   0.95,
+   1.5
+  ],
+  "near | recto-verso, same leaf": [
+   1.15,
+   1.04,
+   1.26
+  ],
+  "near | verso-recto, new leaf": [
+   1.15,
+   0.98,
+   1.36
+  ]
+ },
+ "1 ZL Stars h3": {
+  "exact | recto-verso, same leaf": [
+   0.91,
+   0.58,
+   1.6
+  ],
+  "exact | verso-recto, new leaf": [
+   1.65,
+   1.18,
+   2.64
+  ],
+  "near | recto-verso, same leaf": [
+   1.06,
+   0.86,
+   1.32
+  ],
+  "near | verso-recto, new leaf": [
+   1.2,
+   0.96,
+   1.66
+  ]
+ },
+ "1 macer one plant a page": {
+  "exact | recto-verso, same leaf": [
+   1.2,
+   0.96,
+   1.53
+  ],
+  "exact | verso-recto, new leaf": [
+   1.22,
+   0.92,
+   1.61
+  ],
+  "near | recto-verso, same leaf": [
+   1.18,
+   0.96,
+   1.51
+  ],
+  "near | verso-recto, new leaf": [
+   1.08,
+   0.8,
+   1.51
+  ]
+ },
+ "2 IT": {
+  "adjacent, other folio mean": 0.048,
+  "all r": -0.479,
+  "different folio r": -0.563,
+  "folio-order permutation p (of 24)": 0.042,
+  "other folio mean": 0.002,
+  "same folio mean": -0.001,
+  "same folio r": -0.711
+ },
+ "2 IT by panel": {
+  "f70v1": [
+   0.6,
+   0.13
+  ],
+  "f70v2": [
+   0.6,
+   0.1
+  ],
+  "f71r": [
+   0.73,
+   0.4
+  ],
+  "f71v": [
+   0.67,
+   0.0
+  ],
+  "f72r1": [
+   0.67,
+   0.07
+  ],
+  "f72r2": [
+   0.69,
+   0.1
+  ],
+  "f72r3": [
+   0.57,
+   0.23
+  ],
+  "f72v1": [
+   0.1,
+   0.63
+  ],
+  "f72v2": [
+   0.2,
+   0.7
+  ],
+  "f72v3": [
+   0.21,
+   0.39
+  ],
+  "f73r": [
+   0.28,
+   0.38
+  ],
+  "f73v": [
+   0.13,
+   0.6
+  ]
+ },
+ "2 ZL": {
+  "adjacent, other folio mean": 0.053,
+  "all r": -0.53,
+  "different folio r": -0.596,
+  "folio-order permutation p (of 24)": 0.083,
+  "other folio mean": 0.0,
+  "same folio mean": 0.004,
+  "same folio r": -0.651
+ },
+ "2 ZL by panel": {
+  "f70v1": [
+   0.73,
+   0.13
+  ],
+  "f70v2": [
+   0.66,
+   0.1
+  ],
+  "f71r": [
+   0.73,
+   0.4
+  ],
+  "f71v": [
+   0.73,
+   0.0
+  ],
+  "f72r1": [
+   0.67,
+   0.07
+  ],
+  "f72r2": [
+   0.69,
+   0.07
+  ],
+  "f72r3": [
+   0.62,
+   0.24
+  ],
+  "f72v1": [
+   0.15,
+   0.67
+  ],
+  "f72v2": [
+   0.21,
+   0.66
+  ],
+  "f72v3": [
+   0.38,
+   0.34
+  ],
+  "f73r": [
+   0.3,
+   0.5
+  ],
+  "f73v": [
+   0.14,
+   0.66
+  ]
+ },
+ "3 late herbal bifolia": {
+  "f87r": "O/1",
+  "f87v": "O/1",
+  "f90r1": "O/1",
+  "f90r2": "O/1",
+  "f90v1": "O/1",
+  "f90v2": "O/1",
+  "f93r": "Q/1",
+  "f93v": "Q/1",
+  "f96r": "Q/1",
+  "f96v": "Q/1"
+ }
+}

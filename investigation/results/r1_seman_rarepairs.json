@@ -1,0 +1,716 @@
+{
+ "Bio/2 IT": {
+  "R2": 1.4,
+  "R2_ci": [
+   0.7,
+   2.46
+  ],
+  "Rnear": 1.29,
+  "Rnear_ci": [
+   0.97,
+   1.72
+  ],
+  "near_pairs": 1600,
+  "near_same": 112,
+  "pages": 19,
+  "same": 12,
+  "twice": 158
+ },
+ "Bio/2 ZL": {
+  "R2": 1.27,
+  "R2_ci": [
+   0.51,
+   2.15
+  ],
+  "Rnear": 1.43,
+  "Rnear_ci": [
+   1.01,
+   1.83
+  ],
+  "near_pairs": 1552,
+  "near_same": 120,
+  "pages": 19,
+  "same": 10,
+  "twice": 146
+ },
+ "Bio/2 controls": {
+  "ar_avicenna": [
+   7.47,
+   3.72
+  ],
+  "ar_quran": [
+   5.48,
+   2.72
+  ],
+  "cak_annals": [
+   7.22,
+   2.16
+  ],
+  "cu_marianus": [
+   7.76,
+   3.41
+  ],
+  "de_herbarium": [
+   4.16,
+   2.27
+  ],
+  "de_luther_nt": [
+   8.71,
+   3.02
+  ],
+  "en_culpeper_herbal": [
+   3.58,
+   1.63
+  ],
+  "fi_kalevala": [
+   7.03,
+   2.67
+  ],
+  "he_nt": [
+   6.84,
+   3.44
+  ],
+  "it_artusi_recipes": [
+   3.91,
+   1.73
+  ],
+  "it_dante": [
+   2.16,
+   2.56
+  ],
+  "it_pittura": [
+   5.44,
+   2.14
+  ],
+  "la_abbrev_pliny": [
+   4.77,
+   3.07
+  ],
+  "la_apicius_recipes": [
+   8.55,
+   6.94
+  ],
+  "la_macer_herbal": [
+   1.72,
+   1.5
+  ],
+  "la_pliny": [
+   4.91,
+   2.78
+  ],
+  "la_vulgate_nt": [
+   8.45,
+   3.27
+  ],
+  "mi_nt": [
+   9.31,
+   1.62
+  ],
+  "naibbe_pliny": [
+   0.65,
+   1.03
+  ],
+  "nl_cruydeboeck": [
+   5.77,
+   2.9
+  ],
+  "timm": [
+   7.65,
+   3.36
+  ],
+  "tl_nt": [
+   9.46,
+   2.31
+  ],
+  "tr_nt": [
+   7.13,
+   3.63
+  ],
+  "v12": [
+   2.64,
+   1.35
+  ],
+  "v13": [
+   2.92,
+   1.09
+  ],
+  "zh_pinyin_matthew": [
+   7.38,
+   1.26
+  ]
+ },
+ "HerbalA/1 IT": {
+  "R2": 2.78,
+  "R2_ci": [
+   0.93,
+   4.48
+  ],
+  "Rnear": 2.65,
+  "Rnear_ci": [
+   2.09,
+   3.33
+  ],
+  "near_pairs": 3560,
+  "near_same": 105,
+  "pages": 95,
+  "same": 9,
+  "twice": 291
+ },
+ "HerbalA/1 ZL": {
+  "R2": 1.73,
+  "R2_ci": [
+   0.58,
+   3.17
+  ],
+  "Rnear": 2.32,
+  "Rnear_ci": [
+   1.7,
+   2.87
+  ],
+  "near_pairs": 3678,
+  "near_same": 95,
+  "pages": 95,
+  "same": 6,
+  "twice": 312
+ },
+ "HerbalA/1 controls": {
+  "ar_avicenna": [
+   20.3,
+   8.17
+  ],
+  "ar_quran": [
+   15.2,
+   6.46
+  ],
+  "cak_annals": [
+   16.47,
+   4.3
+  ],
+  "cu_marianus": [
+   21.31,
+   8.46
+  ],
+  "de_herbarium": [
+   8.54,
+   2.95
+  ],
+  "de_luther_nt": [
+   28.01,
+   6.12
+  ],
+  "en_culpeper_herbal": [
+   9.23,
+   2.72
+  ],
+  "fi_kalevala": [
+   18.63,
+   6.88
+  ],
+  "he_nt": [
+   18.32,
+   7.83
+  ],
+  "it_artusi_recipes": [
+   7.61,
+   3.05
+  ],
+  "it_dante": [
+   5.73,
+   6.65
+  ],
+  "it_pittura": [
+   13.51,
+   4.43
+  ],
+  "la_abbrev_pliny": [
+   12.82,
+   5.74
+  ],
+  "la_apicius_recipes": [
+   15.72,
+   17.15
+  ],
+  "la_macer_herbal": [
+   3.73,
+   1.81
+  ],
+  "la_pliny": [
+   12.75,
+   5.87
+  ],
+  "la_vulgate_nt": [
+   28.23,
+   7.53
+  ],
+  "mi_nt": [
+   35.62,
+   3.89
+  ],
+  "naibbe_pliny": [
+   0.9,
+   1.2
+  ],
+  "nl_cruydeboeck": [
+   11.92,
+   4.79
+  ],
+  "timm": [
+   17.12,
+   6.77
+  ],
+  "tl_nt": [
+   25.58,
+   2.97
+  ],
+  "tr_nt": [
+   23.53,
+   7.98
+  ],
+  "v12": [
+   8.08,
+   1.73
+  ],
+  "v13": [
+   6.3,
+   1.52
+  ],
+  "zh_pinyin_matthew": [
+   22.15,
+   2.09
+  ]
+ },
+ "HerbalB/2 IT": {
+  "R2": 1.5,
+  "R2_ci": [
+   0.5,
+   2.76
+  ],
+  "Rnear": 1.49,
+  "Rnear_ci": [
+   1.01,
+   2.03
+  ],
+  "near_pairs": 1280,
+  "near_same": 99,
+  "pages": 20,
+  "same": 9,
+  "twice": 115
+ },
+ "HerbalB/2 ZL": {
+  "R2": 1.5,
+  "R2_ci": [
+   0.75,
+   2.43
+  ],
+  "Rnear": 1.41,
+  "Rnear_ci": [
+   0.98,
+   1.86
+  ],
+  "near_pairs": 1091,
+  "near_same": 80,
+  "pages": 20,
+  "same": 8,
+  "twice": 103
+ },
+ "HerbalB/2 controls": {
+  "ar_avicenna": [
+   5.83,
+   4.17
+  ],
+  "ar_quran": [
+   4.24,
+   2.94
+  ],
+  "cak_annals": [
+   5.75,
+   1.89
+  ],
+  "cu_marianus": [
+   6.81,
+   4.21
+  ],
+  "de_herbarium": [
+   2.66,
+   2.07
+  ],
+  "de_luther_nt": [
+   7.3,
+   2.95
+  ],
+  "en_culpeper_herbal": [
+   4.72,
+   1.48
+  ],
+  "fi_kalevala": [
+   7.81,
+   3.26
+  ],
+  "he_nt": [
+   6.12,
+   4.25
+  ],
+  "it_artusi_recipes": [
+   3.92,
+   3.05
+  ],
+  "it_dante": [
+   1.27,
+   2.52
+  ],
+  "it_pittura": [
+   2.58,
+   2.3
+  ],
+  "la_abbrev_pliny": [
+   3.43,
+   3.41
+  ],
+  "la_apicius_recipes": [
+   4.63,
+   7.63
+  ],
+  "la_macer_herbal": [
+   1.72,
+   1.04
+  ],
+  "la_pliny": [
+   4.0,
+   2.35
+  ],
+  "la_vulgate_nt": [
+   8.25,
+   2.96
+  ],
+  "mi_nt": [
+   10.52,
+   1.7
+  ],
+  "nah_nican": [
+   4.54,
+   1.54
+  ],
+  "naibbe_pliny": [
+   0.61,
+   0.86
+  ],
+  "nl_cruydeboeck": [
+   3.63,
+   1.52
+  ],
+  "timm": [
+   3.62,
+   3.17
+  ],
+  "tl_nt": [
+   9.15,
+   1.4
+  ],
+  "tr_nt": [
+   6.09,
+   3.71
+  ],
+  "v12": [
+   2.66,
+   1.38
+  ],
+  "v13": [
+   1.85,
+   0.95
+  ],
+  "zh_pinyin_matthew": [
+   4.98,
+   1.27
+  ]
+ },
+ "PharmaA/1 IT": {
+  "R2": 1.19,
+  "R2_ci": [
+   0.17,
+   2.37
+  ],
+  "Rnear": 1.35,
+  "Rnear_ci": [
+   1.08,
+   1.64
+  ],
+  "near_pairs": 919,
+  "near_same": 82,
+  "pages": 16,
+  "same": 7,
+  "twice": 89
+ },
+ "PharmaA/1 ZL": {
+  "R2": 1.74,
+  "R2_ci": [
+   0.94,
+   2.75
+  ],
+  "Rnear": 1.33,
+  "Rnear_ci": [
+   0.93,
+   1.65
+  ],
+  "near_pairs": 1028,
+  "near_same": 91,
+  "pages": 16,
+  "same": 13,
+  "twice": 112
+ },
+ "PharmaA/1 controls": {
+  "ar_avicenna": [
+   5.0,
+   2.95
+  ],
+  "ar_quran": [
+   4.54,
+   2.35
+  ],
+  "cak_annals": [
+   4.92,
+   1.78
+  ],
+  "cu_marianus": [
+   6.36,
+   4.05
+  ],
+  "de_herbarium": [
+   3.55,
+   2.05
+  ],
+  "de_luther_nt": [
+   6.96,
+   1.47
+  ],
+  "en_culpeper_herbal": [
+   4.03,
+   1.7
+  ],
+  "fi_kalevala": [
+   6.69,
+   3.14
+  ],
+  "he_nt": [
+   5.86,
+   3.44
+  ],
+  "it_artusi_recipes": [
+   2.82,
+   1.92
+  ],
+  "it_dante": [
+   1.47,
+   2.12
+  ],
+  "it_pittura": [
+   3.19,
+   2.61
+  ],
+  "la_abbrev_pliny": [
+   3.9,
+   2.68
+  ],
+  "la_apicius_recipes": [
+   6.15,
+   6.58
+  ],
+  "la_macer_herbal": [
+   1.65,
+   1.01
+  ],
+  "la_pliny": [
+   3.18,
+   2.48
+  ],
+  "la_vulgate_nt": [
+   7.22,
+   3.28
+  ],
+  "mi_nt": [
+   8.29,
+   1.29
+  ],
+  "nah_nican": [
+   3.8,
+   1.41
+  ],
+  "naibbe_pliny": [
+   0.73,
+   0.88
+  ],
+  "nl_cruydeboeck": [
+   3.74,
+   1.55
+  ],
+  "timm": [
+   3.85,
+   3.25
+  ],
+  "tl_nt": [
+   8.12,
+   2.28
+  ],
+  "tr_nt": [
+   5.38,
+   3.56
+  ],
+  "v12": [
+   3.36,
+   1.58
+  ],
+  "v13": [
+   2.16,
+   0.94
+  ],
+  "zh_pinyin_matthew": [
+   4.07,
+   1.4
+  ]
+ },
+ "Stars/3 IT": {
+  "R2": 2.44,
+  "R2_ci": [
+   1.62,
+   3.3
+  ],
+  "Rnear": 1.79,
+  "Rnear_ci": [
+   1.47,
+   2.15
+  ],
+  "near_pairs": 4221,
+  "near_same": 349,
+  "pages": 22,
+  "same": 37,
+  "twice": 327
+ },
+ "Stars/3 ZL": {
+  "R2": 2.29,
+  "R2_ci": [
+   1.6,
+   3.01
+  ],
+  "Rnear": 1.74,
+  "Rnear_ci": [
+   1.47,
+   2.01
+  ],
+  "near_pairs": 4082,
+  "near_same": 329,
+  "pages": 22,
+  "same": 35,
+  "twice": 330
+ },
+ "Stars/3 controls": {
+  "ar_avicenna": [
+   8.71,
+   3.93
+  ],
+  "ar_quran": [
+   5.88,
+   2.52
+  ],
+  "cak_annals": [
+   6.91,
+   1.97
+  ],
+  "cu_marianus": [
+   7.14,
+   3.24
+  ],
+  "de_herbarium": [
+   5.02,
+   3.68
+  ],
+  "de_luther_nt": [
+   8.71,
+   3.59
+  ],
+  "en_culpeper_herbal": [
+   3.8,
+   1.96
+  ],
+  "fi_kalevala": [
+   8.69,
+   3.0
+  ],
+  "he_nt": [
+   6.33,
+   2.91
+  ],
+  "it_artusi_recipes": [
+   3.83,
+   1.73
+  ],
+  "it_dante": [
+   1.98,
+   2.54
+  ],
+  "it_pittura": [
+   5.55,
+   2.74
+  ],
+  "la_abbrev_pliny": [
+   6.36,
+   3.19
+  ],
+  "la_apicius_recipes": [
+   9.66,
+   8.55
+  ],
+  "la_macer_herbal": [
+   2.37,
+   1.87
+  ],
+  "la_pliny": [
+   5.89,
+   3.27
+  ],
+  "la_vulgate_nt": [
+   7.64,
+   3.09
+  ],
+  "mi_nt": [
+   10.66,
+   1.68
+  ],
+  "naibbe_pliny": [
+   0.9,
+   0.99
+  ],
+  "nl_cruydeboeck": [
+   5.41,
+   2.71
+  ],
+  "timm": [
+   9.81,
+   4.09
+  ],
+  "tl_nt": [
+   9.74,
+   1.53
+  ],
+  "tr_nt": [
+   7.77,
+   3.13
+  ],
+  "v12": [
+   3.94,
+   1.53
+  ],
+  "v13": [
+   2.62,
+   1.25
+  ],
+  "zh_pinyin_matthew": [
+   7.92,
+   1.82
+  ]
+ },
+ "gibberish, 84-token pages within volunteer": {
+  "expected": 162.3,
+  "observed": 210,
+  "pages_each": 3.2,
+  "volunteers": 36
+ }
+}

@@ -1,0 +1,470 @@
+{
+ "IT|bench": {
+  "across_one_apart": 0.1570706024310275,
+  "across_touching": 0.19284483253934448,
+  "h2": 2.215222144598793,
+  "inside_one_apart": 0.9113475606248559,
+  "inside_touching": 1.4458964341855949,
+  "separated_repeat": 0.17302553205190122,
+  "signs": 27
+ },
+ "IT|eva": {
+  "across_one_apart": 0.15227890041830275,
+  "across_touching": 0.19081867545289027,
+  "h2": 2.0796379985835785,
+  "inside_one_apart": 0.9300228240632091,
+  "inside_touching": 1.5247962618870996,
+  "separated_repeat": 0.2045475988300783,
+  "signs": 21
+ },
+ "IT|runs": {
+  "across_one_apart": 0.1487166547708235,
+  "across_touching": 0.19813574697882005,
+  "h2": 2.4641643447982764,
+  "inside_one_apart": 0.7577579656581833,
+  "inside_touching": 1.378902401624775,
+  "separated_repeat": 0.1727947238252267,
+  "signs": 45
+ },
+ "ZL/A_herbal_h1|bench": {
+  "across_one_apart": 0.10182474074858283,
+  "across_touching": 0.12981115486428874,
+  "h2": 2.2790644078716964,
+  "inside_one_apart": 0.8927354530936611,
+  "inside_touching": 1.4207458689112973,
+  "separated_repeat": 0.2102016250376166,
+  "signs": 30
+ },
+ "ZL/B_bath_h2|bench": {
+  "across_one_apart": 0.25321763414978826,
+  "across_touching": 0.28059783350196027,
+  "h2": 1.772462446534946,
+  "inside_one_apart": 1.160214303880072,
+  "inside_touching": 1.6548151926004822,
+  "separated_repeat": 0.10857956568173727,
+  "signs": 27
+ },
+ "ZL/B_herbal_h2|bench": {
+  "across_one_apart": 0.17469257440600444,
+  "across_touching": 0.22816889335627938,
+  "h2": 2.1182126704535884,
+  "inside_one_apart": 0.9368508619060488,
+  "inside_touching": 1.4678356661778922,
+  "separated_repeat": 0.15578635014836795,
+  "signs": 26
+ },
+ "ZL/B_stars_h3|bench": {
+  "across_one_apart": 0.1821646866832346,
+  "across_touching": 0.24631985916834293,
+  "h2": 2.0497237904599674,
+  "inside_one_apart": 0.9952858783113403,
+  "inside_touching": 1.4933469770650951,
+  "separated_repeat": 0.14798682672899183,
+  "signs": 28
+ },
+ "ZL|bench": {
+  "across_one_apart": 0.15624781757523346,
+  "across_touching": 0.19928382936248018,
+  "h2": 2.2046525707583786,
+  "inside_one_apart": 0.950266818313741,
+  "inside_touching": 1.4553904103885857,
+  "separated_repeat": 0.1685049617699691,
+  "signs": 31
+ },
+ "ZL|eva": {
+  "across_one_apart": 0.14797594870612296,
+  "across_touching": 0.19334659487212755,
+  "h2": 2.0657556732399898,
+  "inside_one_apart": 0.9493787915191716,
+  "inside_touching": 1.5411563150191954,
+  "separated_repeat": 0.19960599898322318,
+  "signs": 25
+ },
+ "ZL|runs": {
+  "across_one_apart": 0.14062634310201708,
+  "across_touching": 0.19736096601415834,
+  "h2": 2.45317787651492,
+  "inside_one_apart": 0.7482621457856843,
+  "inside_touching": 1.3699204040527193,
+  "separated_repeat": 0.1686163101604278,
+  "signs": 48
+ },
+ "anagram:de_luther_nt": {
+  "across_one_apart": 0.05354952938865376,
+  "across_touching": 0.04546831189984821,
+  "h2": 2.69457696582806,
+  "inside_one_apart": 0.7767688763517077,
+  "inside_touching": 1.2177493170933633,
+  "separated_repeat": 0.0,
+  "signs": 30
+ },
+ "anagram:he_nt": {
+  "across_one_apart": 0.018456178030054074,
+  "across_touching": 0.018894872359028553,
+  "h2": 3.0373535096908224,
+  "inside_one_apart": 0.44286427313607396,
+  "inside_touching": 1.0259334066022392,
+  "separated_repeat": 0.0,
+  "signs": 28
+ },
+ "anagram:it_dante": {
+  "across_one_apart": 0.034651913774634044,
+  "across_touching": 0.05052448927938022,
+  "h2": 2.83399569307632,
+  "inside_one_apart": 0.7404226649756636,
+  "inside_touching": 1.3027343424938083,
+  "separated_repeat": 0.0,
+  "signs": 35
+ },
+ "anagram:la_pliny": {
+  "across_one_apart": 0.019249383324967832,
+  "across_touching": 0.019050328286782905,
+  "h2": 2.600333063011019,
+  "inside_one_apart": 0.8332612970809714,
+  "inside_touching": 1.3843492974902807,
+  "separated_repeat": 0.0,
+  "signs": 73
+ },
+ "ar_avicenna": {
+  "across_one_apart": 0.088840362310221,
+  "across_touching": 0.07443072214232818,
+  "h2": 3.7738043175080547,
+  "inside_one_apart": 0.43384247803275766,
+  "inside_touching": 0.6754529551926224,
+  "separated_repeat": 0.27503860379933204,
+  "signs": 50
+ },
+ "ar_quran": {
+  "across_one_apart": 0.12154000510689014,
+  "across_touching": 0.0888664807478318,
+  "h2": 3.638303206102658,
+  "inside_one_apart": 0.36458453581556544,
+  "inside_touching": 0.6431351816791512,
+  "separated_repeat": 0.22248159454121028,
+  "signs": 36
+ },
+ "cak_annals": {
+  "across_one_apart": 0.12558200622694174,
+  "across_touching": 0.10946468907859463,
+  "h2": 2.8506042120755692,
+  "inside_one_apart": 0.7178246265234919,
+  "inside_touching": 0.9432620260100306,
+  "separated_repeat": 0.44864160774097506,
+  "signs": 27
+ },
+ "cu_marianus": {
+  "across_one_apart": 0.07760047721296762,
+  "across_touching": 0.05029351281691459,
+  "h2": 3.4444468856406676,
+  "inside_one_apart": 0.5783280532228006,
+  "inside_touching": 1.09631823398561,
+  "separated_repeat": 0.307357809952068,
+  "signs": 43
+ },
+ "de_herbarium": {
+  "across_one_apart": 0.07981308829646738,
+  "across_touching": 0.08571330886248543,
+  "h2": 3.0204468341571484,
+  "inside_one_apart": 0.5750142709898933,
+  "inside_touching": 1.0979346901452467,
+  "separated_repeat": 0.28992363877822047,
+  "signs": 48
+ },
+ "de_luther_nt": {
+  "across_one_apart": 0.08433701062162405,
+  "across_touching": 0.08530394752842249,
+  "h2": 2.8702854888498655,
+  "inside_one_apart": 0.55224440245194,
+  "inside_touching": 1.0023131493534423,
+  "separated_repeat": 0.2874762808349146,
+  "signs": 30
+ },
+ "en_culpeper_herbal": {
+  "across_one_apart": 0.1011783418707663,
+  "across_touching": 0.08311118518983329,
+  "h2": 3.111015276434527,
+  "inside_one_apart": 0.4783934221550324,
+  "inside_touching": 0.8250064875736575,
+  "separated_repeat": 0.23143258747103293,
+  "signs": 28
+ },
+ "fi_kalevala": {
+  "across_one_apart": 0.02784475590002019,
+  "across_touching": 0.03796963662768788,
+  "h2": 3.25101365027621,
+  "inside_one_apart": 0.22163828967343094,
+  "inside_touching": 0.5884736550880285,
+  "separated_repeat": 0.6254285714285714,
+  "signs": 21
+ },
+ "he_nt": {
+  "across_one_apart": 0.06073979018156416,
+  "across_touching": 0.06147605212573091,
+  "h2": 3.8178567183803915,
+  "inside_one_apart": 0.25515312514707583,
+  "inside_touching": 0.4675438615861061,
+  "separated_repeat": 0.2028866899784242,
+  "signs": 28
+ },
+ "homophonic2:de_luther_nt": {
+  "across_one_apart": 0.0768643215812205,
+  "across_touching": 0.07780215452000191,
+  "h2": 3.7752502704176036,
+  "inside_one_apart": 0.536722012648195,
+  "inside_touching": 0.9966808677221487,
+  "separated_repeat": 0.18319629140865565,
+  "signs": 44
+ },
+ "homophonic2:he_nt": {
+  "across_one_apart": 0.05856337801135131,
+  "across_touching": 0.05945317512033514,
+  "h2": 4.688476588282986,
+  "inside_one_apart": 0.2519653623765167,
+  "inside_touching": 0.4621418570056071,
+  "separated_repeat": 0.10650249237407931,
+  "signs": 43
+ },
+ "homophonic2:it_dante": {
+  "across_one_apart": 0.07148518805402057,
+  "across_touching": 0.09590148353781044,
+  "h2": 3.9830471744445317,
+  "inside_one_apart": 0.29223560613238336,
+  "inside_touching": 0.7363823443423088,
+  "separated_repeat": 0.21389428263214671,
+  "signs": 49
+ },
+ "homophonic2:la_pliny": {
+  "across_one_apart": 0.027475162481805884,
+  "across_touching": 0.04223217639527144,
+  "h2": 4.19850511527493,
+  "inside_one_apart": 0.24165669404252385,
+  "inside_touching": 0.6282156844451373,
+  "separated_repeat": 0.3505983148056362,
+  "signs": 87
+ },
+ "homophonic:de_luther_nt": {
+  "across_one_apart": 0.07306809134294656,
+  "across_touching": 0.08377515286074066,
+  "h2": 4.4860105463873134,
+  "inside_one_apart": 0.5263808862063699,
+  "inside_touching": 0.9782700103647297,
+  "separated_repeat": 0.10411802524278416,
+  "signs": 58
+ },
+ "homophonic:he_nt": {
+  "across_one_apart": 0.056979384492267804,
+  "across_touching": 0.05509421599696582,
+  "h2": 5.2383628680116185,
+  "inside_one_apart": 0.24772822279853438,
+  "inside_touching": 0.45369669008778213,
+  "separated_repeat": 0.05747340227661632,
+  "signs": 56
+ },
+ "homophonic:it_dante": {
+  "across_one_apart": 0.07655329024791413,
+  "across_touching": 0.08900240493518763,
+  "h2": 4.735021503980642,
+  "inside_one_apart": 0.2865135618814117,
+  "inside_touching": 0.7133661346073535,
+  "separated_repeat": 0.12453074433656958,
+  "signs": 65
+ },
+ "homophonic:la_pliny": {
+  "across_one_apart": 0.023893885265339698,
+  "across_touching": 0.03974237801069472,
+  "h2": 4.865121590848787,
+  "inside_one_apart": 0.24715459314299207,
+  "inside_touching": 0.6172533238514478,
+  "separated_repeat": 0.22934220774622954,
+  "signs": 101
+ },
+ "it_artusi_recipes": {
+  "across_one_apart": 0.08314611874792403,
+  "across_touching": 0.09522213402344973,
+  "h2": 3.008260112071235,
+  "inside_one_apart": 0.3111186776245228,
+  "inside_touching": 0.8131701351796692,
+  "separated_repeat": 0.49177902005919105,
+  "signs": 36
+ },
+ "it_dante": {
+  "across_one_apart": 0.07315934398224529,
+  "across_touching": 0.10051461427450906,
+  "h2": 3.076966114278166,
+  "inside_one_apart": 0.2978100631235016,
+  "inside_touching": 0.7585451400805873,
+  "separated_repeat": 0.35883495145631067,
+  "signs": 35
+ },
+ "it_pittura": {
+  "across_one_apart": 0.05131573275827109,
+  "across_touching": 0.06177207928644549,
+  "h2": 3.004437089361886,
+  "inside_one_apart": 0.4110567971497135,
+  "inside_touching": 0.8121196664553042,
+  "separated_repeat": 0.4562881657262116,
+  "signs": 29
+ },
+ "la_abbrev_pliny": {
+  "across_one_apart": 0.02096378002993584,
+  "across_touching": 0.03926891095747593,
+  "h2": 3.407061237053088,
+  "inside_one_apart": 0.19997134306926617,
+  "inside_touching": 0.5916582690616705,
+  "separated_repeat": 0.5245331380446723,
+  "signs": 26
+ },
+ "la_apicius_recipes": {
+  "across_one_apart": 0.30964555419132567,
+  "across_touching": 0.3489525607292189,
+  "h2": 3.241110647877812,
+  "inside_one_apart": 0.6739861499312091,
+  "inside_touching": 1.0332222749501816,
+  "separated_repeat": 0.48005435735577767,
+  "signs": 148
+ },
+ "la_macer_herbal": {
+  "across_one_apart": 0.05446593232455404,
+  "across_touching": 0.15032444077260326,
+  "h2": 3.1533876627186332,
+  "inside_one_apart": 0.3534602758547358,
+  "inside_touching": 0.7551068620199889,
+  "separated_repeat": 0.494673104928336,
+  "signs": 28
+ },
+ "la_pliny": {
+  "across_one_apart": 0.024357942382731326,
+  "across_touching": 0.0406764569584222,
+  "h2": 3.271020029248663,
+  "inside_one_apart": 0.2774231735674878,
+  "inside_touching": 0.6503327652892824,
+  "separated_repeat": 0.5327805222300636,
+  "signs": 73
+ },
+ "la_vulgate_nt": {
+  "across_one_apart": 0.021801291181043174,
+  "across_touching": 0.03505181123526262,
+  "h2": 3.1731851552010513,
+  "inside_one_apart": 0.3415319767037875,
+  "inside_touching": 0.6773859029750082,
+  "separated_repeat": 0.46029902199572825,
+  "signs": 23
+ },
+ "mi_nt": {
+  "across_one_apart": 0.0947797213840595,
+  "across_touching": 0.058755700933774045,
+  "h2": 2.3918028691665456,
+  "inside_one_apart": 0.5473641606271119,
+  "inside_touching": 0.8074900376149804,
+  "separated_repeat": 0.4938215363589773,
+  "signs": 14
+ },
+ "nah_nican": {
+  "across_one_apart": 0.10138565839276682,
+  "across_touching": 0.09298685728202355,
+  "h2": 2.666684853968965,
+  "inside_one_apart": 0.4824710223423941,
+  "inside_touching": 1.0273470587502755,
+  "separated_repeat": 0.6941031941031941,
+  "signs": 27
+ },
+ "naibbe_pliny": {
+  "across_one_apart": 0.0048470326556112366,
+  "across_touching": 0.0022578058037970097,
+  "h2": 2.08988429178642,
+  "inside_one_apart": 0.9565212200871862,
+  "inside_touching": 1.4727527295967329,
+  "separated_repeat": 0.14096816114359975,
+  "signs": 23
+ },
+ "nl_cruydeboeck": {
+  "across_one_apart": 0.05684069408023329,
+  "across_touching": 0.049571590120350846,
+  "h2": 2.852842694757449,
+  "inside_one_apart": 0.49019702310119634,
+  "inside_touching": 0.9746542333326299,
+  "separated_repeat": 0.44335027530707327,
+  "signs": 27
+ },
+ "respaced:de_luther_nt": {
+  "across_one_apart": 0.28095978402329075,
+  "across_touching": 0.6854412044027184,
+  "h2": 3.280790650418309,
+  "inside_one_apart": 0.32348180730818066,
+  "inside_touching": 0.7733841601624203,
+  "separated_repeat": 0.30594334507996745,
+  "signs": 30
+ },
+ "respaced:he_nt": {
+  "across_one_apart": 0.09617733538695038,
+  "across_touching": 0.2676704114240022,
+  "h2": 3.8758111693345976,
+  "inside_one_apart": 0.11220224104179195,
+  "inside_touching": 0.31705316565684893,
+  "separated_repeat": 0.22520645785283833,
+  "signs": 28
+ },
+ "respaced:it_dante": {
+  "across_one_apart": 0.16841118460776902,
+  "across_touching": 0.6151774987660784,
+  "h2": 3.4051820855048307,
+  "inside_one_apart": 0.17442986633803154,
+  "inside_touching": 0.650853172417088,
+  "separated_repeat": 0.3625026968716289,
+  "signs": 35
+ },
+ "respaced:la_pliny": {
+  "across_one_apart": 0.1561981882307413,
+  "across_touching": 0.44875281821667046,
+  "h2": 3.5129752678111883,
+  "inside_one_apart": 0.17825103475585008,
+  "inside_touching": 0.5072302690451549,
+  "separated_repeat": 0.5361679604798871,
+  "signs": 73
+ },
+ "timm1": {
+  "across_one_apart": 0.030588614856969783,
+  "across_touching": 0.013222889970396431,
+  "h2": 2.241613786454952,
+  "inside_one_apart": 0.7064798729737125,
+  "inside_touching": 1.4252712080978318,
+  "separated_repeat": 0.2569069253438114,
+  "signs": 24
+ },
+ "tl_nt": {
+  "across_one_apart": 0.24141336896173077,
+  "across_touching": 0.19932513048865297,
+  "h2": 2.5344508667830947,
+  "inside_one_apart": 0.5761624638301193,
+  "inside_touching": 0.9491113110249896,
+  "separated_repeat": 0.5599896680873047,
+  "signs": 25
+ },
+ "tr_nt": {
+  "across_one_apart": 0.07342737239534156,
+  "across_touching": 0.06482070512068289,
+  "h2": 3.2191671070745684,
+  "inside_one_apart": 0.8617939252408012,
+  "inside_touching": 0.9134332348205453,
+  "separated_repeat": 0.6653132633524791,
+  "signs": 32
+ },
+ "v12": {
+  "across_one_apart": 0.1816940048718575,
+  "across_touching": 0.21458386565503454,
+  "h2": 2.162078660732536,
+  "inside_one_apart": 0.9592896060244314,
+  "inside_touching": 1.4902900776659713,
+  "separated_repeat": 0.1805620296996737,
+  "signs": 31
+ },
+ "zh_pinyin_matthew": {
+  "across_one_apart": 0.1733278621557693,
+  "across_touching": 0.1516495939673258,
+  "h2": 2.2497411256313242,
+  "inside_one_apart": 1.5514545938998234,
+  "inside_touching": 1.8678417235348594,
+  "separated_repeat": 0.01086893680985142,
+  "signs": 48
+ }
+}

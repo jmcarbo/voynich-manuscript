@@ -1,0 +1,668 @@
+{
+ "IT HerbalA/1": {
+  "H3 exact": {
+   "other_page_hits": 0.005,
+   "own_hits": 0.0,
+   "p": 1.0,
+   "ratio": 0.0
+  },
+  "H3 one_edit": {
+   "other_page_hits": 0.167,
+   "own_hits": 0.22,
+   "p": 0.049,
+   "ratio": 1.32
+  },
+  "H3 stem": {
+   "other_page_hits": 0.074,
+   "own_hits": 0.099,
+   "p": 0.182,
+   "ratio": 1.33
+  },
+  "H3 stripped_exact": {
+   "other_page_hits": 0.094,
+   "own_hits": 0.099,
+   "p": 0.493,
+   "ratio": 1.06
+  },
+  "H3 stripped_one_edit": {
+   "other_page_hits": 0.354,
+   "own_hits": 0.462,
+   "p": 0.002,
+   "ratio": 1.3
+  },
+  "first": {
+   "len": 6.47,
+   "stripped_is_word": 0.51,
+   "unique": 0.6
+  },
+  "later_para_first": {
+   "pool": 98,
+   "stripped_is_word": [
+    0.71,
+    0.04
+   ],
+   "unique": [
+    0.41,
+    0.04
+   ]
+  },
+  "line_first": {
+   "pool": 1032,
+   "stripped_is_word": [
+    0.64,
+    0.04
+   ],
+   "unique": [
+    0.34,
+    0.04
+   ]
+  },
+  "mid": {
+   "pool": 5420,
+   "stripped_is_word": [
+    0.39,
+    0.05
+   ],
+   "unique": [
+    0.33,
+    0.04
+   ]
+  },
+  "n": 95
+ },
+ "IT HerbalB/2": {
+  "H3 exact": {
+   "other_page_hits": 0.006,
+   "own_hits": 0.0,
+   "p": 1.0,
+   "ratio": 0.0
+  },
+  "H3 one_edit": {
+   "other_page_hits": 0.205,
+   "own_hits": 0.368,
+   "p": 0.032,
+   "ratio": 1.8
+  },
+  "H3 stem": {
+   "other_page_hits": 0.064,
+   "own_hits": 0.105,
+   "p": 0.341,
+   "ratio": 1.65
+  },
+  "H3 stripped_exact": {
+   "other_page_hits": 0.089,
+   "own_hits": 0.105,
+   "p": 0.535,
+   "ratio": 1.18
+  },
+  "H3 stripped_one_edit": {
+   "other_page_hits": 0.453,
+   "own_hits": 0.474,
+   "p": 0.527,
+   "ratio": 1.04
+  },
+  "first": {
+   "len": 6.45,
+   "stripped_is_word": 0.65,
+   "unique": 0.55
+  },
+  "later_para_first": {
+   "pool": 27,
+   "stripped_is_word": [
+    0.6,
+    0.08
+   ],
+   "unique": [
+    0.28,
+    0.06
+   ]
+  },
+  "line_first": {
+   "pool": 207,
+   "stripped_is_word": [
+    0.72,
+    0.07
+   ],
+   "unique": [
+    0.28,
+    0.08
+   ]
+  },
+  "mid": {
+   "pool": 1799,
+   "stripped_is_word": [
+    0.42,
+    0.09
+   ],
+   "unique": [
+    0.3,
+    0.08
+   ]
+  },
+  "n": 20
+ },
+ "MSG macer heading as first word": {
+  "H3 exact": {
+   "other_page_hits": 0.008,
+   "own_hits": 0.545,
+   "p": 0.001,
+   "ratio": 65.52
+  },
+  "H3 one_edit": {
+   "other_page_hits": 0.016,
+   "own_hits": 0.844,
+   "p": 0.001,
+   "ratio": 51.71
+  },
+  "H3 stem": {
+   "other_page_hits": 0.017,
+   "own_hits": 0.987,
+   "p": 0.001,
+   "ratio": 57.14
+  },
+  "H3 stripped_exact": {
+   "other_page_hits": 0.0,
+   "own_hits": 0.0,
+   "p": 1.0,
+   "ratio": null
+  },
+  "H3 stripped_one_edit": {
+   "other_page_hits": 0.026,
+   "own_hits": 0.545,
+   "p": 0.001,
+   "ratio": 20.93
+  },
+  "first": {
+   "len": 7.34,
+   "stripped_is_word": 0.0,
+   "unique": 0.32
+  },
+  "mid": {
+   "pool": 6081,
+   "stripped_is_word": [
+    0.01,
+    0.01
+   ],
+   "unique": [
+    0.23,
+    0.05
+   ]
+  },
+  "n": 77
+ },
+ "MSG macer real first word": {
+  "H3 exact": {
+   "other_page_hits": 0.071,
+   "own_hits": 0.115,
+   "p": 0.1,
+   "ratio": 1.62
+  },
+  "H3 one_edit": {
+   "other_page_hits": 0.095,
+   "own_hits": 0.164,
+   "p": 0.025,
+   "ratio": 1.72
+  },
+  "H3 stem": {
+   "other_page_hits": 0.133,
+   "own_hits": 0.262,
+   "p": 0.001,
+   "ratio": 1.97
+  },
+  "H3 stripped_exact": {
+   "other_page_hits": 0.0,
+   "own_hits": 0.0,
+   "p": 1.0,
+   "ratio": null
+  },
+  "H3 stripped_one_edit": {
+   "other_page_hits": 0.077,
+   "own_hits": 0.148,
+   "p": 0.023,
+   "ratio": 1.91
+  },
+  "first": {
+   "len": 6.16,
+   "stripped_is_word": 0.22,
+   "unique": 0.34
+  },
+  "mid": {
+   "pool": 6068,
+   "stripped_is_word": [
+    0.21,
+    0.01
+   ],
+   "unique": [
+    0.17,
+    0.04
+   ]
+  },
+  "n": 77
+ },
+ "MSG naibbe_pliny": {
+  "H3 exact": {
+   "other_page_hits": 0.145,
+   "own_hits": 0.105,
+   "p": 0.941,
+   "ratio": 0.72
+  },
+  "H3 one_edit": {
+   "other_page_hits": 0.42,
+   "own_hits": 0.372,
+   "p": 0.922,
+   "ratio": 0.89
+  },
+  "H3 stem": {
+   "other_page_hits": 0.292,
+   "own_hits": 0.233,
+   "p": 0.954,
+   "ratio": 0.8
+  },
+  "H3 stripped_exact": {
+   "other_page_hits": 0.069,
+   "own_hits": 0.012,
+   "p": 1.0,
+   "ratio": 0.17
+  },
+  "H3 stripped_one_edit": {
+   "other_page_hits": 0.461,
+   "own_hits": 0.407,
+   "p": 0.942,
+   "ratio": 0.88
+  },
+  "first": {
+   "len": 5.44,
+   "stripped_is_word": 0.65,
+   "unique": 0.13
+  },
+  "later_para_first": {
+   "pool": 84,
+   "stripped_is_word": [
+    0.65,
+    0.04
+   ],
+   "unique": [
+    0.05,
+    0.02
+   ]
+  },
+  "line_first": {
+   "pool": 1046,
+   "stripped_is_word": [
+    0.59,
+    0.05
+   ],
+   "unique": [
+    0.08,
+    0.03
+   ]
+  },
+  "mid": {
+   "pool": 4604,
+   "stripped_is_word": [
+    0.61,
+    0.05
+   ],
+   "unique": [
+    0.08,
+    0.03
+   ]
+  },
+  "n": 95
+ },
+ "NONE timm": {
+  "H3 exact": {
+   "other_page_hits": 0.233,
+   "own_hits": 0.387,
+   "p": 0.001,
+   "ratio": 1.66
+  },
+  "H3 one_edit": {
+   "other_page_hits": 0.46,
+   "own_hits": 0.68,
+   "p": 0.001,
+   "ratio": 1.48
+  },
+  "H3 stem": {
+   "other_page_hits": 0.397,
+   "own_hits": 0.573,
+   "p": 0.001,
+   "ratio": 1.44
+  },
+  "H3 stripped_exact": {
+   "other_page_hits": 0.049,
+   "own_hits": 0.08,
+   "p": 0.083,
+   "ratio": 1.62
+  },
+  "H3 stripped_one_edit": {
+   "other_page_hits": 0.514,
+   "own_hits": 0.747,
+   "p": 0.001,
+   "ratio": 1.45
+  },
+  "first": {
+   "len": 5.14,
+   "stripped_is_word": 0.39,
+   "unique": 0.12
+  },
+  "later_para_first": {
+   "pool": 80,
+   "stripped_is_word": [
+    0.51,
+    0.05
+   ],
+   "unique": [
+    0.07,
+    0.02
+   ]
+  },
+  "line_first": {
+   "pool": 926,
+   "stripped_is_word": [
+    0.43,
+    0.05
+   ],
+   "unique": [
+    0.12,
+    0.03
+   ]
+  },
+  "mid": {
+   "pool": 4182,
+   "stripped_is_word": [
+    0.43,
+    0.05
+   ],
+   "unique": [
+    0.13,
+    0.03
+   ]
+  },
+  "n": 85
+ },
+ "NONE v12": {
+  "H3 exact": {
+   "other_page_hits": 0.032,
+   "own_hits": 0.034,
+   "p": 0.579,
+   "ratio": 1.07
+  },
+  "H3 one_edit": {
+   "other_page_hits": 0.228,
+   "own_hits": 0.287,
+   "p": 0.046,
+   "ratio": 1.26
+  },
+  "H3 stem": {
+   "other_page_hits": 0.072,
+   "own_hits": 0.046,
+   "p": 0.934,
+   "ratio": 0.64
+  },
+  "H3 stripped_exact": {
+   "other_page_hits": 0.132,
+   "own_hits": 0.149,
+   "p": 0.32,
+   "ratio": 1.13
+  },
+  "H3 stripped_one_edit": {
+   "other_page_hits": 0.426,
+   "own_hits": 0.517,
+   "p": 0.006,
+   "ratio": 1.21
+  },
+  "first": {
+   "len": 6.58,
+   "stripped_is_word": 0.59,
+   "unique": 0.45
+  },
+  "later_para_first": {
+   "pool": 84,
+   "stripped_is_word": [
+    0.58,
+    0.04
+   ],
+   "unique": [
+    0.49,
+    0.04
+   ]
+  },
+  "line_first": {
+   "pool": 1046,
+   "stripped_is_word": [
+    0.55,
+    0.04
+   ],
+   "unique": [
+    0.38,
+    0.03
+   ]
+  },
+  "mid": {
+   "pool": 4978,
+   "stripped_is_word": [
+    0.42,
+    0.04
+   ],
+   "unique": [
+    0.31,
+    0.03
+   ]
+  },
+  "n": 95
+ },
+ "NONE v13": {
+  "H3 exact": {
+   "other_page_hits": 0.05,
+   "own_hits": 0.071,
+   "p": 0.184,
+   "ratio": 1.41
+  },
+  "H3 one_edit": {
+   "other_page_hits": 0.377,
+   "own_hits": 0.365,
+   "p": 0.686,
+   "ratio": 0.97
+  },
+  "H3 stem": {
+   "other_page_hits": 0.096,
+   "own_hits": 0.141,
+   "p": 0.085,
+   "ratio": 1.47
+  },
+  "H3 stripped_exact": {
+   "other_page_hits": 0.214,
+   "own_hits": 0.165,
+   "p": 0.964,
+   "ratio": 0.77
+  },
+  "H3 stripped_one_edit": {
+   "other_page_hits": 0.643,
+   "own_hits": 0.718,
+   "p": 0.033,
+   "ratio": 1.12
+  },
+  "first": {
+   "len": 4.98,
+   "stripped_is_word": 0.68,
+   "unique": 0.21
+  },
+  "later_para_first": {
+   "pool": 84,
+   "stripped_is_word": [
+    0.73,
+    0.04
+   ],
+   "unique": [
+    0.2,
+    0.04
+   ]
+  },
+  "line_first": {
+   "pool": 1046,
+   "stripped_is_word": [
+    0.68,
+    0.05
+   ],
+   "unique": [
+    0.11,
+    0.03
+   ]
+  },
+  "mid": {
+   "pool": 5307,
+   "stripped_is_word": [
+    0.51,
+    0.05
+   ],
+   "unique": [
+    0.05,
+    0.02
+   ]
+  },
+  "n": 95
+ },
+ "ZL HerbalA/1": {
+  "H3 exact": {
+   "other_page_hits": 0.015,
+   "own_hits": 0.0,
+   "p": 1.0,
+   "ratio": 0.0
+  },
+  "H3 one_edit": {
+   "other_page_hits": 0.176,
+   "own_hits": 0.198,
+   "p": 0.295,
+   "ratio": 1.12
+  },
+  "H3 stem": {
+   "other_page_hits": 0.06,
+   "own_hits": 0.047,
+   "p": 0.818,
+   "ratio": 0.78
+  },
+  "H3 stripped_exact": {
+   "other_page_hits": 0.102,
+   "own_hits": 0.105,
+   "p": 0.542,
+   "ratio": 1.03
+  },
+  "H3 stripped_one_edit": {
+   "other_page_hits": 0.385,
+   "own_hits": 0.442,
+   "p": 0.066,
+   "ratio": 1.15
+  },
+  "first": {
+   "len": 6.22,
+   "stripped_is_word": 0.54,
+   "unique": 0.57
+  },
+  "later_para_first": {
+   "pool": 84,
+   "stripped_is_word": [
+    0.76,
+    0.04
+   ],
+   "unique": [
+    0.39,
+    0.04
+   ]
+  },
+  "line_first": {
+   "pool": 1046,
+   "stripped_is_word": [
+    0.65,
+    0.04
+   ],
+   "unique": [
+    0.31,
+    0.04
+   ]
+  },
+  "mid": {
+   "pool": 5496,
+   "stripped_is_word": [
+    0.42,
+    0.04
+   ],
+   "unique": [
+    0.3,
+    0.04
+   ]
+  },
+  "n": 95
+ },
+ "ZL HerbalB/2": {
+  "H3 exact": {
+   "other_page_hits": 0.039,
+   "own_hits": 0.053,
+   "p": 0.678,
+   "ratio": 1.35
+  },
+  "H3 one_edit": {
+   "other_page_hits": 0.229,
+   "own_hits": 0.368,
+   "p": 0.056,
+   "ratio": 1.61
+  },
+  "H3 stem": {
+   "other_page_hits": 0.094,
+   "own_hits": 0.158,
+   "p": 0.231,
+   "ratio": 1.68
+  },
+  "H3 stripped_exact": {
+   "other_page_hits": 0.092,
+   "own_hits": 0.105,
+   "p": 0.572,
+   "ratio": 1.15
+  },
+  "H3 stripped_one_edit": {
+   "other_page_hits": 0.459,
+   "own_hits": 0.526,
+   "p": 0.273,
+   "ratio": 1.15
+  },
+  "first": {
+   "len": 6.35,
+   "stripped_is_word": 0.55,
+   "unique": 0.5
+  },
+  "later_para_first": {
+   "pool": 22,
+   "stripped_is_word": [
+    0.51,
+    0.09
+   ],
+   "unique": [
+    0.36,
+    0.07
+   ]
+  },
+  "line_first": {
+   "pool": 212,
+   "stripped_is_word": [
+    0.74,
+    0.09
+   ],
+   "unique": [
+    0.23,
+    0.08
+   ]
+  },
+  "mid": {
+   "pool": 1836,
+   "stripped_is_word": [
+    0.42,
+    0.1
+   ],
+   "unique": [
+    0.28,
+    0.07
+   ]
+  },
+  "n": 20
+ }
+}

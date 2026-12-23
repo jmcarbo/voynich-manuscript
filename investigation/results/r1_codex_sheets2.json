@@ -1,0 +1,114 @@
+{
+ "IT": {
+  "M": {
+   "placebo_1r_1r": 0.085,
+   "placebo_1v_2r": 0.125,
+   "placebo_2v_2v": 0.122,
+   "true_link_2v_1r": 0.191
+  },
+  "T": {
+   "placebo_1r_1r": 0.09,
+   "placebo_1v_2r": 0.197,
+   "placebo_2v_2v": 0.079,
+   "true_link_2v_1r": 0.171
+  }
+ },
+ "ZL": {
+  "M": {
+   "placebo_1r_1r": 0.069,
+   "placebo_1v_2r": 0.158,
+   "placebo_2v_2v": 0.121,
+   "true_link_2v_1r": 0.197
+  },
+  "T": {
+   "placebo_1r_1r": 0.095,
+   "placebo_1v_2r": 0.19,
+   "placebo_2v_2v": 0.11,
+   "true_link_2v_1r": 0.127
+  }
+ },
+ "natural": {
+  "loose": {
+   "columns": "confol inner_1v2r outer_1r2v diag_rr diag_vv inner_minus_outer",
+   "mean": [
+    0.071,
+    0.063,
+    -0.0,
+    0.029,
+    0.024,
+    0.063
+   ],
+   "sd": [
+    0.031,
+    0.024,
+    0.012,
+    0.022,
+    0.023,
+    0.025
+   ],
+   "texts": 17
+  },
+  "loose_scrambled": {
+   "columns": "confol inner_1v2r outer_1r2v diag_rr diag_vv inner_minus_outer",
+   "mean": [
+    0.111,
+    0.116,
+    0.055,
+    0.068,
+    0.074,
+    0.061
+   ],
+   "sd": [
+    0.048,
+    0.05,
+    0.042,
+    0.043,
+    0.053,
+    0.031
+   ],
+   "texts": 17
+  },
+  "nested": {
+   "columns": "confol inner_1v2r outer_1r2v diag_rr diag_vv inner_minus_outer",
+   "mean": [
+    0.049,
+    0.009,
+    0.005,
+    0.006,
+    0.012,
+    0.004
+   ],
+   "sd": [
+    0.021,
+    0.018,
+    0.016,
+    0.017,
+    0.015,
+    0.019
+   ],
+   "texts": 17
+  }
+ },
+ "natural_gain_true_vs_placebo": {
+  "M": {
+   "mean": [
+    0.393,
+    0.262,
+    0.183,
+    0.2
+   ],
+   "texts": 17,
+   "true_link_largest": 11
+  },
+  "T": {
+   "mean": [
+    0.264,
+    0.153,
+    0.129,
+    0.125
+   ],
+   "texts": 17,
+   "true_link_largest": 12
+  }
+ }
+}

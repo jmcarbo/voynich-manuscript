@@ -1,0 +1,405 @@
+{
+ "W1 IT HerbalA/1": {
+  "found": 1,
+  "gap_over_random": 0.79,
+  "null": 0.0,
+  "null95": 1.0,
+  "tokens": 7865,
+  "words": [
+   [
+    "soraiin",
+    3,
+    3
+   ]
+  ]
+ },
+ "W1 IT HerbalB/2": {
+  "found": 3,
+  "gap_over_random": 1.18,
+  "null": 0.5,
+  "null95": 2.0,
+  "tokens": 2307,
+  "words": [
+   [
+    "shee",
+    4,
+    5
+   ],
+   [
+    "shey",
+    3,
+    4
+   ],
+   [
+    "yty",
+    3,
+    4
+   ]
+  ]
+ },
+ "W1 MSG artusi/recipe": {
+  "found": 14,
+  "gap_over_random": 1.25,
+  "null": 0.1,
+  "null95": 1.0,
+  "tokens": 7700,
+  "words": [
+   [
+    "capperi",
+    3,
+    3
+   ],
+   [
+    "caviale",
+    3,
+    3
+   ],
+   [
+    "cipolle",
+    3,
+    3
+   ],
+   [
+    "erbe",
+    3,
+    3
+   ],
+   [
+    "figliuola",
+    3,
+    3
+   ],
+   [
+    "lenticchie",
+    3,
+    3
+   ],
+   [
+    "muggine",
+    4,
+    5
+   ],
+   [
+    "naselli",
+    3,
+    3
+   ],
+   [
+    "quaglie",
+    3,
+    3
+   ],
+   [
+    "sarde",
+    3,
+    3
+   ],
+   [
+    "seppie",
+    3,
+    4
+   ],
+   [
+    "tinche",
+    3,
+    3
+   ],
+   [
+    "zucca",
+    3,
+    3
+   ],
+   [
+    "zucchini",
+    3,
+    3
+   ]
+  ]
+ },
+ "W1 MSG macer/plant": {
+  "found": 3,
+  "gap_over_random": 1.19,
+  "null": 0.1,
+  "null95": 1.0,
+  "tokens": 6145,
+  "words": [
+   [
+    "illas",
+    3,
+    4
+   ],
+   [
+    "rotunda",
+    3,
+    4
+   ],
+   [
+    "thus",
+    3,
+    4
+   ]
+  ]
+ },
+ "W1 MSG naibbe_pliny": {
+  "found": 0,
+  "gap_over_random": null,
+  "null": 0.0,
+  "null95": 1.0,
+  "tokens": 7040,
+  "words": []
+ },
+ "W1 NONE timm": {
+  "found": 18,
+  "gap_over_random": 0.67,
+  "null": 0.1,
+  "null95": 1.0,
+  "tokens": 6351,
+  "words": [
+   [
+    "aldom",
+    3,
+    3
+   ],
+   [
+    "aragor",
+    3,
+    3
+   ],
+   [
+    "cheedyal",
+    4,
+    5
+   ],
+   [
+    "cheo",
+    10,
+    10
+   ],
+   [
+    "cheyal",
+    4,
+    4
+   ],
+   [
+    "choldol",
+    4,
+    5
+   ],
+   [
+    "choldyar",
+    3,
+    3
+   ],
+   [
+    "keey",
+    4,
+    4
+   ],
+   [
+    "okeey",
+    3,
+    4
+   ],
+   [
+    "okey",
+    3,
+    3
+   ],
+   [
+    "ororokal",
+    3,
+    3
+   ],
+   [
+    "os",
+    3,
+    4
+   ],
+   [
+    "qokeey",
+    3,
+    4
+   ],
+   [
+    "qoshy",
+    4,
+    4
+   ],
+   [
+    "sholdain",
+    3,
+    3
+   ],
+   [
+    "yckhor",
+    3,
+    4
+   ],
+   [
+    "ys",
+    5,
+    6
+   ],
+   [
+    "ytain",
+    3,
+    4
+   ]
+  ]
+ },
+ "W1 NONE v12": {
+  "found": 6,
+  "gap_over_random": 0.98,
+  "null": 0.1,
+  "null95": 1.0,
+  "tokens": 7415,
+  "words": [
+   [
+    "choctho",
+    3,
+    4
+   ],
+   [
+    "ckholaiiin",
+    3,
+    3
+   ],
+   [
+    "korchol",
+    3,
+    3
+   ],
+   [
+    "oldor",
+    3,
+    3
+   ],
+   [
+    "shockhor",
+    3,
+    3
+   ],
+   [
+    "ykchor",
+    3,
+    3
+   ]
+  ]
+ },
+ "W1 NONE v13": {
+  "found": 1,
+  "gap_over_random": 0.86,
+  "null": 0.0,
+  "null95": 1.0,
+  "tokens": 7755,
+  "words": [
+   [
+    "qopal",
+    3,
+    3
+   ]
+  ]
+ },
+ "W1 ZL HerbalA/1": {
+  "found": 0,
+  "gap_over_random": null,
+  "null": 0.0,
+  "null95": 1.0,
+  "tokens": 7941,
+  "words": []
+ },
+ "W1 ZL HerbalB/2": {
+  "found": 4,
+  "gap_over_random": 1.1,
+  "null": 0.6,
+  "null95": 2.0,
+  "tokens": 2344,
+  "words": [
+   [
+    "shee",
+    4,
+    5
+   ],
+   [
+    "shey",
+    3,
+    4
+   ],
+   [
+    "ykain",
+    3,
+    4
+   ],
+   [
+    "yty",
+    3,
+    4
+   ]
+  ]
+ },
+ "W3 IT pharma labels in Herbal A": {
+  "matched": 0.041,
+  "n": 29,
+  "p": 0.047,
+  "same_page": 0.092,
+  "sd": 0.028
+ },
+ "W3 IT pharma labels in all herbal": {
+  "matched": 0.028,
+  "n": 34,
+  "p": 0.093,
+  "same_page": 0.055,
+  "sd": 0.02
+ },
+ "W3 IT zodiac/star labels in Stars": {
+  "matched": 0.083,
+  "n": 65,
+  "p": 0.168,
+  "same_page": 0.104,
+  "sd": 0.023
+ },
+ "W3 MSG macer headings": {
+  "matched": 0.045,
+  "n": 14,
+  "p": 0.001,
+  "same_page": 0.583,
+  "sd": 0.053
+ },
+ "W3 ZL pharma labels in Herbal A": {
+  "matched": 0.026,
+  "n": 27,
+  "p": 0.038,
+  "same_page": 0.064,
+  "sd": 0.018
+ },
+ "W3 ZL pharma labels in all herbal": {
+  "matched": 0.021,
+  "n": 31,
+  "p": 0.21,
+  "same_page": 0.03,
+  "sd": 0.015
+ },
+ "W3 ZL zodiac/star labels in Stars": {
+  "matched": 0.08,
+  "n": 64,
+  "p": 0.318,
+  "same_page": 0.09,
+  "sd": 0.022
+ },
+ "W4 power, 0.05 of 240 labels linked": {
+  "power": 0.83,
+  "ratio": [
+   1.36,
+   1.78,
+   2.21
+  ]
+ },
+ "W4 power, 0.1 of 240 labels linked": {
+  "power": 0.98,
+  "ratio": [
+   1.86,
+   2.4,
+   3.02
+  ]
+ }
+}
