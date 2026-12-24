@@ -1,0 +1,1686 @@
+{
+ "reports": [
+  {
+   "key": "codex",
+   "summary": "Physical evidence fixes when and in what units the book was made. It does not show whether the text has a message.\n\n**How it was written**\n- The skins date to about 1404-1438. Ink is reported as iron gall throughout. This rules out Bacon and makes a modern fake very unlikely.\n- Outlines were drawn first and text was fitted around them, sheet by sheet. Few corrections are recorded.\n- The folded sheet was a real production unit. This survives matching for hand, Currier variety and section, although mixed hands inflate Layfield and Davis's raw contrast.\n- Their proposed page order is not recoverable. Quire 20 fails a placebo test. Quire 13 is weakly suggestive.\n- Word-building follows the section more than the pen. Hand 2's twelve lines on f115r look like the surrounding star section, not like Hand 2 elsewhere.\n- After a drawing interrupts a line, words begin as they do at a line start (y-, d-, s-). The usual y-to-qo linkage disappears. The line-end glyph m barely responds. Word forms therefore depend on where the pen restarts.\n\n**Meaning**\n- These facts disfavour several improvisers with private styles, and one private key per scribe.\n- They mildly disfavour plain spelling copied unchanged from a fixed draft.\n- They fit a shared procedure or source, with some forms settled at the page. Copying, a table, a shared cipher or a positional spelling system could all do that.\n- None of my tests separates message from no message.\n\n**Limits**\n- Hand identifications rest on one expert's judgement. Timm disputes them, and I found no blind test.\n- The f115r result is a single block of text. Hand 3's herbal sample is one sheet.\n- The drawing-gap test has no positive control.\n- I could not open the McCrone report, and I read Layfield and Davis through an automated extraction.\n- I examined dozens of statistics, so effects matter more than single p-values.",
+   "claims": [
+    {
+     "id": "codex-1",
+     "claim": "The four dated parchment samples agree with one another and place the skins in the early fifteenth century (about 1404-1438 at 95%). This dates the skin only, not the ink or the text.",
+     "bears_on": "how",
+     "evidence": "Published fractions modern: f8 .9409+/-.0044, f26 .9380+/-.0041, f47 .9389+/-.0041, f68 .9338+/-.0041 (Hodgins, listed at https://voynich.nu/extra/carbon.html). My recalibration with IntCal20 (https://intcal.org/curves/intcal20.14c): chi-square 1.52 on 3 df, p=.68 for a common age; joint 95% range 1406-1434; leave-one-out ranges all fall within 1400-1440; about 1e-6 of the probability lies after 1450 under a flat 1200-1700 prior. Source grade: laboratory measurement, known through an internal report and conference talks. Zandbergen knows of no published paper on it. He also says the 2009 press statement that ink was applied soon after the skins were made was wrong.",
+     "controls": "No text control applies. The dating does not exclude blank old skins being used later. All four samples, taken from different sheets, sections and thicknesses, would have to come from one old stock.",
+     "discriminates": "Rules out a Roger Bacon autograph. Makes a Dee/Kelley or Voynich forgery very unlikely, since it needs a large matched stock of blank early-1400s calfskin. Neutral among N, C, K, S, T and G. Any explanation should use techniques possible before about 1450-1500, which weighs against a Cardan-type grille (1550) unless an older table method existed.",
+     "confidence": 0.95,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_codex_c14 /tmp/claude-0/s/041493947802/scratchpad/codex_web/intcal20.14c"
+    },
+    {
+     "id": "codex-2",
+     "claim": "Within Currier B, glyph-level word-building follows the section at least as much as the pen. The twelve lines on f115r that Davis gives to Hand 2 have the profile of the surrounding Hand 3 star section, not that of Hand 2's other pages.",
+     "bears_on": "both",
+     "evidence": "Bigram distance (Jensen-Shannon, 80 tokens a side, bootstrap over sheets), ZL. Same pen, different section (Hand 2 herbal v Hand 2 balneological): .190 [.179,.200]. Same section, different pen (Hand 2 v Hand 3 herbal): .141 [.123,.166]. Hand 2 v Hand 5 herbal: .174 [.150,.202]. Hand 2 herbal against itself: .153. IT: .191, .149, .174, .156. f115r lines 1-12: on a held-out axis (AUC .98) running from balneological Hand 2 to stars Hand 3 they score +0.92 ZL / +0.86 IT, against -0.41 (sd .22) for Hand 2 balneological blocks and +0.78 for Hand 3 star blocks, above every Hand 2 balneological block. On a second axis trained on Hand 2's other pages (AUC .89) they exceed 100% (ZL) and 97% (IT) of Hand 2 blocks. The shift from lines 1-12 to the rest of f115r is not unusual among quire 20 pages (rank 21 of 22 ZL, 17 of 21 IT, where rank 1 is the largest shift). Independent agreement: in Farrugia, Layfield and van der Plas (https://ceur-ws.org/Vol-3313/paper5.pdf), pages where all four classifiers jointly reject Davis's hand include f65v, f85r, f86v, f95r and f95v, where hand and section cross.",
+     "controls": "Gibberish volunteers, who each improvise alone (no message): the same distance at 100 tokens is .225 within a person and .527 between people (AUC .98), and 29 of 30 were attributed correctly, so private improvisation would show. They invented different alphabets of sounds, so they exaggerate the contrast. Fifteen readable texts and one Naibbe ciphertext poured through the page with no change of source put f115r at ranks from 1 to 21, so its rank is unremarkable.",
+     "discriminates": "Disfavours G in the form of several independent improvisers, and C with a private key per scribe, moderately. Neutral among N, K, C with a shared key, T with a shared table, and S copying from sheets in view. Cannot separate message from no message. If Timm is right that there was one scribe, the f115r part is moot but the section effect remains. f115r is one block, and Hand 3 herbal is one sheet.",
+     "confidence": 0.74,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_codex_hands; python -m investigation.r1_codex_penvsect"
+    },
+    {
+     "id": "codex-3",
+     "claim": "When a drawing interrupts a line, the next word begins much as it would at a line start (more y-, d-, s-), except that qo- becomes rarer. The line-end glyph m rises only slightly before a drawing. The usual link between a word ending in y and a following qo- is not detectable across the gap.",
+     "bears_on": "how",
+     "evidence": "Same pages, paragraph first lines excluded, words of 4 or more letters starting y/d/s (not sh). ZL: 11.8% mid-line, 41.8% after a gap, 42.2% at line start. IT: 13.0%, 43.2%, 43.0%. Within-page permutation: 43.7% observed against 20.2% (sd 1.7) expected, p=.001, the smallest possible with 1,000 permutations. qo-: 14.5% mid-line, 4.8% after a gap, 15.9% at line start. Final m: 1.3% mid-line, 2.6% before a gap, 12.3% at line end. y-to-qo log odds in Currier B: 2.11 [1.82,2.32] mid-line, 0.38 [-0.51,1.15] across a gap, 0.22 [-0.21,0.66] across a line break. The y- and d- rises, the ch/sh- fall and the qo- fall hold in Hand 1 herbal A and in B, in ZL and IT; the s- rise is not clear in B alone. Joining the pieces either side of a gap makes an attested word no more often than for mid-line neighbours (2.4% v 4.8%), so split words are not the cause. Prior work: MarcoP 2019 (https://www.voynich.ninja/thread-2945.html) and Steckley and Steckley 2024 (https://arxiv.org/abs/2404.13069) reported position effects at drawings. The qo- fall, the lost y-qo link and the split-word test are my additions.",
+     "controls": "There is no positive control: none of the readable or generated texts contains drawing gaps, so by construction they show no effect. A readable herbal transcribed with its drawing gaps is needed.",
+     "discriminates": "Mildly disfavours N or K written as plain spelling copied unchanged from a fixed draft, because ordinary words do not gain an initial when a stem intervenes. Fits S, T or G composed at the page, C with positional nulls or encipherment restarted per segment, and N with position-dependent letter forms. Line-end m is tied to the true line end, not to any obstacle. Does not separate message from no message.",
+     "confidence": 0.88,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_codex_gaps; python -m investigation.r1_codex_gapsplit"
+    },
+    {
+     "id": "codex-4",
+     "claim": "Layfield and Davis's finding that the two halves of a folded sheet share vocabulary survives matching for hand, Currier variety and section, so the sheet was a real unit of production. About half of their raw contrast with facing pages comes from hands being mixed within quires, and the result does not show that the book was meant to stay as loose sheets.",
+     "bears_on": "how",
+     "evidence": "Their values: conjoint .433, facing .298, against .207/.398 and .277/.398 in two readable bound books (Digital Medievalist 19, 2026, https://journals.openedition.org/digitalmedievalist/2331; figures read through an automated page extraction). My rebuild in the same kind of space, ZL: conjoint .314, facing .227, but facing pages of equal hand/variety/section .274 against .134 when these differ. Inside matched groups the inner-page excess is .071 [.041,.100] ZL and .087 [.055,.118] IT over 30 sheets. All other within-sheet pairs are also raised, by .045 to .060 in ZL. The reading-order gradient (inner minus outer pages) is .025 [-.012,.064] in ZL and .056 [.022,.088] in IT, so its size depends on the transcription. Davis's own collation notes the 78v-81r drawing crossing the fold and hands alternating by sheet (https://ceur-ws.org/Vol-3313/keynote2.pdf).",
+     "controls": "17 readable texts poured in the current nested order give an inner-page excess of .009 (sd .018). Poured as loose sheets they give .063 (sd .024). Poured loose and then scrambled they give .116 (sd .050). So the measure separates nested from sheet-by-sheet writing. Naibbe ciphertext, which has a message, gives about 0 even as loose sheets, so a null here would not have excluded a cipher.",
+     "discriminates": "Disfavours text composed continuously through the quires as now bound, under any explanation. Favours sheet-by-sheet production. A batch effect (one sitting, one source, one set of words in mind) explains it as well as a continuous message does. Neutral on meaning: N, K, S and G with changing habits all allow it.",
+     "confidence": 0.82,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_codex_sheets; python -m investigation.r1_codex_sheets2"
+    },
+    {
+     "id": "codex-5",
+     "claim": "The original order of sheets in quires 13 and 20 cannot be recovered reliably by maximising similarity between facing pages. The proposed order for quire 20 has no support beyond uneven vocabulary between pages, and that for quire 13 is only weakly suggestive.",
+     "bears_on": "how",
+     "evidence": "Choosing the best order raises mean linkage by 19.7% in quire 13 and 12.7% in quire 20 (ZL), and 19.1% and 17.1% (IT). Shuffling lines across the quire gives only about 4% [2.5,6.4], p=.003, so pages do differ. But placebo links between pages that would never face each other gain as much in quire 20 (19.0% ZL, 19.7% IT). In quire 13 the true link gains 19.7% against a best placebo of 15.8% (ZL) and 19.1% against 12.5% (IT). For quire 13 my best order (76|83, 77|82, 79|80, 75|84, 78|81) differs from the published one. For quire 20 the best order changes between ZL and IT; IT matches the published order. I could test only five of the six quire 20 sheets, because f116v has no paragraph text.",
+     "controls": "Readable texts poured in a known loose-sheet order: the true order ranked first in 6 of 17 (quire 13 geometry) and 4 of 17 (quire 20), with mean percentiles .92 and .88. The true link beat all placebos in 11 and 12 of 17, against about 4 expected by chance. The Naibbe ciphertext gave no signal (percentiles .43 and .12).",
+     "discriminates": "No rival is favoured. A signal that is weak but present in readable text and absent in a verbose cipher means that failure to find an order is not evidence against a message.",
+     "confidence": 0.85,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_codex_sheets; python -m investigation.r1_codex_sheets2"
+    },
+    {
+     "id": "codex-6",
+     "claim": "The five-scribe attribution is a peer-reviewed expert judgement and not a measured result. I found no published blind or inter-rater test, and its text-based confirmation is partly circular because hand, section and Currier variety are confounded.",
+     "bears_on": "how",
+     "evidence": "Davis (Manuscript Studies 5, 2020, https://muse.jhu.edu/article/754633; open version https://ceur-ws.org/Vol-3313/keynote2.pdf) separated hands by the shapes of k, n and f: 225 k glyphs on 74 pages and several hundred n. She calls the analysis subjective, on a spectrum of surety. Currier saw two main hands; Toresella and others saw one. Timm (2026, 'One Hand, Five Labels', known to me from the abstract at https://www.voynich.ninja/printthread.php?tid=5413) says both forms of k and n occur on nearly every page. Davis replied there that she stands by her peer-reviewed work. Farrugia et al. report 73-90% trigram accuracy, but from text features that also track section. My test: Hand 3's f58 is Currier A in the file header yet scores between A and B (+0.91 ZL, where Hand 1 herbal is -1.45 and Hand 2 herbal +1.97), as do Hand 4 (+0.17) and Hand 1's pharmaceutical pages (-0.20).",
+     "controls": "On the A/B axis, held-out sheets of herbal A and herbal B separate perfectly (AUC 1.00), so the intermediate scores are not caused by a weak classifier.",
+     "discriminates": "A graded A-to-B range within single hands disfavours 'one scribe, one language or key'. Several scribes would make a lone hoaxer less likely, but whether they shared a text or a procedure stays open. If there was one scribe, claims about collaboration fall.",
+     "confidence": 0.8,
+     "reproduce": "Sources as listed; . /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_codex_hands"
+    },
+    {
+     "id": "codex-7",
+     "claim": "Outlines were drawn before the text on each sheet, ink is reported as iron gall throughout with only minor variation, and corrections are few and small. None of this decides between fluent copying of a meaningful draft and fluent production of meaningless text.",
+     "bears_on": "both",
+     "evidence": "Zandbergen (https://www.voynich.nu/origin.html, updated February 2026; https://www.voynich.nu/writing.html): 'little doubt' that outlines came first with text fitted round them, paint later, no visible ruling, 12 listed emendations. f88v appears to have line-initial letters written first as a column. f105r shows a change of ink and an added line. The ink summary comes from the 2009 McCrone report through this secondary source; the Beinecke link no longer returns the PDF, so I could not check it. Forum critics say the iron gall identification was made by exclusion. The ZL file flags 20 possible corrections and one possible erasure in 34,785 paragraph tokens. Wakelin (Cambridge, 2014, excerpt) calls correction 'ubiquitous' in English manuscripts of 1375-1510.",
+     "controls": "I found no per-word correction rate for a comparable herbal, a cipher manuscript or a fair copy, so the low count cannot be scored. Unobtrusive corrections may also be missed.",
+     "discriminates": "Weakly disfavours laborious encipherment done directly on the parchment without a draft, where slips should be frequent and visible. Compatible with N, C or K copied from a draft, and with S, T or G, where nothing counts as an error.",
+     "confidence": 0.8,
+     "reproduce": "Source list above; grep -oE '<![^>]*(corr|eras)[^>]*>' /home/user/voynich-manuscript/data/ZL3b-n.txt | sort | uniq -c"
+    },
+    {
+     "id": "codex-8",
+     "claim": "The sheets were probably put in their present order in the fifteenth century by someone not following the intended sequence. The readable marginal notes and early ownership records give no key and no evidence that any known owner could read the text.",
+     "bears_on": "both",
+     "evidence": "Quire marks are in a fifteenth-century style and folio numbers run in the present order, yet related sheets are separated (78v-81r, quires 15 and 19, A and B sheets mixed), and conservators found no sign of more than one sewing (Zyats 2016, cited by Layfield and Davis; Zandbergen and Davis do suggest earlier bindings or rebindings, so this is disputed). Month names are in a later hand in a Romance language, probably northern French. Colour notes such as 'rot' are German and occur on Hand 1 pages. f116v mixes German, pseudo-Latin and two Voynichese words. Letter columns on f1r are attributed by Davis (2024) to Marci as a decoding attempt (https://www.theartnewspaper.com/2024/09/25/voynich-manuscript-scans-reveal-early-decoding-attempt). The Tepenec inscription dates from about 1608 or later. Guzy (https://ceur-ws.org/Vol-3313/paper16.pdf) found a 1599 imperial purchase from Carl Widemann for 600 florins that could include the book; this is a possible link, not proof.",
+     "controls": "None possible for this documentary evidence. Misbinding also happens to readable books, so it is weak evidence on legibility.",
+     "discriminates": "Early loss of understanding fits a private cipher or language whose maker was gone, and equally fits text that never had a reading. German colour notes under paint suggest a German-reading maker or painter but say nothing about the language of the text. Neutral between message and no message.",
+     "confidence": 0.72,
+     "reproduce": "Source list: voynich.nu/writing.html, voynich.nu/origin.html, voynich.nu/descr.html, ceur-ws.org/Vol-3313 keynote2 and paper16, journals.openedition.org/digitalmedievalist/2331"
+    }
+   ],
+   "open_questions": [
+    "Run a blind hand test. Give several palaeographers cropped k, n and f glyphs with page identity hidden, include repeats and glyphs from known single-scribe and multi-scribe books, and report agreement. Include f115r lines 1-12 against 13-45, and f58, f65, f94-95, where hand and section cross. This settles whether claims about collaboration stand.",
+    "Build the missing control for drawing gaps: a diplomatic transcription of a readable illustrated herbal with interruptions marked, plus one volunteer copying prose and another improvising around printed plant outlines. If restarts change word beginnings only in improvised or position-coded writing, the drawing-gap result would bear on meaning.",
+    "Give several volunteers one shared table, word stock or page to copy from, let them improvise in turn, and measure whether word-building follows the section or the person. The present gibberish control used people working alone, which overstates private style.",
+    "Test whether y-, d- and s- at restarts behave as removable additions. Predict from the remainder of the word what the mid-line form would be, then check whether removal restores normal mid-line word frequencies and the y-to-qo link. Success would point to positional nulls or ornaments and give other experts a cleaner text.",
+    "Match the upper-margin water stains, paint offsets and wormholes to order the sheets of quires 13 and 20 without using the text, then score the published text-based orders against that physical order.",
+    "Obtain the 2009 McCrone report and measure ink composition by sheet, and across the hand change on f115r and the ink change on f105r. Ink batches could show which sheets were written together and in what order.",
+    "Count corrections per thousand words in comparable fifteenth-century books: an herbal fair copy, an author's own draft and an enciphered book such as Fontana's. Then recount the Voynich images by the same rules, since the current count of about 20 cannot be scored without a baseline."
+   ]
+  },
+  {
+   "key": "prior",
+   "summary": "Prior work does not settle meaning. The main published arguments on both sides use statistics that fail when run on texts whose status is known.\n\n- **Topic words as evidence for a message:** message-free copying scores as high as real languages, and an enciphered Latin text scores zero.\n- **Similar words nearby as evidence for copying:** ordinary languages show this just as strongly.\n- **Closer to volunteer gibberish than to real text:** enciphered Pliny, which has a message, scores the same as the manuscript.\n\nThree findings do discriminate.\n\n1. **Writing unit.** Within one hand, variety and section, preferences for the commonest words are shared across a folded sheet. In the herbal pages by hand 1, two non-adjacent leaves of one sheet are as alike as the two sides of a leaf. Neighbouring leaves from different sheets are not. No natural text poured into the same pages shows this clearly. The text was probably written, or once ordered, sheet by sheet.\n2. **Which words vary.** The commonest words vary between pages almost as much as middling words do. None of 22 natural texts does this on average, and neither does Timm's published sample. It looks like changing habits rather than changing topics.\n3. **Ciphers.** A letter-by-letter cipher with regrouped letters and fixed rules, including Naibbe as published, almost erases page differences. It could match only if the choice of symbols changed by sheet, and that variation would carry no message.\n\nTogether these count against plain language, a word-for-word code, and the published Naibbe and Timm programs as they stand. They do not rule out a message carried under changing habits, and they do not prove gibberish.\n\nNo decipherment I reviewed has independent confirmation. I could not open the full texts of Layfield and Davis (2026), Greshko (2025) or Rugg and Taylor (2016), so I relied on abstracts, code and secondary reports. About ten statistics were tried. The sheet effect was noticed first and then tested, so it is exploratory.",
+   "claims": [
+    {
+     "id": "prior-1-sheet",
+     "claim": "Within one hand, Currier variety and section, the writer's preferences among the commonest words are set per folded sheet: two non-adjacent leaves of the same sheet are much more alike than neighbouring leaves from different sheets. The sheet was therefore the unit of writing, or sheets were once consecutive in an order different from today's binding.",
+     "bears_on": "how",
+     "evidence": "Covariance of relative rates of the 15 commonest words, Herbal A hand 1, ZL: non-adjacent conjugate leaves 0.307 (17 sheets), neighbouring leaves of different sheets 0.050 (23 pairs), other pairs in the same quire -0.006 (75). IT: 0.301, 0.119, 0.014. Re-pairing leaves within quires 20,000 times: p=0.00015 (ZL), 0.0005 (IT). All 9 quires are positive; the leave-one-quire-out contrast is 0.27-0.31 (ZL). Two sides of one leaf give 0.301, so the other half of the sheet is as alike as the back of the page. Same direction in Recipes B hand 3 (0.090 against -0.003, p=0.028; IT p=0.013) and Balneological B hand 2 (0.074 against -0.028, p=0.068; IT p=0.017). Words ranked 16-60 repeat it in Herbal A (p=0.0125 ZL, 0.0137 IT). It agrees with Layfield and Davis 2026 (doi 10.4000/16k0a), who propose a stack of single sheets; I could not open their full text and know it only from secondary reports. This repository had already found a modest sheet excess using whole vocabularies.",
+     "controls": "17 natural texts in the same Herbal A pages: most show conjugate leaves no more alike than neighbours. The largest leave-one-quire-out contrast apart from raw Pliny (0.02 to 0.33, driven by its opening index) is about 0.09, against 0.27-0.31 here. A few natural texts reach p of 0.01-0.03 with effects of only 0.02-0.06. Naibbe 0.025, p=0.15. v13 0.096. v12 (0.373) was given sheet effects by design, so it is no evidence.",
+     "discriminates": "Strong on process, weak on meaning. It disfavours any account in which text was composed or copied continuously in the present page order, with one plant topic per page. It fits S or G written sheet by sheet, and equally N, C or K with habits that change by sheet or with sheets later misbound.",
+     "confidence": 0.87,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_prior_sheet; python -m investigation.r1_prior_scale"
+    },
+    {
+     "id": "prior-2-montemurro",
+     "claim": "Montemurro and Zanette's word-location information, the main published statistical argument for a genuine message, cannot detect a message: message-free copying scores as high as or higher than natural languages, and a real enciphered text scores zero.",
+     "bears_on": "meaning",
+     "evidence": "Their statistic in bits per word, first 10,300 words, parts of 400 words: manuscript 0.145 (ZL), 0.151 (IT); Recipes B alone 0.148. At 32,000 words: 0.310 (ZL), 0.320 (IT). They showed non-random word placement at a scale of about 800 words against shuffled text, six sequences in all. That this 'suggests the presence of a genuine linguistic structure' was inference; no generator that reuses words was tested. Sterneck, Polish and Bowern 2021 make the same inference from topic models, although they report that topics follow scribe and subject jointly. Sources: https://doi.org/10.1371/journal.pone.0066344 ; https://arxiv.org/abs/2107.02858 . Rugg and Taylor 2016 say in their abstract that a table and grille also gives uneven words (https://doi.org/10.1080/01611194.2016.1206753).",
+     "controls": "No message: Timm sample 0.465 (above the natural maximum of 0.365); my unfitted page copier with 20% copying 0.23 at 32,000 words and 200-word parts (sd 0.005 over 4 seeds), with 0% copying 0.00; v12 0.155, v13 0.140. With a message: 22 natural texts 0.052-0.365, median 0.256; Naibbe of Pliny -0.002.",
+     "discriminates": "None between message and no message. A clearly positive value disfavours only accounts with no local variation: Naibbe as published and a single fixed table (T).",
+     "confidence": 0.94,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_prior_topics; python -m investigation.r1_prior_cipher"
+    },
+    {
+     "id": "prior-3-flat",
+     "claim": "Within a single hand and section, the manuscript's 15 commonest words vary between pages nearly as much as its middling words. In natural texts common words are far steadier than middling ones. The vocabulary shifts look like changing habits across the whole vocabulary, not changing topics.",
+     "bears_on": "both",
+     "evidence": "Squared coefficient of variation between pages with sampling noise removed (jackknife SE), commonest 15 against ranks 40-150, ZL: Herbal A 0.435 (0.075) and 1.090 (0.141); Recipes B 0.343 (0.050) and 0.627 (0.118); Balneological B 0.242 (0.027) and 0.480 (0.074). Log2 ratios 1.33 (0.29), 0.87 (0.40), 0.99 (0.31); average 1.06 in ZL, 1.02 in IT. The low ratio holds for other rank cuts, though single natural texts then sometimes fall below it. The commonest words are also uneven when odd and even lines of a page are compared (0.446, 0.302, 0.216), so it is not local clumping.",
+     "controls": "22 natural texts averaged over windows and strata: ratio 1.64 to 4.24, none as low as the manuscript. Single windows overlap: 4 of 71, 4 of 68 and 6 of 74 are at or below it, mostly from Turkish and Hebrew New Testaments, the Vulgate, Pliny and other texts with lists or genealogies. No message: Timm sample 3.74, which looks language-like, v12 1.18, v13 2.48. So the measure does not separate message from no message in general.",
+     "discriminates": "Moderately disfavours N in plain spelling and K as a word-for-word code, and Timm's program as published. Favours any process with habits that drift by sheet (an adapted S, G, or C with changing symbol choice). It is not evidence of no message by itself.",
+     "confidence": 0.74,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_prior_topics; python -m investigation.r1_prior_scale"
+    },
+    {
+     "id": "prior-4-cipher",
+     "claim": "A cipher that regroups letters into ones and twos and enciphers them by fixed rules, including the Naibbe cipher as published, almost erases page-to-page differences in common words, whatever the plaintext. It could match the manuscript only if the choice of symbols or tables changed by page or sheet, and that part of the variation would carry no message.",
+     "bears_on": "both",
+     "evidence": "Manuscript unevenness of the 15 commonest tokens: 0.435, 0.343 and 0.242 in the three strata. Greshko's own Pliny ciphertext: -0.020 (0.037), -0.010 (0.010), -0.020 (0.018). Pairs of the same word inside a page against between pages: manuscript 2.03 [1.87, 2.21] overall, Naibbe 1.03 [0.98, 1.07]. Greshko showed that a hand-workable cipher of Latin and Italian can match many word-level statistics; press reports quote him saying it 'fails in several major ways' and was almost certainly not the method used. Source: https://doi.org/10.1080/01611194.2025.2566408 . Rozanova and Temerev independently re-implemented the cipher (arXiv 2608.17096) and matched the entropy but not the edge coupling or the share of words seen once.",
+     "controls": "My own ciphers of 23 plaintexts with 1, 2 or 6 strings per letter: median unevenness of the commonest tokens -0.003 to 0.014, highest single value 0.119 (Turkish, 6 strings, Herbal A layout). Plaintexts themselves: median about 0.12-0.22. Middling tokens keep more of the variation when each letter has one string (up to 0.76).",
+     "discriminates": "Strongly disfavours C in the form of fixed, respaced letter ciphers with random homophones. Does not touch ciphers that keep whole words, ciphers whose tables change by sheet, or C mixed with nulls.",
+     "confidence": 0.86,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_prior_cipher"
+    },
+    {
+     "id": "prior-5-timm",
+     "claim": "Timm and Schinner's evidence, that similar words sit close together, is real but does not point to copying: most ordinary-language texts show the same or stronger closeness inside a page. Their inference that a natural or constructed language is thereby ruled out does not hold.",
+     "bears_on": "both",
+     "evidence": "Pairs 1-3 lines apart, relative to a random order of the lines on the same page: same word 1.12 [1.09, 1.15], one edit apart 1.12 [1.10, 1.14] in ZL; 1.13 and 1.12 in IT. By section 1.03-1.20 and 1.08-1.16. In planted copies this equals roughly 2-9% of words copied from the last three lines judged by exact repeats, or 10-25% judged by one-edit variants, if all closeness were copying. Copying from anywhere on the page would not show here. Alignment with words straight above is 1.10 (same word), against about 1.07 in natural texts, so it gives no special sign of copying by eye. Sources: https://arxiv.org/abs/1407.6639 (which states the ruling-out) ; https://doi.org/10.1080/01611194.2019.1596999 . Rozanova and Temerev (arXiv 2608.17096) ported the generator and matched low entropy, weak word order and near-identical neighbours, but not the edge coupling or the share of words seen once.",
+     "controls": "23 natural texts: same word median 1.17, range 1.01-1.59; one edit median 1.16, range 0.72-1.97; 15 of 23 are at or above the manuscript on each. Timm sample with its own lines 1.07 and 1.09. Naibbe 0.96 and 1.01. Volunteer gibberish 1.05 [0.96, 1.19] and 1.16 [0.97, 1.36]. v12 1.15 and 0.98, v13 0.99 and 1.00.",
+     "discriminates": "Does not separate S from N. Disfavours Naibbe as published and a fixed table. Limits copying from the last few lines to a minority of words, but leaves page-wide copying open. One contrast remains for S: Rozanova and Temerev found adjacent near-identical words more common than chance here, while their running-prose controls suppress them.",
+     "confidence": 0.89,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_prior_copying"
+    },
+    {
+     "id": "prior-6-gibberish",
+     "claim": "Gaskell and Bowern's result that a random forest places the manuscript nearer to volunteer gibberish reflects surface form, not absence of a message: a Latin text enciphered with Naibbe gets the same verdict.",
+     "bears_on": "meaning",
+     "evidence": "My rebuild with 14 layout-free features, 71 meaningful texts and 36 volunteers, leave-one-out AUC 0.935. Share of votes for gibberish: manuscript 0.74 (ZL), 0.75 (IT), sections 0.65-0.78. The authors themselves report low confidence, say they 'cannot and do not attempt here to prove that the VMS is gibberish', and say their samples are too short to test page-level structure. Their companion paper finds that some ciphers also give manuscript-like values. Their firm result is that human gibberish is non-random, so non-randomness is no proof of meaning. My features are a subset re-coded from their definitions, not their exact 42. Sources: https://ceur-ws.org/Vol-3313/paper4.pdf ; https://ceur-ws.org/Vol-3313/paper6.pdf",
+     "controls": "With a message: Naibbe of Pliny 0.66; Macer's medieval herbal 0.64 in plain Latin; the 95th percentile of meaningful training texts is 0.51. Without: Timm 0.72, v12 0.75, v13 0.65; volunteers' median 0.77.",
+     "discriminates": "None between G or S and C. Mildly disfavours N written in an ordinary spelling, as low letter entropy already does.",
+     "confidence": 0.88,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_prior_gibberish"
+    },
+    {
+     "id": "prior-7-edges",
+     "claim": "The best discriminator in the 2026 preprints, the strong link between the last glyph of one word and the first glyph of the next, rules out particular published programs rather than whole classes of explanation.",
+     "bears_on": "how",
+     "evidence": "Rozanova and Temerev, arXiv 2608.17096: 0.197 bits here, 0.018-0.120 in running prose, 0.322 in a Linnaeus catalogue, 0.006 in Naibbe, 0.006-0.009 in their self-citation port. About half is y followed by q. Parisel, arXiv 2604.19762, reports a similar 0.23 bits by a different method, so the effect itself is replicated; this repository also finds y before qo in 2,961 cases against 1,968 expected. Parisel's 'cipher-like' label is an inference: only four languages, one slot generator and 15 grille settings were compared, with no cipher and no self-citation generator. A joining rule (choose the next form to suit the last glyph) could be added to S, C or T; that is my reasoning and was not tested here. Turenne, arXiv 2609.20835, argues for a 'pastiche' that need not carry a message, but I found no comparison there with a known hoax or cipher text. I have seen no independent confirmation of any of the three preprints as a whole.",
+     "controls": "Taken from the papers, not re-run here: a catalogue with a message exceeds the manuscript, prose with a message falls below it, a cipher with a message and a generator without one both sit near zero. So the measure does not track message.",
+     "discriminates": "Disfavours Naibbe, the Timm program and the tested grilles in their published form. Neutral between N, C, K, S, T and G as classes.",
+     "confidence": 0.82,
+     "reproduce": "Sources: https://arxiv.org/abs/2608.17096 (Tables 4, 7 and 11), https://arxiv.org/abs/2604.19762 (section 5.5), https://arxiv.org/abs/2609.20835, paper/manuscript.tex Table 3"
+    },
+    {
+     "id": "prior-8-readings",
+     "claim": "None of the proposed readings reviewed has independent confirmation, and Rugg's table-and-grille work shows only that a hoax was feasible, not that this method was used.",
+     "bears_on": "meaning",
+     "evidence": "Hauer and Kondrak 2016 showed that their method solves anagrammed substitution ciphers in known languages. For the manuscript they offer Hebrew only as 'tantalizing clues' or 'artifacts of the combinatorial power of anagramming and language models'; a native speaker judged the sample line 'not quite a coherent sentence' (https://aclanthology.org/Q16-1006.pdf). Cheshire 2019 asserts a proto-Romance reading; the University of Bristol withdrew its publicity after concerns from linguists and medievalists, and Lisa Fagin Davis publicly rejected it (https://bristol.ac.uk/news/2019/may/voynich-manuscript.html ; https://languagelog.ldc.upenn.edu/nll/?p=42749). Bowern and Lindemann's review argues for natural language, but its abstract accepts that the contents remain undecipherable (https://doi.org/10.1146/annurev-linguistics-011619-030613). Rugg and Taylor's abstract claims that a grille reproduces Zipf-like frequencies, symmetrical word lengths and uneven words (https://doi.org/10.1080/01611194.2016.1206753). Parisel's 15 grille settings failed to match four features at once (arXiv 2604.19762). A 2026 self-published report withdrew its own Andalusian Arabic identification (https://www.academia.edu/180128705, seen only in a search summary).",
+     "controls": "Not a statistical test. Hauer and Kondrak are the only decipherers reviewed who report validation on known ciphers, and they present their manuscript output as inconclusive.",
+     "discriminates": "Failed readings do not count against N, C or K in general; they only remove these specific solutions. Rugg leaves T possible, and the tested grille settings are disfavoured.",
+     "confidence": 0.9,
+     "reproduce": "Source list as given in the evidence field"
+    }
+   ],
+   "open_questions": [
+    "Re-order the Herbal A sheets using physical evidence only (stains, offsets, ink, ruling), then test whether common-word preferences change smoothly along that order. A smooth path supports one writer drifting over time; jumps support batches or different exemplars.",
+    "Do the sheet preferences reach down to spelling habits, such as the choice of ending or first glyph within otherwise identical words? If the same word frames appear with sheet-specific spellings, the variation is a free choice and carries no topic.",
+    "Remove each sheet's own habits, then ask whether any page-specific vocabulary remains that follows the plant or topic. This is the cleanest remaining place for a message to show.",
+    "Give the Naibbe cipher and a self-citation generator the same two additions, table choice that changes by sheet and a rule joining word edges, then compare them on held-out quires. If both then fit equally well, these statistics cannot decide on meaning.",
+    "Collect long gibberish, several thousand words per writer on loose folded sheets, to see whether people produce sheet-level habits and equally uneven common words. Existing samples stop at about 480 words.",
+    "Test real medieval books written on loose sheets, and enciphered or heavily abbreviated texts with several scribes, for the same sheet effect and the same flat ratio of common to middling words.",
+    "Check whether the sheet effect could come from unrecognised changes of scribe within hand 1, using blind palaeography per sheet."
+   ]
+  },
+  {
+   "key": "crypt",
+   "summary": "Cryptanalysis panel (key crypt). The main question was whether the manuscript shows the serial dependence that a token-by-token encoding of language must leave. The measure is a held-out canonical correlation between neighbouring tokens. Page and place in line are removed first, then also the 1 or 2 glyphs that touch at the space. I ran it within single hand-plus-Currier blocks (A1, B2, B3) and compared it with within-line and within-page shuffles.\n\nIn both transcriptions, nearly all of the manuscript's neighbour dependence sits at the touching glyphs. Beyond the first glyph on each side the excess is 0.09 to 0.11, and beyond two glyphs it is about 0. Naibbe ciphertext from three plaintexts keeps 0.48 to 0.58 and 0.31 to 0.34. All 23 natural-language controls keep at least 3.8 times the manuscript's value beyond one glyph.\n\nThis rules out a specific class: language encoded token by token under one key per hand, without many nulls. That covers Naibbe as published, plain word-level writing and a code book matched to the manuscript's word frequencies. It does not rule out meaning. Four message-carrying controls land where the manuscript does: Naibbe with 20 to 30% random null tokens, a key changed every page, a homophonic code book with 50 or fewer uses per code group, and homophonic letter substitution. Abbreviated Latin also matches beyond two glyphs, though not beyond one. Each of these pays a price elsewhere. Homophonic letter substitution, for example, is ruled out by glyph entropy. The no-message generators (v12, and Timm's program without its reuse-last rule) and the boundary-habit model all sit in the manuscript's range.\n\nOther results: spaces behave like real boundaries, not random cuts. Sorted-letter anagramming is ruled out, and so is an acrostic carried by first glyphs. Naibbe fails nine manuscript properties across all three plaintexts. About 2,500 corpus-by-statistic evaluations were run, and nothing was preregistered.",
+   "claims": [
+    {
+     "id": "crypt1",
+     "claim": "Within one hand and one Currier variety, the manuscript's dependence between neighbouring tokens is nearly all confined to the glyphs touching at the space. The excess over within-line shuffles is 1.21 with no glyphs removed, 0.09 once the touching glyph pair is removed and -0.01 once two glyphs on each side are removed (ZL; IT 1.03 / 0.11 / -0.04). Naibbe ciphertext keeps about half of its dependence at the same steps (0.67 / 0.48 / 0.34), and so do natural texts and a frequency-matched code book.",
+     "bears_on": "both",
+     "evidence": "The statistic is the held-out canonical correlation (top 350 features, 8 directions, 5 folds of pages), summed over 3 blocks (A hand 1, B hand 2, B hand 3), minus the mean of 6 within-line shuffles. Shuffle sd is 0.02 to 0.03, and bootstrap SE over pages is about 0.03. ZL page-shuffle excess: 1.31 / 0.17 / 0.02. Beyond two glyphs, by block: ZL -0.02, 0.03, -0.05; Naibbe-Pliny 0.10, 0.42, 0.38; Naibbe-Dante 0.10, 0.23, 0.47. Uncalibrated, over the whole corpus with 2 folds, beyond one glyph: ZL 0.24(0.03), IT 0.23(0.02); all 23 natural controls 0.91 to 4.05; the manuscript with uncertain spaces joined 0.24.",
+     "controls": "Message-carrying, same layout, lines, pages and clean-line mask. Excess over line shuffle, beyond one glyph / beyond two: Naibbe-Dante 0.58 / 0.31; Dante 1.21 / 0.27; Luther 1.92 / 0.97; code book with at most 200 uses per group and manuscript-like word repetition 0.72 / 0.38. No message: v12 0.04 / 0.01; Timm (compiled from source) without the reuse-last rule 0.02 / -0.03; Timm default 0.33 / 0.03. Uncalibrated within-hand values for 10 natural texts beyond one glyph: 0.72 to 2.26.",
+     "discriminates": "Strongly disfavours C in Greshko's published form, plain N (word-level writing in any of 23 tested languages) and K with a code book matched to the manuscript's word frequencies. Consistent with S without the reuse-last rule, T, G, and v12. Neutral on mixtures that add nulls or change keys (see crypt2).",
+     "confidence": 0.85,
+     "reproduce": "python -m investigation.r1_crypt_calibrate ZL IT naibbe_pliny naibbe:it_dante timm1 timm102 v12 it_dante de_luther_nt codehom200:it_dante (about 2.5 min per corpus); python -m investigation.r1_crypt_within_hand <same names>; python -m investigation.r1_crypt_dependence. The timm<N> corpora need Timm's Java program compiled into the TIMM_RUNS directory (see crypt8)."
+    },
+    {
+     "id": "crypt2",
+     "claim": "The cross-token test cannot rule out a message in general. Five message-carrying constructions reach the manuscript's level beyond two glyphs. In four of them the price shows up elsewhere: Naibbe with 20 to 30% random null tokens, a key changed every page, a homophonic code book with 50 or fewer uses per code group, and homophonic letter substitution. The fifth, abbreviated Latin, is caught only one glyph in.",
+     "bears_on": "meaning",
+     "evidence": "Within-hand values, beyond one glyph / beyond two. Naibbe-Dante with 20% nulls: line-shuffle excess 0.15 / 0.04 (raw 0.16 / 0.05). With 30% nulls: raw 0.09 / 0.08 (Dante), 0.09 / -0.03 (Pliny). With 10% nulls: 0.35 / 0.14, still detected. Naibbe with a new letter key every 170 tokens: whole corpus 0.03 / 0.00. Homophonic code book, at most 50 uses per group: 0.15 / 0.07. Letter-homophonic Dante: excess 0.16 / 0.05. Abbreviated Latin Pliny: excess 0.66 / 0.00.",
+     "controls": "Same pipeline as crypt1. The no-message range is 0.02 to 0.04 for v12 and Timm without reuse. Costs of each escape: the 50-use code book puts 8.6% of tokens in types with 50 or more uses, against 46% in ZL; letter-homophonic ciphers have conditional glyph entropy h2 3.98 to 5.24 bits, against 2.07 to 2.46 (crypt4); 20 to 30% of tokens must be meaningless; abbreviated Latin is 6 times the manuscript one glyph in (0.66 against 0.09 to 0.11).",
+     "discriminates": "Leaves C-with-nulls, per-page keys and heavily homophonic K open. For N it leaves open only abbreviated or otherwise compressed writing that is also weak one glyph in.",
+     "confidence": 0.8,
+     "reproduce": "python -m investigation.r1_crypt_within_hand nulls0.2:it_dante nulls0.3:it_dante nulls0.3:la_pliny codehom50:it_dante homophonic:it_dante la_abbrev_pliny; python -m investigation.r1_crypt_dependence rekey:la_pliny; python -m investigation.r1_crypt_power"
+    },
+    {
+     "id": "crypt3",
+     "claim": "How the text was written: the manuscript behaves like a rule linking the end of one token to the start of the next, not like a message passed on through whole tokens. Adding such a rule to Naibbe, with the writer choosing among 8 spellings to suit the previous ending, reproduces the boundary coupling and the y-before-qo excess, but leaves the deeper dependence untouched. The initial q is not what carries the effect.",
+     "bears_on": "how",
+     "evidence": "Raw within-hand values for Naibbe with the boundary rule, no glyphs removed / beyond one / beyond two: Pliny 1.46 / 0.69 / 0.37; Dante 1.47 / 0.77 / 0.40; Luther 1.78 / 1.02 / 0.58. ZL is 1.34 / 0.19 / 0.03. Touching-glyph mutual information above line shuffles: ZL 0.204, the boundary-rule Naibbe 0.26, plain Naibbe 0.002 to 0.006 bits. The y-before-qo ratio is 1.67 for the boundary-rule Naibbe against 1.52 for ZL. Stripping the initial q from every token: ZL no glyphs removed 1.49 to 1.39, beyond one glyph 0.24 to 0.27 (SE 0.03).",
+     "controls": "Natural texts lose 49 to 70% of their dependence from no glyphs removed to beyond one glyph; ZL loses 93% and v12 94%. Removing q in Naibbe and Timm changes less than 0.03.",
+     "discriminates": "Favours a boundary-conditioned writing rule, as in v12, S or a scribal habit, over a message carried token by token. For C, both a boundary rule and a large share of nulls would be needed.",
+     "confidence": 0.75,
+     "reproduce": "python -m investigation.r1_crypt_within_hand euphonic:la_pliny euphonic:it_dante euphonic:de_luther_nt; python -m investigation.r1_crypt_carriers (the q test at the end); python -m investigation.r1_crypt_naibbe_gaps"
+    },
+    {
+     "id": "crypt4",
+     "claim": "No cipher with one sign per letter applied to a European language fits the manuscript, whatever homophones or spaces it uses. Its glyph-to-glyph entropy is too low under all 3 definitions of a sign. The spaces are real boundaries, not random cuts. Sorting the letters inside words (alphabetical transposition) is ruled out. These are known results, reconfirmed here with matched controls.",
+     "bears_on": "both",
+     "evidence": "Next-glyph entropy h2: ZL 2.07 (EVA), 2.20 (benches joined), 2.45 (i- and e-runs joined); IT 2.08 / 2.22 / 2.46; blocks 1.77 to 2.28. Plain natural texts 2.25 (pinyin), 2.39 (Maori), 2.53 (Tagalog), 2.85 to 3.44 (European), 3.82 (Hebrew). Ratio of cross-space to within-token coupling of touching glyphs: ZL 0.14, IT 0.13; natural 0.04 to 0.34; the same texts with spaces re-cut at random 0.84 to 0.95. Share of tokens repeating a glyph with another glyph between: ZL 0.17, IT 0.17; sorted-letter texts 0.000.",
+     "controls": "Homophonic ciphers raise h2 (3.78 to 5.24), as theory requires. h2 does NOT separate Naibbe (2.09), Timm (2.24) or v12 (2.16) from the manuscript, so it says nothing about meaning in general.",
+     "discriminates": "Rules out simple or homophonic letter substitution of the tested European languages and alphabetical anagramming. N survives only for a low-entropy language or a verbose script. Leaves C-verbose, K, S, T and G open.",
+     "confidence": 0.85,
+     "reproduce": "python -m investigation.r1_crypt_classes. Prior reports of low glyph entropy and edge coupling: https://arxiv.org/abs/2608.17096"
+    },
+    {
+     "id": "crypt5",
+     "claim": "Across all three plaintexts tested, Naibbe fails nine manuscript properties: (1) line-first and (2) line-last glyph effects, (3) coupling of touching glyphs, (4) the y-before-qo excess, (5) an excess of identical and (6) of near-identical neighbours, (7) gallows glyphs at paragraph starts, (8) page-to-page vocabulary differences, (9) the hapax-rich vocabulary. A further 27 to 29% of Naibbe tokens are types that never occur in the manuscript.",
+     "bears_on": "both",
+     "evidence": "Values for ZL / IT against Naibbe on Pliny, Dante and Macer. Line-first information 0.165 / 0.163 bits against at most 0.002. Line-last 0.067 / 0.069 against at most 0.001. Touching-glyph coupling 0.204 / 0.188 against 0.002 to 0.006. y-before-qo observed/expected 1.52 / 1.49 against 0.97 to 1.00. Identical neighbours against a page shuffle 1.28 / 1.37 (z 4 / 7) against 0.33 to 0.60. Neighbours one glyph apart 1.35 / 1.32 against 0.79 to 0.86. Paragraph-initial gallows ratio 13.2 / 13.7 against 0.81 to 1.04. Page heterogeneity chi2/df 2.17 / 2.26 against 0.97 to 1.01. Hapax share of types 0.68 against 0.38 to 0.43.",
+     "controls": "Natural texts poured into the same layout also lack properties 1, 2, 4 and 7 (line-first information 0.003 to 0.007), so these are layout or scribal properties that any message theory must add separately. Identical neighbours: natural texts 0.02 to 0.08, every cipher control 0.20 to 0.62, human gibberish 0.56, Timm 0.82 to 0.85, v12 and v13 1.29 (both fitted). The boundary-rule Naibbe of crypt3 fixes 3 and 4 only.",
+     "discriminates": "Naibbe as published is not a sufficient model. The excess of identical neighbours (B variety only; the A herbal block shows 1.00) is unlike every message-carrying control and favours copying of the last token, as in S, or a reduplicating writing habit.",
+     "confidence": 0.8,
+     "reproduce": "python -m investigation.r1_crypt_naibbe_gaps; python -m investigation.r1_crypt_naibbe_gaps la_pliny it_dante de_luther_nt en_culpeper_herbal la_macer_herbal gibberish euphonic:la_pliny. Greshko's own list of limitations is in section 4 of https://doi.org/10.1080/01611194.2025.2566408 (not read; access returned 403)."
+    },
+    {
+     "id": "crypt6",
+     "claim": "There is no sign of a message hidden in any single feature of successive tokens, such as an acrostic on first glyphs, gallows or length. The test has power against an acrostic but not against ordinary language, which can be equally quiet here.",
+     "bears_on": "meaning",
+     "evidence": "Mutual information at lag 2 above within-line shuffles, interior tokens, for 8 features (first, second, last, second-last and middle glyph, length, gallows, e and i counts). ZL at most 7 mbit (z up to 4), IT at most 7 mbit. First-glyph acrostic controls: Pliny 51 mbit (z 32), Dante 37 mbit (z 25), and 71 mbit (z 28) on a sample the size of one block.",
+     "controls": "Ordinary Dante is also at most 8 mbit at lag 2. Pliny reaches 30 mbit (z 13). Timm gives slightly negative values (-3 to -10 mbit).",
+     "discriminates": "Disfavours steganography or an acrostic carried by one token feature at every token. Says little about N, S, T or G.",
+     "confidence": 0.7,
+     "reproduce": "python -m investigation.r1_crypt_carriers"
+    },
+    {
+     "id": "crypt7",
+     "claim": "For the cross-token test, the meaningful comparison with Naibbe is fair: the two texts share token length, glyph inventory and word repetition. Its power across other text types varies, and part of the manuscript's residual one glyph in comes from lines and pages whose tokens resemble each other.",
+     "bears_on": "both",
+     "evidence": "Share of tokens whose type occurs 20 or more times: ZL 0.60, Naibbe 0.50 to 0.52, frequency-matched code book 0.57, natural 0.36 to 0.71. Share of tokens with 5 or more glyphs: ZL 0.49, Naibbe 0.56 to 0.57. Of ZL's raw within-hand value of 0.19 one glyph in, 0.09 remains over the line shuffle. The same value two tokens apart is 0.07 (ZL) and 0.08 (IT), against 0.02 to 0.05 for Naibbe.",
+     "controls": "Low-repetition texts with a message lose power two glyphs in: Pliny 0.17, letter-homophonic Pliny 0.05.",
+     "discriminates": "Limits crypt1 to comparisons with controls of similar repetition and token length.",
+     "confidence": 0.8,
+     "reproduce": "python -m investigation.r1_crypt_power"
+    },
+    {
+     "id": "crypt8",
+     "claim": "Timm's self-citation program, compiled from source and run with 6 seeds, overshoots the manuscript's dependence one glyph in (0.33 to 0.37) because of its reuse-last-token rule. With that rule switched off it falls below the manuscript (0.02 to 0.05). The manuscript (0.09 to 0.11 excess) lies between, so self-citation is compatible if copying the last token is rare.",
+     "bears_on": "how",
+     "evidence": "Within-hand raw values one glyph in: seeds 1 and 2 give 0.37 and 0.34. Settings without reuse: 0.05 (default can-follow rule), 0.14 (no can-follow rule). Calibrated excess: seed 1 0.33 / 0.03; no-reuse 0.02 / -0.03. Whole corpus, seeds 1 to 6, one glyph in: 0.58 to 0.89.",
+     "controls": "Same pipeline. Timm keeps his own lines and pages (29 lines each).",
+     "discriminates": "Constrains the S parameter space and does not exclude S.",
+     "confidence": 0.65,
+     "reproduce": "javac -encoding UTF-8 -d $W/classes $(find $TIMM_CLONE/source/src/main/java -name '*.java'). Then, per run directory s<N> under TIMM_RUNS (default /tmp/claude-0/s/041493947802/scratchpad/crypt/run), use conf.properties with method.random.pseudo.seed=N and text.lines_to_create=4200. For s101 to s103 set seed 1 and: s101 method.canFollow=none; s102 method.morph.reuse_last.probability=0; s103 both. Run java -cp $W/classes de.voynich.text.SelfCitationTextGenerator. Then python -m investigation.r1_crypt_within_hand timm1 timm2 timm102 timm103"
+    }
+   ],
+   "open_questions": [
+    "Run the cross-token test on natural writing with strong sandhi, reduplication or heavy abbreviation, transcribed diplomatically with abbreviation marks as separate glyphs and matched for token length and word repetition. Abbreviated Latin already matches the manuscript two glyphs in, so this is the main remaining N escape.",
+    "Build a Naibbe variant with 25% nulls, a boundary rule, line-start and line-end rules and last-token reuse. Check whether one hand-operable cipher can hit all of crypt1, crypt5 and the frequency spectrum at once. If it can, the C hypothesis survives at the cost of a quarter of the tokens being meaningless.",
+    "Detect key changes: test whether the learnt cross-token directions transfer between quires within one hand. A cipher with per-quire keys predicts dependence inside quires and none across them.",
+    "Find out whether the excess of identical neighbours in B (1.28 to 1.62) appears in reduplicating languages (Tagalog, Maori, Indonesian) in the same layout, and in human gibberish written in lines. This separates S-type last-token copying from a reduplicating language.",
+    "Add controls with vertical dependence (the same position on the previous line) to test Timm's positional copying directly against Naibbe."
+   ]
+  },
+  {
+   "key": "ling",
+   "summary": "I poured 22 texts in 17 languages, 4 Naibbe ciphertexts, 9 message-free texts and volunteer gibberish into the manuscript's own page and line frames. Stars (hand 3), herbal A (hand 1) and biological (hand 2) were tested separately, then Currier B pooled, in ZL and IT. I tried about 35 statistics. Labels and formal significance across tests were not addressed.\n\nWhat the field can say: the token stream does not behave like words of a language, or like a one-word-one-code substitute for them. Voynich neighbours do depend on each other, but almost only through the glyphs at word edges. Once edges, line position, page and stuttering are held fixed, the previous word predicts the next about as weakly as in self-citation output. The effect is below every language and all four Naibbe texts. A power check shows this is not blindness: real texts written with Voynich words through a code book, even with six homophones per common word, are detected strongly. The manuscript looks like those code books after shuffling words within paragraphs. It also lacks the avoidance of immediate repetition found in the languages.\n\nWhat it cannot say: that there is no message. The results exclude word-order-preserving encodings of ordinary prose at the tested strength. They do not exclude scrambled order, heavy nulls, information in only some tokens, wordlists or number tables, or a stateful cipher. Repeating tables also failed here, because they create more repeated strings than the manuscript has.\n\nSeveral popular measures do not separate the groups: look-alike networks, prefix/suffix asymmetry and most burstiness. My paragraph-topic test was null but weak.\n\nBest fit among those tested: self-citation or similar improvised copying with edge-matching. That is a resemblance, not proof of process. Message-free generators still miss at least one feature, the strong link between spelling and context.",
+   "claims": [
+    {
+     "id": "ling-1",
+     "claim": "In Currier B, once page, line position, the first two and last two glyphs of every word, and near-identical neighbours are held fixed, the previous word tells almost nothing about the next. The residue is below all 17 language samples and all 4 Naibbe ciphertexts, and close to self-citation output.",
+     "bears_on": "both",
+     "evidence": "Pooled Currier B (about 23k tokens). dgain2 = held-out bits per token gained from the previous word beyond its last two glyphs, minus the same gain on shuffles: ZL 0.057, IT 0.060 (page-bootstrap se of the raw gain about 0.01). coll_J2 = repeated ordered pairs over junction-preserving shuffles: ZL 1.06, IT 1.08 (null sd 0.03). Single sections, dgain2 ZL/IT: stars 0.05/0.04, herbal A 0.03/0.04, biological 0.07/0.06. A small residue may be real: repeated-pair count z = 3.0 (ZL) and 3.7 (IT), but the fitted message-free v12 gives 3.5.",
+     "controls": "Pooled B: 17 languages dgain2 0.14 to 1.11 (median 0.55), coll_J2 1.09 to 2.43. Naibbe (Pliny, Dante, Macer, Culpeper) dgain2 0.107 to 0.154, coll_J2 1.32 to 1.59. Five Timm-program runs dgain2 0.002 to 0.046, coll_J2 0.90 to 1.03; v12 0.029 and 1.07. Exceptions among message-free texts: grille 0.12 to 0.17 and table-stepping v13 0.57. So a high value does not prove a message; only a low value is informative. In the biological section the lowest Naibbe text also gives 0.07, and in herbal A coll_J2 has too few exchangeable slots to use.",
+     "discriminates": "Strongly against N written word by word, in any script, abjad or abbreviation tested. Moderately to strongly against C of the Naibbe type, where each token stands for a chunk of running plaintext. Against K with ordinary syntax. Compatible with S and G. Does not exclude ciphers that destroy sequence.",
+     "confidence": 0.88,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_ling_corpora; for f in S H B BB; do python -m investigation.r1_ling_order $f; done; python -m investigation.r1_ling_summary"
+    },
+    {
+     "id": "ling-2",
+     "claim": "The absence of word-specific order is not a blind spot of the test. Real texts recoded one word to one Voynich word type, including with 3 or 6 homophones for each of the 300 commonest words, show clear order in the same vocabulary, frame and sample size. The manuscript matches the same code books after shuffling words within paragraphs.",
+     "bears_on": "meaning",
+     "evidence": "Pooled Currier B frame, 5 source texts (Vulgate, Pliny, Culpeper, Artusi, Avicenna). Manuscript ZL coll_J2 1.057 (null sd 0.026), dgain2 0.057. Code books with 1, 3 or 6 homophones: coll_J2 1.55 to 3.55 (z 13 to 41), dgain2 0.077 (Avicenna, 6 homophones) to 1.13. Homophones do not hide the effect in coll_J2 because they lower observed and expected matches together; they only reduce dgain2.",
+     "controls": "Same code books with words shuffled inside paragraphs: coll_J2 0.97 to 1.24, dgain2 -0.003 to 0.023. The one high shuffled value is Pliny (1.24, z 3.9), whose sample opens with a table of contents. Stars frame alone: code books coll_J2 1.48 to 3.93, shuffled 0.97 to 1.06, manuscript 1.05.",
+     "discriminates": "Strongly against K as a word-for-word code book and against C as a homophonic nomenclator over running prose. Leaves open messages without sequential structure (lists, numbers), scrambled order, or information carried by a minority of tokens. Neutral among S, T and G.",
+     "confidence": 0.88,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_ling_codebook S; python -m investigation.r1_ling_codebook BB"
+    },
+    {
+     "id": "ling-3",
+     "claim": "The manuscript does not avoid repeating a word immediately, whereas the languages do. Identical neighbours occur at or above the rate expected from the page's own words in all three sections, higher than any of the 22 language samples and all 4 Naibbe texts in the same frame. This was the cleanest separator found.",
+     "bears_on": "both",
+     "evidence": "Observed over page-bag expectation, 95% page-bootstrap interval. Stars ZL 1.67 [1.30, 2.05], IT 1.71 [1.29, 2.11]; herbal A ZL 0.98 [0.66, 1.35], IT 1.23 [0.88, 1.59]; biological ZL 1.11 [0.86, 1.40], IT 1.13 [0.87, 1.43]. Ratio of repetition at distance 1 to distance 3: 1.00, 0.75, 0.73 in ZL; 1.01, 1.02, 0.76 in IT. Counts are small (33 to 77 repeats per section). The excess in stars is spread over distances 1 to 3 rather than being specific to adjacency.",
+     "controls": "Languages, first block: median 0.10 to 0.15, maxima 0.85, 0.34 and 0.92 in stars, herbal and biological frames. Finnish Kalevala verse is the outlier, reaching 1.20 in a later block. Distance-1 to distance-3 ratio: languages at most 0.44. Naibbe 0.31 to 0.65. Message-free generators 0.60 to 1.91. Volunteer gibberish 0.59 [0.32, 1.01]. AUC of languages against message-free texts is 0.00 to 0.01. Maori, Tagalog, Kaqchikel and syllable-spaced Chinese are included and stay below 0.3.",
+     "discriminates": "Strongly against N, and against K or C in which each token stands for a fixed word or letter chunk of normal prose, because such codes inherit the avoidance. Favours S and T; G as sampled is only partly consistent. Homophonic code books can reach 1.44 in one text (Vulgate, 6 homophones), so it is not decisive against C alone.",
+     "confidence": 0.9,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; for f in S H B; do python -m investigation.r1_ling_tokens $f; done; python -m investigation.r1_ling_formctx"
+    },
+    {
+     "id": "ling-4",
+     "claim": "Real word-order dependence exists but it is a rule about word edges, not about words. Pairs repeat 1.6 to 1.9 times more often than in page shuffles, yet the excess is almost gone once the first two and last two glyphs are held fixed.",
+     "bears_on": "how",
+     "evidence": "Repeated bigram tokens over page shuffles, ZL/IT: stars 1.89/1.84, herbal A 1.66/1.58, biological 1.65/1.60. Pooled B pair-repetition ratio falls from 1.32 (z 10) when only the first and last glyph are fixed to 1.06 (z 1.9) when two glyphs at each end are fixed. This refines the order effect published by Caruana, Layfield and Abela (https://ceur-ws.org/Vol-3313/paper8.pdf), who found skewed word pairs above shuffles but a smaller gap than in natural texts, and read it as possible language or cipher.",
+     "controls": "Same step from one to two fixed glyphs, pooled B: Naibbe keeps 1.32 to 1.59. Languages keep 1.09 to 2.43 at two glyphs. Self-citation runs start at 1.08 to 1.17 and fall to 0.90 to 1.03, so they show less edge dependence than the manuscript. Very few slots are exchangeable in some languages (about 200 to 2,000 pairs), so I scored only pairs with an exchangeable slot.",
+     "discriminates": "Weakens published order effects as evidence for N or C. Favours a writing habit or generator that matches the end of one token to the start of the next (S or G with junction preferences). A cipher whose joins are smoothed by spelling rules also fits this point but must still satisfy ling-1.",
+     "confidence": 0.82,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_ling_order BB; python -m investigation.r1_ling_tokens S"
+    },
+    {
+     "id": "ling-5",
+     "claim": "Words that look alike keep the same company far more than in any control. Among the 100 commonest words, spelling similarity predicts neighbour similarity, which languages, Naibbe and most message-free generators do not show. Most of this comes from edge rules, and no tested generator fully reproduces it.",
+     "bears_on": "how",
+     "evidence": "Spearman correlation ZL/IT: stars 0.33/0.32, biological 0.22/0.24, herbal A 0.08/0.10. Recomputed after destroying word-specific context but keeping edges, ZL: 0.30, 0.23, 0.08. Correlation left after regressing out edges, length and frequency: 0.12/0.11, 0.06/0.08, 0.04/0.06. Values come from single samples per section; no interval was computed.",
+     "controls": "Within-page shuffles of the manuscript 0.00 to 0.04. 22 languages -0.10 to 0.07. Naibbe -0.02 to 0.06. Timm runs 0.03 to 0.11. Grille 0.00 to 0.04. Generators fitted to the manuscript: v12 0.05 to 0.17, v13 0.08 to 0.23. Herbal A is only marginally above the controls.",
+     "discriminates": "Against N, and against C of the Naibbe type, where spelling is arbitrary with respect to context. Does not separate K from S: a constructed language whose spelling encodes word class would also score high, though the missing word order (ling-1) counts against it. Also shows Timm's program is incomplete as a model of the process.",
+     "confidence": 0.8,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_ling_formctx"
+    },
+    {
+     "id": "ling-6",
+     "claim": "Word bursts exist within single sections, but they look more like local copying than topics. The commonest words cluster by page nearly as much as rarer ones, and bursts spread to look-alike words. The measure separates the control groups only moderately.",
+     "bears_on": "both",
+     "evidence": "ZL, stars / herbal A / biological. Page clustering of the 15 commonest words: 1.35 / 1.34 / 1.20 (jackknife se 0.06 / 0.06 / 0.02); ranks above 15: 1.55 / 1.84 / 1.47. Share of a word's log burst passed on to edit-distance-1 words: 0.54 / 0.56 / 0.44 (se 0.03 / 0.05 / 0.07). IT agrees (0.53, 0.56, 0.48).",
+     "controls": "Burst-sharing: language medians 0.17 to 0.22, maxima 0.63 / 0.49 / 0.40; message-free medians 0.40 to 0.44. AUC of languages against message-free is 0.24 to 0.34, where 0.5 is no separation. Contrast between common and rarer words: AUC 0.74 to 0.78, manuscript ranks 2nd or 3rd lowest of 23. Naibbe has no page clustering (0.94 to 1.05), so the manuscript is burstier than a Naibbe text of one continuous work.",
+     "discriminates": "Mildly favours S over N. Page clustering is not evidence of topics, since self-citation produces it at equal or greater strength. Mildly against a Naibbe cipher with one uniform table set, unless something changes from page to page.",
+     "confidence": 0.72,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; for f in S H B; do python -m investigation.r1_ling_tokens $f; done; python -m investigation.r1_ling_summary"
+    },
+    {
+     "id": "ling-7",
+     "claim": "No step in shared vocabulary was found at paragraph boundaries, so there is no positive sign that paragraphs have topics. The test is weak, because known recipe and herbal texts pass it only modestly, so this null barely counts against meaning.",
+     "bears_on": "meaning",
+     "evidence": "All pages, 9,689 same-paragraph line pairs in ZL, compared at equal line distance on the same page and against 500 reshufflings of paragraph lengths. The weighting was chosen on controls before looking at the manuscript. Ratio ZL 1.006 (sd 0.010, z 0.84, p 0.20); IT 1.011 (sd 0.010, z 1.19, p 0.13). One of the other four match types gave p 0.006 in IT but p 0.20 in ZL; I treat it as noise.",
+     "controls": "True one-entry paragraphs: Culpeper 1.085 (z 3.2), Artusi 1.049 (z 2.2), Macer 1.047 (z 1.6), Apicius 1.034 (z 1.2). Naibbe over such entries: 1.034, 1.003, 0.996, so the cipher mostly hides topics. Misaligned prose, Timm runs, v12 and v13: 0.977 to 1.022, |z| up to 2.0.",
+     "discriminates": "Slightly against N with one topic per paragraph at Culpeper, Artusi or Macer strength. No information about C. Compatible with S, T and G.",
+     "confidence": 0.78,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_ling_topics all"
+    },
+    {
+     "id": "ling-8",
+     "claim": "Several features often cited for or against language do not separate texts with and without a message at matched length, and should not be used that way. These include look-alike networks, stem-versus-ending asymmetry and an excess of repeated phrases. Repeated-string counts do argue against reuse of one fixed table.",
+     "bears_on": "both",
+     "evidence": "Manuscript ZL, stars / herbal A / biological. Tokens with an edit-distance-1 neighbour: 0.97 / 0.96 / 0.97. Beginning-minus-ending asymmetry: 0.00 / 0.13 / 0.06 (se 0.05 to 0.07). Repeated trigrams over line shuffles: 5.2 / 3.1 / 4.3, on only 21, 7 and 37 trigrams.",
+     "controls": "Look-alike share: Naibbe 0.98 to 0.99, message-free 0.92 to 1.00, languages 0.52 to 1.00, so it separates natural spelling but not a message (Naibbe has one). Asymmetry AUC 0.44 to 0.51. Repeated trigrams: languages at least 5.9, my grille 35 to 68, v13 17 to 40, Timm 0.8 to 2.2, Naibbe 1.5 to 3.7; AUC 0.70 to 0.74. My grille is one unfitted implementation of Rugg's idea; a larger or more often redrawn table would repeat less.",
+     "discriminates": "Removes weak arguments on both sides. Moderately against T with a small table traversed repeatedly. The high look-alike share fits S and C equally.",
+     "confidence": 0.8,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_ling_corpora; for f in S H B; do python -m investigation.r1_ling_tokens $f; done; python -m investigation.r1_ling_summary"
+    }
+   ],
+   "open_questions": [
+    "How much message could hide? Mix a Naibbe or code-book stream with null tokens at known proportions, or scramble words within lines or paragraphs, and find the share at which residual order falls to the manuscript's 1.06 and 0.06 bits. That turns 'not excluded' into a number.",
+    "Which ciphers pass every test at once? Try stateful or progressive ciphers, transposition within a line, and Naibbe with tables that change by page. A pass needs no repeat avoidance, edge-only dependence, page clustering and a strong link between spelling and context.",
+    "Does residual order appear at another segmentation? Repeat the junction-preserving test on glyph chunks, on half-words, and with uncertain (comma) spaces joined, since the null here assumes the transcribed spaces are the units.",
+    "Can self-citation plus an explicit edge-matching rule reproduce the spelling-context link (0.33 in stars, 0.22 in biological, 0.08 in herbal A) without fitting? Timm's published program does not. Test on held-out sections.",
+    "Is the small remaining order in pooled Currier B (z 3.0 in ZL, 3.7 in IT) caused by phrases copied from nearby lines? List the contributing pairs and check whether their repeats lie on the same page or sheet.",
+    "Do non-prose messages escape these tests? Add controls of medieval wordlists, ingredient lists, astronomical number tables and litanies, which may lack syntax and allow repetition. The available controls are almost all running text.",
+    "Would longer human gibberish by practised writers, several thousand words each with their earlier pages in view, reach the manuscript's repetition and edge-matching? The existing samples average about 270 words and repeat less than the manuscript's stars section."
+   ]
+  },
+  {
+   "key": "prod",
+   "summary": "Most likely procedure, as far as these tests reach:\n1. Work ran one loose sheet at a time. Each herbal sheet went to one hand and one Currier variety. Its four pages share one vocabulary state, and facing pages of different sheets share almost none of it.\n2. Lines were written in order and composed to fit. No model of a running word stream poured into lines reproduces the line widths and edge-word lengths. Words get shorter where space runs out.\n3. Neighbouring words affect each other (y then qo) only when they touch. The effect stops at line breaks and nearly stops at drawings.\n4. Near-duplicates recur within a few words, even across line breaks. I found no copying from the word directly above; at most about 2% of tokens could be light copies of it.\n5. The A/B change follows sheets and hands, but one hand-1 herbal sheet and the pharmaceutical pages sit in between.\n\nWhat this rules against: running text in the bound order, in plain language or word-by-word cipher; and the published Naibbe ciphertext, which lacks five of these traits. It also weakens copying by position on the page, though not copying from memory.\n\nWhat it cannot decide: meaning. Dante, the Kalevala and Macer, read as verse lines, also lose neighbour dependence at line ends, so a message set out line by line on loose sheets survives. The two findings hardest for a message are the loss at drawing gaps and neighbours being more alike than chance. All 22 languages show the opposite on likeness. Position-dependent spelling could explain the first, and the second is weak for longer words. Self-citation from memory or habitual improvisation fits all five points with fewer additions, but that is a plausibility judgement, not a test result.\n\nI computed roughly 100 statistics, about a dozen of them primary. Hands, varieties and sections come from transcription headers. Widths are EVA character counts, not measured ink.",
+   "claims": [
+    {
+     "id": "prod-1",
+     "claim": "There is no detectable copying from the word physically above. At most about 2% of tokens can be light copies (0 or 1 edit) of the word directly above, give or take one word.",
+     "bears_on": "how",
+     "evidence": "Excess chance that the aligned word one line up is exactly one edit away, over words two places left or right, minus the same contrast 6-12 lines up: ZL +0.16 points [-0.33, +0.59], IT +0.16 [-0.27, +0.58]. Exact matches: ZL +0.07 [-0.14, +0.30], IT -0.03 [-0.23, +0.18]. Planting copies at a 2% rate raises the one-edit value from 0.16 to 0.81. No positive effect repeats across A, B, hand 2 biological and hand 3 stars in both editions. Mean similarity gives a weak hint: ZL +0.56 [0.03, 1.11], IT +0.36 [-0.12, 0.86]. If copies carried 2-3 edits the bound loosens to roughly 4%. A same-column bump does exist, but most of it persists 6-12 lines up (similarity 0.018 far, 0.021 near), so it is mainly a line-position habit. Timm's own Table 3 (https://arxiv.org/pdf/1601.07435) also shows it nine lines up.",
+     "controls": "22 larger natural texts: mean -0.05, SD 0.23 points (message). Naibbe +0.13 (message). v12 +0.02 and v13 -0.09 (no message, no vertical copying). Timm's published text with its own line breaks, whose code looks at the same position with 28% probability: +0.79 [0.11, 1.56], detected. Rewrapping Timm's text destroys the alignment and the signal becomes undetectable.",
+     "discriminates": "Weakly to moderately against S done by looking straight up the page at Timm's default rate; the intervals overlap, so that version is disfavoured, not excluded. Neutral on S from memory or from anywhere on the page, and on N, C, K, T, G.",
+     "confidence": 0.85,
+     "reproduce": "python -m investigation.r1_prod_vertical  (about 4 minutes)"
+    },
+    {
+     "id": "prod-2",
+     "claim": "The working unit was the folded sheet, not the bound sequence of pages. Pages of one sheet share vocabulary; facing pages belonging to different sheets barely exceed ordinary pages of the same quire.",
+     "bears_on": "how",
+     "evidence": "Chance of an equal or one-edit match, relative to the quire/variety/hand mean. ZL: leaf 1.085, same open face 1.088, same sheet but never visible together 1.074, facing 1.003, neighbouring leaves 0.974, other 0.979. IT: 1.085, 1.096, 1.083, 1.008, 0.970, 0.978. Face minus facing: ZL 0.085 [0.003, 0.163], IT 0.089 [0.014, 0.172]. Exchanging right-hand leaves between sheets: p = 0.001 (floor of 1,000 permutations) for face and across in both editions. Facing pages: p = 0.09 and 0.06 (exact matches 0.04 and 0.04). Herbal A alone in ZL: face 1.107, across 1.101, facing 1.000. Biological and stars point the same way, more weakly; in stars the two sides of a leaf dominate (1.145). Herbal A sheets of the same quire are not detectably more alike than sheets of different quires (bonus 0.020, null SD 0.024, p = 0.18; IT p = 0.23).",
+     "controls": "22 natural texts poured in book order: facing beats face in 20 of 22 (means 1.10 against 0.97). Poured sheet by sheet: 2 of 22 (1.00 against 1.05). No book-order text has an across-sheet bonus as large as the manuscript's (0 of 22). The same-quire bonus is significant in 14 of 22 book-order and 12 of 22 sheet-order texts. v12 shows the sheet effect because sheet effects were built into it.",
+     "discriminates": "Strongly against N or C as continuous text in the present page order. Consistent with the loose-bifolium proposal of Layfield and Davis 2026 (https://doi.org/10.4000/16k0a; seen only through press coverage). Says nothing about message or no message: a message on loose sheets, S, G and T with drift all fit.",
+     "confidence": 0.85,
+     "reproduce": "python -m investigation.r1_prod_pages; python -m investigation.r1_prod_levels; python -m investigation.r1_prod_drift"
+    },
+    {
+     "id": "prod-3",
+     "claim": "The text was not produced by pouring a ready-made stream of words into the lines, whether with a strict margin, rounding to the nearest word, or unmarked splitting of words. Line-edge words were chosen, shortened or altered to suit the space.",
+     "bears_on": "how",
+     "evidence": "(1) Line width regressed on the length of the next line's first word: ZL +0.14 [0.03, 0.25], IT +0.10 [-0.02, 0.21]. (2) A margin falls inside long words more often, so first-word plus last-word excess should equal a computable amount. The manuscript gives -0.17 [-0.45, 0.11] of it in ZL and -0.62 [-0.90, -0.31] in IT. Last words before a break are 0.36 characters shorter than mid-line words and words before a drawing 0.67 shorter (ZL). (3) Last word joined to the next first word is an attested word in 0.97% of breaks against 0.90% when re-paired, so words were not split across lines. Exception: Currier A in ZL alone has an edge share of 0.79 [0.43, 1.15], but IT A gives 0.26 [-0.14, 0.67].",
+     "controls": "22 natural texts, strict margin: slope -0.31 to -0.47, edge share 1.05 to 1.76. Naibbe: -0.49 and 1.39. Eight texts rounded to the nearest word: slope -0.18 to -0.31, share 1.09 to 1.58. The same eight with words cut at the margin: joined pieces are real words in 6-24% of breaks. No-message texts composed to a width: Timm slope +0.04, share -0.66; v12 -0.02, 0.44; v13 -0.09, -1.96.",
+     "discriminates": "Strongly against N or C as a fixed word stream with unaltered line edges. Favours S, G, or any scheme composed line by line. N or C with heavy abbreviation or filler at line edges, or with lines as units, survives.",
+     "confidence": 0.85,
+     "reproduce": "python -m investigation.r1_prod_edges; python -m investigation.r1_prod_breaks"
+    },
+    {
+     "id": "prod-4",
+     "claim": "The strong last-sign/first-sign dependence between neighbouring words disappears at line breaks. This does NOT separate message from no message, because verse with a message does the same.",
+     "bears_on": "both",
+     "evidence": "Cross-fitted association at line breaks as a share of its within-line value: ZL 0.036 [-0.012, 0.086], IT 0.051 [-0.001, 0.110]; near zero in A, B, herbal, biological and stars separately. The dependence reaches only one word: 0.303 at one word apart, 0.003 at two, 0.001 at three (ZL). Skipping the edge words therefore cannot test whether a stream continues underneath edited line edges.",
+     "controls": "Prose poured into lines, 22 languages: 0.55 to 1.25, median 0.77 (message). Verse read by its own lines (message): Dante 0.08 [0.06, 0.11], Kalevala 0.02 [-0.03, 0.08], Macer -0.00 [-0.13, 0.11]. v12 0.01 and v13 0.03 (no message, fitted). Volunteers' gibberish, Timm and Naibbe have little or no within-line dependence to lose.",
+     "discriminates": "Against running prose N or C poured into lines. No power between line-structured N or C and S, G, T. Studies citing the line as a functional unit as evidence of meaninglessness should drop that argument.",
+     "confidence": 0.88,
+     "reproduce": "python -m investigation.r1_prod_units; python -m investigation.r1_prod_edges"
+    },
+    {
+     "id": "prod-5",
+     "claim": "The same dependence is also mostly lost where a drawing interrupts a line, and words starting with qo become rare right after a drawing. The writer partly restarts at a physical obstacle, which verse or list structure does not explain.",
+     "bears_on": "both",
+     "evidence": "Share of dependence kept across drawing gaps: ZL 0.12 [0.03, 0.21], IT 0.10 [-0.00, 0.20]. By variety in ZL: A 0.13 [-0.06, 0.38], B 0.20 [0.04, 0.32]. On pages with drawings, qo- begins 3.3% of words after a gap, 15.9% inside lines and 16.4% after line breaks (ZL; IT 3.5, 15.1, 15.6). Against each page's own rate, observed/expected in A is 7/41.7 = 0.17 [0.06, 0.29] and in B 16/31.5 = 0.51 [0.32, 0.78]; IT gives 0.19 and 0.56. The minimum share of altered edge words needed to explain the sign frequencies (15% before, 23% after) would still leave about 65% of the dependence. Split words are rare: joined pieces are real words in 3.3% of gaps against 1.8% re-paired.",
+     "controls": "22 natural texts with drawings in the same places keep 0.36 to 1.60 of the dependence, median 0.84. An initial's frequency after a gap can shift through word length alone: Macer e- 0.53, Culpeper t- 0.82, Dante c- 1.14, Avicenna alif 1.44. So the B figure for qo- is within the natural range and the A figure is not. No generated text here models drawing gaps, so S, G and T are untested on this point.",
+     "discriminates": "Moderately against N and C whose word forms are fixed before writing. Compatible with S or G, and with N or C under position-dependent spelling, where qo- is written mainly when joined to a preceding word. That last option has not been tested.",
+     "confidence": 0.75,
+     "reproduce": "python -m investigation.r1_prod_edges; python -m investigation.r1_prod_breaks; python -m investigation.r1_prod_checks"
+    },
+    {
+     "id": "prod-6",
+     "claim": "Neighbouring words are more alike than random words from the same page, the opposite of all 22 languages tested, and this likeness carries on across line breaks. A short-range memory of recent words outlasts the restart at each line.",
+     "bears_on": "both",
+     "evidence": "Excess chance of being equal or one edit apart, over same-page pairs (base 4.0%). One word apart: ZL +1.09 points [0.78, 1.40], IT +1.04 [0.71, 1.37]; positive in A and B separately. Three apart, inside a line +0.73 [0.35, 1.12], across a break +0.67 [0.06, 1.22]; four apart +1.03 and +1.30 (ZL; IT similar). Limit: for words of four or more signs the neighbour excess shrinks to about +0.3 (intervals include zero in ZL; +0.4 to +0.75 and above zero in IT), so much of it comes from short words.",
+     "controls": "All 22 natural texts are negative, -7% to -84% of their same-page rate. Naibbe -0.53 points [-0.70, -0.37] (message). Timm +0.55 [0.08, 1.00], v12 +0.99, v13 +0.78 (no message). Volunteers' gibberish -0.23 [-0.74, 0.36], so human gibberish as sampled does not show it. Several languages also show a positive excess at longer lags, so only the one-word lag separates the groups.",
+     "discriminates": "Favours S over N, C (Naibbe) and volunteer G at one word apart, moderately. Weaker once short words are removed. N or C with systematic repetition remains possible.",
+     "confidence": 0.75,
+     "reproduce": "python -m investigation.r1_prod_breaks; python -m investigation.r1_prod_units; python -m investigation.r1_prod_checks"
+    },
+    {
+     "id": "prod-7",
+     "claim": "The A/B change falls at sheet and hand boundaries, not as one smooth drift through the book, but it is not a clean two-state switch: hand 1's sheet with f87 and f90 and its pharmaceutical pages sit between herbal A and herbal B.",
+     "bears_on": "how",
+     "evidence": "Lambda is the share of a page's words best explained by herbal B rather than herbal A vocabulary, learned from other sheets. ZL medians: herbal A hand 1 0.01; herbal B hands 2, 3, 5: 0.95, 0.87, 0.94; stars 0.93; biological 1.00. Only 9 of 127 herbal pages (IT 8) fall between 0.25 and 0.75, and most of those are f87, f90 and f96v. The f87/f90 pages score 0.26-0.49 although herbal and hand 1; pharmaceutical median 0.35; f58 (headed A, hand 3) 0.71 and 0.87. In quires D-G variety and hand never change within a sheet; random assignment of leaves would give that with chance 5 in 100,000. No significant trend with bound order across the 22 herbal A sheets of quires A-G (r = 0.30, p = 0.18; IT p = 0.21).",
+     "controls": "Simulated pages of the same sizes: a stepwise source puts 0% in the middle range, an even gradual drift 41% (IT 49%). These simulations are not message/no-message controls. One person writing each sheet is normal medieval practice, so sheet purity alone is no surprise.",
+     "discriminates": "Against a single uninterrupted A-to-B drift in the bound order. Fits separate habits, keys, dialects or subjects by sheet and hand, with slower change in hand 1. Neutral on meaning. Hand and variety are almost fully confounded, so which one drives the change cannot be told.",
+     "confidence": 0.78,
+     "reproduce": "python -m investigation.r1_prod_drift"
+    },
+    {
+     "id": "prod-8",
+     "claim": "The published Naibbe ciphertext of Pliny lacks five production features of the manuscript: page and sheet vocabulary, neighbour dependence, neighbour likeness, fitted line edges, and shortened last words. As published it is not the production process; an extended version is not excluded.",
+     "bears_on": "both",
+     "evidence": "Manuscript against Naibbe. Same-page halves relative to the quire mean: 1.165 (IT 1.175) against 1.005 in book order and 1.017 in sheet order. Neighbour dependence 0.303 against 0.001. Neighbour likeness +1.09 points against -0.53. Width slope +0.14 [0.03, 0.25] against -0.49 [-0.62, -0.36]. Last word before a break -0.36 characters against +0.10.",
+     "controls": "This is itself the message-bearing cipher control. Natural texts average 1.17 for page halves, so vocabulary locality is normal for language, and Naibbe's random choice among tables removes it. v12 and v13 match the manuscript on most of these points, but they were fitted to it, so that is weak evidence.",
+     "discriminates": "Strongly against C in the exact published form with one setting throughout. Tables changed by sheet, a joining rule between touching words, and filler or abbreviation at line edges could each repair a feature, at the cost of added assumptions. Only one ciphertext was tested, not the newer version of the code.",
+     "confidence": 0.9,
+     "reproduce": "python -m investigation.r1_prod_levels; python -m investigation.r1_prod_edges; python -m investigation.r1_prod_units"
+    }
+   ],
+   "open_questions": [
+    "Is the y-to-qo rule about pen contact? Measure real gaps between words, and between words and drawings, on the Yale images. If the dependence fades with physical distance within a line, it is a writing habit rather than part of an underlying text. This would settle most of prod-5.",
+    "Build the strongest rival with a message: verse or list lines enciphered line by line, tables changed per sheet, a joining rule for touching words, filler at line ends. Count the extra rules needed to match prod-2 to prod-6, and compare with self-citation from memory given the same number of rules, scored on held-out sheets.",
+    "Replace EVA character counts with measured ink widths and margins, then repeat the width slope and edge-word test. The test uses only relative widths, so better widths would sharpen it, especially for Currier A where ZL and IT disagree.",
+    "Do sheets that match by ink, stains, pricking or parchment also match by vocabulary state? This would give a working order for the sheets independent of the text, and show whether f87/f90 and f58 lie between A and B in time.",
+    "Repeat the drawing-gap test on real medieval herbals with text broken by drawings, in ordinary spelling and in heavily abbreviated Latin, using diplomatic transcriptions. All natural controls here had drawings imposed on them.",
+    "Collect gibberish from volunteers writing by hand around drawings on folded sheets for many pages. The existing volunteer sample is short, has no drawings, and lacks both the neighbour rule and neighbour likeness."
+   ]
+  },
+  {
+   "key": "seman",
+   "summary": "I ran 12 scripts with roughly 40 statistics, exploratory and without multiplicity correction.\n\n**What the tests show**\n- In Herbal A, words used exactly twice share a page about 2 times as often as chance. Prose controls give 7.6-36 times. Almost no word belongs to one page.\n- Page-first words never recur exactly later on their page. Macer's headings do so 55% of the time.\n- Pharma labels do not recur beside their pictures, though linking 5% of labels would usually have been detected.\n- Vocabulary partly follows place in the book. Ten late herbal pages read more like pharma than like the main herbal by the same hand.\n- Zodiac label spelling drifts from sign to sign, although the pictured object stays the same.\n\n**What this disfavours**\n- Plain, consistently spelled prose about the pictured plants, or a one-to-one cipher or fixed code of it.\n- Exact-copying self-citation as Timm's program runs it. It gives 17 times chance.\n\n**What survives**\n- Self-citation in which copied words are nearly always altered. Different words one edit apart do cluster by page.\n- Improvised gibberish, or tables whose habits drift.\n- A message whose repeated words are respelled in most uses, as in homophonic or verbose ciphers. Naibbe gives 0.9 times chance, but it does not explain the page clustering of similar words.\n- Verse, which avoids repetition. Macer gives 3.7.\n\n**What my field cannot say**\nNone of this proves the text meaningless. Naibbe carries a message and fails the same topic tests. The labels could name things the paragraphs never mention. The volunteer gibberish texts are too short to calibrate the strongest test. The placement result rests on four sheets in two quires, and spelling drift in a meaningful text could also produce it.",
+   "claims": [
+    {
+     "id": "seman-1",
+     "claim": "The manuscript has almost no page-bound vocabulary. In Herbal A (one plant per page), words used exactly twice fall on the same page only about 2 times as often as chance, below all 22 readable controls in the same page geometry. In the other four strata the manuscript is at or near the bottom of the controls, level only with verse.",
+     "bears_on": "both",
+     "evidence": "Observed/expected same-page pairs among words used exactly twice, page-bootstrap 95% intervals. Herbal A/hand 1: ZL 1.73 [0.58, 3.17], IT 2.78 [0.93, 4.48]. Pharma: 1.74 and 1.19. Herbal B/hand 2: 1.50 and 1.50. Bio: 1.27 and 1.40. Stars: 2.29 and 2.44. Separate count of types with 3 or more uses, all on one Herbal A page: 0 in ZL, 1 in IT (7,900 tokens, 95 pages). Merging likely spelling variants (dropping an initial o/y/d/qo, collapsing repeated e and i) does not raise it.",
+     "controls": "WITH a message, Herbal A geometry: 22 readable texts, minimum 3.73 (Macer, verse), Dante 5.7, lowest prose 7.6 (Artusi), median 16, maximum 36. In other strata only Dante and Macer reach the manuscript's level (1.3-2.4). Real entries cut one per page: same-page pairs 26-52 observed against about 3-5 expected (Macer, Apicius, Artusi, Culpeper, German Herbarius, Cruydeboeck), against 6/3.8 (ZL) and 9/3.1 (IT). Naibbe (message, homophonic): 0.9. WITHOUT a message: timm 17.1, v12 8.1, v13 6.3 (v12/v13 were fitted to the manuscript).",
+     "discriminates": "Strongly against N as consistently spelled prose, monoalphabetic C, and K with fixed codes. Strongly against S as implemented by Timm's program. Compatible with homophonic or verbose C, memoryless T or G, S that nearly always alters what it copies, and possibly verse. It does not separate message from no message on its own.",
+     "confidence": 0.9,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r1_seman_rarepairs; python -m investigation.r1_seman_topicsweep; python -m investigation.r1_seman_topicwords"
+    },
+    {
+     "id": "seman-2",
+     "claim": "For a readable prose herbal to hide its topics as well as Herbal A does, most word tokens would have to be written in a freely varying form: in simulation, about 75-90% of tokens altered in one letter, or about 10 or more homophones per word.",
+     "bears_on": "both",
+     "evidence": "Target for Herbal A (exact pairs; pairs one edit apart, both relative to chance): ZL 1.73 and 2.32, IT 2.78 and 2.65. After altering one random letter with p=0.75 / p=0.9: German Herbarius 3.1/2.4 exact and 2.7/2.8 near; Cruydeboeck 3.3/2.5 and 2.9/2.6; Culpeper 2.8/2.35 and 2.1/1.9. With 10 homophones per word: Herbarius 3.7, Cruydeboeck 4.2, Culpeper 2.8. Pliny and Avicenna stay above 4.4 even at p=0.9. Macer (verse) needs only p of about 0.25-0.5.",
+     "controls": "The unaltered texts give 3.6-19 exact. The simulation uses random letter changes, not a model of scribal spelling. ZL and IT agree closely, so transcription noise alone is an unlikely cause, but I did not model it.",
+     "discriminates": "States the price of the N and C explanations: heavy free variation in writing the same word. It also shows that page topics plus free variation leave the manuscript's pattern (weak exact, stronger near repetition), so N or C with free variation and S with constant modification are NOT separated by this measure.",
+     "confidence": 0.75,
+     "reproduce": "python -m investigation.r1_seman_noise"
+    },
+    {
+     "id": "seman-3",
+     "claim": "Within hand 1 and Currier A, vocabulary follows position in the book more than the kind of picture. The ten herbal pages in quires O and Q (f87, f90, f93, f96) read more like the pharma pages than like the main Herbal A run.",
+     "bears_on": "both",
+     "evidence": "Position on an axis from main herbal (0) to pharma (1), same-sheet comparisons excluded, sheet bootstrap: ZL 0.77 [0.65, 0.88], IT 0.75 [0.63, 0.86]. Without paragraph-first lines and line edges: 0.82 [0.69, 0.95] and 0.75 [0.58, 0.86]. Against pharma in quire S only, squared distances in ZL are late herbal to main herbal 0.55, late herbal to pharma 0.30, main herbal to pharma 0.66. Three of the four sheets are closer to pharma (f93 is not), and only 1-2 of 22 main-run sheets are. Exact rank p = 0.0003-0.0005, but the four sheets lie in just two quires, so that p is optimistic. Herbal pages in quires F-G sit at 0.14 [-0.12, 0.44]. Prior art: Zandbergen saw this in bigrams, describing a cluster 'mostly used in the Pharma section, but also in some of the higher-numbered Herbal-A pages' (https://voynich.nu/extra/curabcd.html).",
+     "controls": "WITH a message and subject deciding: Culpeper's herb entries against his dispensatory, late herb pages at -0.03 [-0.16, 0.12]. WITH a message but position deciding: Pliny in reading order 0.97, Artusi 0.61. WITHOUT a message: timm 1.57, very wide interval. v12, v13 and Naibbe show no herbal-pharma difference at all, so they cannot be scored.",
+     "discriminates": "Moderately against section vocabulary being about the pictured subject, and for drift in habits or time of writing, as S or G (or T with changing tables) predict. It weakens the inference from topic clusters to meaning in Sterneck, Polish and Bowern (https://arxiv.org/abs/2107.02858). It does not exclude N or C with drifting spelling, or a different source text for the late herbal pages.",
+     "confidence": 0.8,
+     "reproduce": "python -m investigation.r1_seman_sections E1"
+    },
+    {
+     "id": "seman-4",
+     "claim": "Labels beside pharma drawings do not recur in the text of their own page more than on other pharma pages, and they fit their page worse than ordinary words of that page do. A link for even 5-10% of labels would probably have been seen.",
+     "bears_on": "meaning",
+     "evidence": "235-241 label words on 15 pages, own-page rate over other-page rate. Exact: ZL 0.85 (null SD 0.24, p=0.73), IT 1.03 (SD 0.22, p=0.43). Within one edit: 1.03 (p=0.38) and 1.06 (p=0.28). One of four secondary hit-rate tests reaches p=0.03 (IT, one edit). Bio labels show a small near-form excess (1.21-1.22, p=0.014-0.018) but no significant exact excess (p=0.09-0.12). Zodiac labels against their own ring text, exact: 1.19-1.25, p=0.09-0.17.",
+     "controls": "WITH a message: Macer plant names against their own passages, scored like labels. Median ratio 12.5 with all linked, 4.5 with 25% linked (power 1.0), 2.4 with 10% (power 0.98), 1.8 with 5% (power 0.83). Page words posing as labels, matched for length: pharma 1.37-1.40 exact and 1.25-1.27 near, above the real labels in all 60 draws, in both editions. No label control exists for the message-free generators.",
+     "discriminates": "Against N or K in which labels name things that the adjacent paragraphs discuss under the same spelling. Also against S in which pharma labels are copied from the page text. Neutral for homophonic C, T and G. It cannot exclude labels naming things the paragraphs never mention.",
+     "confidence": 0.85,
+     "reproduce": "python -m investigation.r1_seman_labels; python -m investigation.r1_seman_cohesion; python -m investigation.r1_seman_topicwords"
+    },
+    {
+     "id": "seman-5",
+     "claim": "The first words of Herbal A pages are unusually unique, as names would be, but they do not behave like plant names: not one recurs exactly in the rest of its own page.",
+     "bears_on": "meaning",
+     "evidence": "95 pages. Found nowhere else in the manuscript: 57% (ZL) and 60% (IT), against 30-33% (SD 4) for mid-line words of equal length and 39-41% for later paragraph-first words. Exact recurrence later on the same page: 0% in both editions (chance 0.5-1.5%). Within one edit: 19.8% against 17.6% on other pages (p=0.30, ZL) and 22.0% against 16.7% (p=0.049, IT). Without its first glyph the word is an ordinary word 51-54% of the time, against 39-42% for equal-length mid-line words.",
+     "controls": "WITH a message, same page sizes: Macer headings recur on their own page 55% exact and 99% by stem, against 1-2% on other pages. Macer's true first words recur 12% exact and 26% by stem, against 7% and 13%. Naibbe: none beyond chance. WITHOUT a message: timm 39% against 23% (p=0.001), v12 near-form excess 1.26 like the manuscript, v13 none.",
+     "discriminates": "Strongly against page-first words being plant names repeated in readable text (N, K, monoalphabetic C). Mildly for a decorated ordinary word at the page start, which S, T, G or a cipher with positional flourishes can all produce. A herbal that names its plant once and never repeats it would escape this test.",
+     "confidence": 0.88,
+     "reproduce": "python -m investigation.r1_seman_heads"
+    },
+    {
+     "id": "seman-6",
+     "claim": "The roughly 30 labels per zodiac sign are not a repeated series such as day numbers or degrees. Their spelling style is shared within a panel and drifts steadily across the twelve panels, although every label stands beside the same kind of figure.",
+     "bears_on": "both",
+     "evidence": "256 distinct labels among 291 (ZL), 267 among 296 (IT). Best alignment between signs is no better than shuffled (z=1.4 and 0.0); no peak at a lag of 7. Same-panel likeness, length removed and neighbours excluded: +0.037 (z=11, panel bootstrap 0.026-0.060), IT +0.035. Likeness falls with panel distance: r=-0.53 (p=0.002) and -0.48 (p=0.004). From f70v2 to f73v, ZL labels containing al/ar fall from 66% to 14%, and those containing ee/ed/eo rise from 10% to 66%.",
+     "controls": "WITH a message: Latin ordinals 1-30 in every sign give 30 types and alignment z=128. Proper names in Vulgate order give panel likeness 0.0006, Artusi text 0.003, Naibbe 0.000. WITHOUT a message: timm 0.025 (z=5.7) but no significant gradient (r=-0.12, p=0.21). Manuscript running text: 0.013-0.016. Neighbour likeness (p=0.016-0.03) is not informative, because Vulgate names show it too. The two same-sign pairs lie on neighbouring panels, so a sign-specific word cannot be tested apart from drift.",
+     "discriminates": "Rules out a fixed numeral or degree series under a one-to-one script (N, K, monoalphabetic C). Unlike a plain list of names. Favours drifting habits (S, G, or T with changing tables), or names built on a formula that changes by sign. Homophonic C with a constant key predicts no drift.",
+     "confidence": 0.85,
+     "reproduce": "python -m investigation.r1_seman_zodiac; python -m investigation.r1_seman_cohesion"
+    },
+    {
+     "id": "seman-7",
+     "claim": "The page is a real unit of composition. In Herbal A, different words one edit apart are more alike within a page than across a page break at equal distance, and this signal is at least as clear as the one for exact repeats.",
+     "bears_on": "how",
+     "evidence": "Same page against next page at matched distances of 5-80 words, tested by sliding all page cuts. Herbal A pairs one edit apart: ZL 1.18 (null 0.99, SD 0.03), IT 1.22; rare words only 1.40 and 1.33; all p=0.016, the smallest p this test allows. Exact repeats: 1.14 (p=0.016) and 1.12 (p=0.03); rare exact 1.25 (p=0.16) and 1.55 (p=0.03). Bio shows the same (near 1.13-1.17, rare near 1.54-1.66). Herbal B is weaker (rare near p about 0.05).",
+     "controls": "WITH a message: recipes jump in exact repeats (Apicius 3.4, Artusi rare 1.98) far more than in near-forms (Apicius rare near 0.82, Artusi 1.21, both not significant). Macer shows a rare near-form jump of 1.42 (p=0.03) and no exact one, so this pattern is not unique to copying. Naibbe: none. WITHOUT a message: timm 1.29 for rare near-forms and 1.48 exact at arbitrary cuts, so its z-scores mislead. v12 and v13: little or no near-form jump.",
+     "discriminates": "Against page-blind generation (T or G with constant habits) and against Naibbe as published, which leaves no page signal. Compatible with S that alters what it copies, with habits drifting page by page, and with N or C that has topics plus free variation. Moderate strength only, because Macer and timm blur the contrast.",
+     "confidence": 0.7,
+     "reproduce": "python -m investigation.r1_seman_pageshift; python -m investigation.r1_seman_pagejump"
+    },
+    {
+     "id": "seman-8",
+     "claim": "In Currier B, herbal sheets by hands 3 and 5 are nearest in vocabulary to hand 2's herbal, not to hand 3's Stars or hand 2's Bio pages. This is weak evidence for subject over scribe, because text-only sheets join the same group and the control does not separate the hypotheses.",
+     "bears_on": "both",
+     "evidence": "Nearest section profile, built from other sheets, all in ZL and IT and with or without line edges: f94-95 (hand 3), f41/48 (hand 5) and f57/66v (hand 5) are nearest to Herbal/hand 2, 3 of 3 sheets. For f94-95 the margin over Stars is 0.26-0.44 and over Bio 0.55-0.72. However f66r (text only, hand 5) and the text on f85-86 (hand 2) are also nearest to Herbal B, and the text-only page f76r inside the Bio quire is nearest to Bio.",
+     "controls": "WITHOUT a message: v13 also assigns 3 of 3 of these sheets to Herbal B and v12 2 of 3 (both were fitted to the manuscript). WITH a message but no such section structure: Pliny and Naibbe place these sheets inconsistently. Only three sheets are available and hand 3's herbal is a single sheet, so no useful interval can be given.",
+     "discriminates": "Slightly against vocabulary being each scribe's private habit (individual S or G), and for something shared across scribes: a subject, a common source, or a common stage of writing. It does not favour N, C or K over a shared procedure without a message.",
+     "confidence": 0.6,
+     "reproduce": "python -m investigation.r1_seman_sections E2"
+    }
+   ],
+   "open_questions": [
+    "Run Timm-style self-citation with the share of altered copies as a free parameter, and ask whether any setting matches Herbal A on both exact pairs (1.7-2.8 times chance) and pairs one edit apart (2.3-2.7). If none does, S loses its best remaining version.",
+    "Encipher a real herbal, one plant per page (Culpeper or the German Herbarius), with Naibbe and with other homophonic schemes. Naibbe on continuous Pliny leaves no page signal at all, while the manuscript has a weak one. Does any cipher with a message reproduce weak exact and stronger near-form clustering?",
+    "Collect human gibberish of 3,000-8,000 words per writer with page breaks and pictures. Existing volunteer texts (79-480 words) give 1.29 times chance [1.13, 1.53], but at that length readable text gives 1.03-1.76, so they cannot calibrate the strongest test.",
+    "Use the spelling drift in the zodiac labels (al/ar falling, ee/ed rising) and the herbal-to-pharma axis as a clock. Do they order the sheets the same way as Currier A to B change, ink, and codicology? Agreement would date the writing order and test drift against subject.",
+    "Repeat the page-bound word test on medieval Latin verse and heavily abbreviated herbals from manuscripts, one plant per page. Macer in verse is the only readable herbal control that comes near the manuscript.",
+    "Find label controls: a real illustrated herbal or bath treatise with captions and adjacent text (for example Tractatus de herbis), to measure how often captions recur in the text beside them. The present power estimate relies on Macer's plant names.",
+    "Container labels begin with a gallows glyph 15-17% of the time against 1-2% for plant fragments on the same pages (p=0.001-0.002). Check on the images whether this is position (first in the row) or the kind of object."
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "key": "stats",
+   "verdicts": [
+    {
+     "id": "codex-1",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.95,
+     "reason": "Re-run matches exactly: chi-square 1.52 on 3 df, joint 95% range 1406-1434. It dates the skin only, and the measurements are known only through secondary listings."
+    },
+    {
+     "id": "codex-2",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.65,
+     "reason": "The numbers reproduce, but the script also prints a cell the dossier leaves out. Hand 3 herbal v Hand 5 herbal (same section, different pen) is .190 [.185,.196] ZL and .190 IT. That equals the same-pen, different-section value of .190. Hand 3 herbal v Hand 3 stars (same pen, different section) is lower, at .154. So the pairs point both ways, and Hand 3 herbal is one sheet. The second f115r axis is weak: 79% of Hand 2's own balneological blocks fall on its star side. My own whole-word check supports f115r: lines 1-12 fit the star pages better than Hand 2 balneological pages by about 0.4 bits a word. Survives: f115r lines 1-12 resemble the surrounding star section, and in some pairs section matters as much as pen. No general ranking of section over pen is shown."
+    },
+    {
+     "id": "codex-3",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.88,
+     "reason": "Exact re-run of both scripts. y/d/s starts are 43% after a gap against 21% expected (IT), and qo- is 4.7% against 9.9%. Read it as description only. It is the same phenomenon as prod-5, so count it once."
+    },
+    {
+     "id": "codex-4",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.86,
+     "reason": "Exact re-run. My separate tests agree: whole-vocabulary and glyph-pair likeness (40 commonest words removed) both show non-adjacent halves of a sheet more alike than neighbouring leaves in herbal A, stars and balneological pages, in ZL and IT. It is one finding shared with prior-1 and prod-2, not three independent ones."
+    },
+    {
+     "id": "codex-5",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.85,
+     "reason": "Both scripts reproduce exactly. The placebo links are the right control. Quire 20 fails it, and the quire 13 margin is small."
+    },
+    {
+     "id": "codex-6",
+     "verdict": "not_checked",
+     "checked_by_running": true,
+     "confidence": 0.8,
+     "reason": "The numeric part (f58, pharmaceutical pages and Hand 4 lying between A and B) reproduces exactly. I did not check the statements about what has or has not been published."
+    },
+    {
+     "id": "codex-7",
+     "verdict": "not_checked",
+     "checked_by_running": false,
+     "confidence": 0.75,
+     "reason": "Documentary claim from secondary sources, outside this lens. With no baseline correction rate, the low count carries no statistical weight."
+    },
+    {
+     "id": "codex-8",
+     "verdict": "not_checked",
+     "checked_by_running": false,
+     "confidence": 0.7,
+     "reason": "Documentary claim, not testable with these data."
+    },
+    {
+     "id": "prior-1-sheet",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.88,
+     "reason": "Exact re-run. Using only non-adjacent sheets, herbal A gives p=.0017 ZL and .0009 IT on the 15 words, .0017/.0009 on whole vocabulary and .011/.005 on glyph pairs. Removing any one word keeps the effect, though in IT without daiin it is only p=.04. It is weaker in stars (p=.03/.013) and balneological pages (p=.12/.08). The contrast with natural texts reflects pouring order only: poured sheet by sheet, the Vulgate gives 0.26 against -0.02 and Tagalog 0.53 against 0.02. So it says nothing about meaning."
+    },
+    {
+     "id": "prior-2-montemurro",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.94,
+     "reason": "Exact re-run of 4,107 values. Texts with no message score as high as languages and an enciphered Pliny scores zero, so the statistic cannot detect a message."
+    },
+    {
+     "id": "prior-3-flat",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.75,
+     "reason": "The low ratio is robust. With one random window per stratum, the fair comparison for one book, only 1 of 525 draws from 21 texts falls at or below the manuscript (1.06). Dropping any one word does not matter. The interpretation is too strong. Latin works by different authors dealt out sheet by sheet give 0.65-0.70, and Pliny poured by sheet gives 0.50, although Italian and German mixes give 3.1. The Latin mixes are also far more uneven overall than the manuscript. Survives: it does not look like one continuous text in one style. Changing habits, or in some cases changing source texts, can both do this."
+    },
+    {
+     "id": "prior-4-cipher",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.86,
+     "reason": "The Naibbe part reproduces in two scripts, including page heterogeneity near 1.0 for three plaintexts. I did not re-run the 23-plaintext sweep. Holds only for fixed settings throughout."
+    },
+    {
+     "id": "prior-5-timm",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.9,
+     "reason": "Exact re-run. The manuscript's 1.12 and 1.12 sit inside the natural range on both measures. In herbal A the exact-word effect is not clear (1.03 [0.98,1.09])."
+    },
+    {
+     "id": "prior-6-gibberish",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.88,
+     "reason": "Exact re-run (AUC .935). Naibbe scores .66 and plain Latin Macer .64, against .74-.75 for the manuscript. Full-length raw Pliny scores .85 for gibberish, which shows how weak the vote is."
+    },
+    {
+     "id": "prior-7-edges",
+     "verdict": "not_checked",
+     "checked_by_running": false,
+     "confidence": 0.8,
+     "reason": "Quoted from preprints. The strong edge coupling itself is reproduced in this repository. The comparison values for other texts were not re-run."
+    },
+    {
+     "id": "prior-8-readings",
+     "verdict": "not_checked",
+     "checked_by_running": false,
+     "confidence": 0.9,
+     "reason": "Literature judgement, outside this lens."
+    },
+    {
+     "id": "crypt1",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.72,
+     "reason": "Numbers reproduce, but 'about 0 beyond two glyphs' depends on the settings (350 features, 8 directions). With 80 features the same function gives ZL 0.104 (sd .027) and IT 0.097, against 0.129 for Naibbe-Dante. With 40 features it gives 0.079 and 0.092 against 0.027. My own exchange test (same page, same place in line, same first two glyphs) gives ZL 0.219 bits (z 10.8) and IT 0.222 (z 10.4). Three Naibbe texts give 0.106-0.169. Likeness inside lines explains about 0.09 of the manuscript's value, and about 0.12 is specific to neighbours, similar to Naibbe. Survives: most dependence is at the touching glyphs, and the rest is weaker than in most plain languages. The test does not separate the manuscript from token-by-token encoding such as Naibbe."
+    },
+    {
+     "id": "crypt2",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.8,
+     "reason": "Its main point, that the test cannot rule out a message, stands and is stronger than stated. Under my test plain Naibbe already matches the manuscript, so nulls or key changes are not needed to pass. 25% nulls gives 0.006, well below the manuscript. The list of 'prices' therefore rests on one setting of one statistic."
+    },
+    {
+     "id": "crypt3",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.65,
+     "reason": "A rule joining word edges is real and carries most of the coupling, and q is not its carrier (reproduced). But v12, a generator with essentially only an edge rule, gives 0.052 in my test against 0.219 for the manuscript. Survives: an edge rule is necessary but not sufficient. 'Not like a message passed on through whole tokens' is not established."
+    },
+    {
+     "id": "crypt4",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.87,
+     "reason": "Exact re-run. Applies to one-sign-per-letter schemes for the tested languages. It says nothing about verbose ciphers or meaning."
+    },
+    {
+     "id": "crypt5",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.82,
+     "reason": "The nine Naibbe failures reproduce. The inference to copying of the last token does not hold: exact repeats are as common two or three words apart. Balneological pages give 1.11, 1.64 and 1.51 at distances 1, 2 and 3; stars give 1.67, 1.87 and 1.67. The excess at distance 1 is clear only in Hand 3's stars. Survives: published Naibbe is insufficient, and repeats cluster locally in some sections."
+    },
+    {
+     "id": "crypt6",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.7,
+     "reason": "Exact re-run. Limited to an acrostic carried at every token; ordinary Dante is equally quiet."
+    },
+    {
+     "id": "crypt7",
+     "verdict": "narrowed",
+     "checked_by_running": false,
+     "confidence": 0.65,
+     "reason": "I did not re-run the power script. Matching length and repetition does not make the comparison fair: the 350-feature setting, dominated by whole-word indicators, favours Naibbe. The ranking of Naibbe and manuscript shrinks or reverses with fewer features."
+    },
+    {
+     "id": "crypt8",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.6,
+     "reason": "The bracketing is specific to one statistic. In my test the manuscript (0.22) exceeds both the default Timm run (0.14) and the run without reuse (0.055). Timm's text also lacks the manuscript's likeness among words two or three apart in a line. Survives: self-citation is not excluded, but neither tested setting matches on both statistics."
+    },
+    {
+     "id": "ling-1",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.78,
+     "reason": "Exact re-run in pooled Currier B, and the ranking holds for exact word pairs (1.06-1.08 against 1.33-1.59 for Naibbe). It does not hold in general: with coarse features of word shape, dependence beyond the first two glyphs is z about 10 in ZL and IT and as large as in Naibbe. Survives: the identity of the previous word adds little and exact pairs are not repeated as in language or Naibbe. 'Tells almost nothing' is too strong."
+    },
+    {
+     "id": "ling-2",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.82,
+     "reason": "The power check is good and reproduces. But the manuscript does not match the shuffled code books on both measures. Its dgain2 of 0.057 is above all five shuffled texts (-0.003 to 0.023) and close to one unshuffled code book (Avicenna, 6 homophones, 0.077). Survives: strongly against a word-for-word code of running prose, while the manuscript keeps a little more order than shuffled text."
+    },
+    {
+     "id": "ling-3",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.82,
+     "reason": "My own count agrees on the values. Survives: identical neighbours occur at about the page rate, unlike most languages, and clearly above it only in stars. There the excess falls to 1.25 [0.87,1.68] without the five most repeated words. Balneological pages have fewer repeats at distance 1 (57) than at distance 2 (73). 'Higher than any language' has an exception in the claim's own notes (Kalevala 1.20), and a homophonic code reaches 1.44."
+    },
+    {
+     "id": "ling-4",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.75,
+     "reason": "True for repeated exact pairs, which fall to 1.06 with two glyphs fixed at each end. 'A rule about word edges, not about words' is too strong, because word-shape features away from the first two glyphs still depend on the previous word (see crypt1). Survives: most of the order effect sits at word edges."
+    },
+    {
+     "id": "ling-5",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.7,
+     "reason": "'Far more than in any control' holds only for stars (0.32-0.33 against at most 0.23 for v13). The stated language range of -0.10 to 0.07 is wrong for the full results file: an Apicius block reaches 0.20 in both the herbal and balneological frames. That is above herbal A (0.09) and about equal to balneological (0.21). Values also shrink with half the pages (0.20, 0.06, 0.17), so they depend on sample size."
+    },
+    {
+     "id": "ling-6",
+     "verdict": "narrowed",
+     "checked_by_running": false,
+     "confidence": 0.7,
+     "reason": "Read, not re-run. The clustering and its spread to look-alike words are consistent with scripts I did run. 'More like local copying than topics' is not carried: the separation is modest, languages reach the same burst-sharing values, and seman-2 shows topics plus free spelling variation leave a similar trace."
+    },
+    {
+     "id": "ling-7",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.8,
+     "reason": "Exact re-run. The null is correctly described as weak."
+    },
+    {
+     "id": "ling-8",
+     "verdict": "not_checked",
+     "checked_by_running": false,
+     "confidence": 0.78,
+     "reason": "Script read but not re-run. The logic is sound; the argument against a table rests on one unfitted grille with 21, 7 and 37 repeated trigrams."
+    },
+    {
+     "id": "prod-1",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.83,
+     "reason": "Exact re-run of 1,903 values. The planted-copy calibration supports the bound of about 2% for light copies. It does not limit copying from elsewhere on the page."
+    },
+    {
+     "id": "prod-2",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.87,
+     "reason": "Exact re-run, and my own tests agree. Same underlying finding as prior-1 and codex-4."
+    },
+    {
+     "id": "prod-3",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.78,
+     "reason": "The positive slope is not evidence of fitting. Line width correlates just as much with the first word two lines further on (ZL .154, IT .131, against .135 and .097 for the next line), so it is a trend within pages. Net of that, the slope is about -0.02 to -0.03; rough ink widths give the same picture. Survives: a strict-margin pour of unchanged words is rejected (it predicts -0.3 to -0.5). Rounding to the nearest word (-0.18 to -0.31) is disfavoured by a smaller margin. 'Chosen or altered to suit the space' is inference, since position-dependent letter forms also change edge words, and in ZL Currier A the edge share fits a fixed stream."
+    },
+    {
+     "id": "prod-4",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.9,
+     "reason": "Exact re-run. The verse controls make the point: losing dependence at line ends does not separate message from no message."
+    },
+    {
+     "id": "prod-5",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.76,
+     "reason": "Measurements reproduce. Survives: neighbour dependence mostly disappears across drawing gaps and qo- becomes rarer there, clearly in A. 'The writer restarts' is one reading; spelling that depends on contact with the previous word is untested, and no control was itself written around drawings. Same evidence as codex-3."
+    },
+    {
+     "id": "prod-6",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.75,
+     "reason": "The excess reproduces and the sign at distance 1 is opposite to all 22 languages. It is about the same at distances 1, 3 and 4, and several languages also turn positive at longer distances. Survives: similar words cluster locally and adjacency is not avoided. 'Short-range memory that outlasts the restart' is not shown over a local shared vocabulary, and the effect mostly comes from short words."
+    },
+    {
+     "id": "prod-7",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.78,
+     "reason": "Exact re-run. My glyph-level check agrees that the f87/f90 sheet sits near the pharmaceutical pages. Hand and variety remain confounded."
+    },
+    {
+     "id": "prod-8",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.88,
+     "reason": "Exact re-run, and crypt5 shows most of the same failures with two more plaintexts. Applies only to Naibbe as published. 'Neighbour dependence' here means coupling of touching glyphs, not dependence in general."
+    },
+    {
+     "id": "seman-1",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.9,
+     "reason": "Exact re-run: 6 same-page pairs against 3.5 expected (ZL), 9 against 3.2 (IT). Transcription noise does not explain it: ZL and IT differ on 6% of herbal A tokens, and that much noise moves Macer only from 3.57 to 3.38 and prose from 7.6 to 7.0. The IT interval reaches 4.5, so verse (Macer 3.7) is not excluded."
+    },
+    {
+     "id": "seman-2",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.76,
+     "reason": "Exact re-run. The figure is the price under random letter changes, not a measured property of any real spelling system."
+    },
+    {
+     "id": "seman-3",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.75,
+     "reason": "The unit is miscounted. f87/f90 are one folded sheet and f93/f96 another, so there are two independent sheets, not four, and p=.0003-.0005 is invalid. Counting sheets, 2 of 2 late sheets against 2 of 22 main sheets lie nearer to pharma, p about .02. My glyph-level check agrees: f87/f90 score .14 to pharma and -.10 to main herbal, f93/f96 .03 and -.04. Survives: two late herbal sheets, one of them clearly, resemble pharma more than the main herbal."
+    },
+    {
+     "id": "seman-4",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.84,
+     "reason": "Exact re-run of both scripts. The power estimate borrows plant names from Macer, so it applies only to labels reused in the text in recognisable spelling."
+    },
+    {
+     "id": "seman-5",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.88,
+     "reason": "Exact re-run. No exact recurrence in 95 pages in either edition, against 55% for Macer's headings."
+    },
+    {
+     "id": "seman-6",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.85,
+     "reason": "'Drifts steadily' is wrong. The style changes in one step between f72r3 and f72v3, the two sides of one foldout. Labels with al/ar are 57-73% in the first seven panels and 10-38% in the last five. A step explains 91% (ZL) and 94% (IT) of the variance against 76% and 68% for a straight line. Within each half, likeness barely falls with distance (r -.22, -.18). Survives: not a repeated number series; labels share a style within two blocks."
+    },
+    {
+     "id": "seman-7",
+     "verdict": "narrowed",
+     "checked_by_running": true,
+     "confidence": 0.72,
+     "reason": "Page breaks partly coincide with sheet changes, so I split them. In herbal A the near-form drop survives between the two sides of one leaf (1.15 [1.04,1.26] ZL, 1.16 [1.05,1.28] IT), so the page matters. Exact repeats do not show it there (1.06 [0.87,1.31]). In stars there is no drop within a leaf (0.91, 1.06). Survives: a modest page effect in herbal A near-forms and in balneological pages, not in stars."
+    },
+    {
+     "id": "seman-8",
+     "verdict": "confirmed",
+     "checked_by_running": true,
+     "confidence": 0.6,
+     "reason": "Exact re-run, and correctly labelled weak: three sheets, with message-free v13 giving the same assignment."
+    }
+   ],
+   "missed": [
+    "The central no-order result depends on the statistic. The held-out correlation reads about 0 beyond two glyphs at 350 features but about 0.10 at 80 features. An exchange test within page, place in line and first two glyphs gives z about 10 in both transcriptions. The part specific to neighbours (about 0.12 bits) is similar to Naibbe's. My test is exploratory too: I tightened it once, adding line position and a fair near-duplicate rule, and the result survived. Fixing three glyphs instead of two leaves about 0.06.",
+    "Words in the same line resemble each other two to three places apart beyond page and position effects (0.06-0.10 bits, z about 3-6, ZL and IT, also without paragraph-first lines). Naibbe, Timm's program and v12 show about 0. Pliny and Turkish show it at two places apart. No expert reported it and no tested generator reproduces it.",
+    "Double counting. prior-1, prod-2 and codex-4 are one sheet effect. codex-3 and prod-5 are one drawing-gap effect. crypt1, crypt3, ling-1 and ling-4 are one neighbour-order question. ling-3, prod-6 and parts of crypt5 are one repetition effect. The dossier holds perhaps 10-12 independent findings, not 48.",
+    "ZL and IT are two readings of the same pages (they differ on 6% of herbal A tokens). Agreement rules out transcription artefacts but is not replication. Replication has to come from other hands and sections, where most effects are weaker.",
+    "Wrong independent unit: seman-3 counts the four leaves of two folded sheets as four sheets, despite the panel's own finding that the sheet is the unit.",
+    "The zodiac label change is a step between the two sides of one foldout (f72r to f72v), so habits could change in the middle of a sheet. That qualifies the claim that the sheet is the unit of writing.",
+    "codex-2 leaves out the one cell that contradicts it (Hand 3 herbal v Hand 5 herbal, .190), although its own script prints it.",
+    "ling-5 states a language maximum of 0.07 for a measure on which its own results file has 0.20 (Apicius block).",
+    "The positive line-width slope in prod-3 appears equally with the first word two lines on, so it is a trend within pages rather than line fitting.",
+    "Controls for production order were too narrow. Most natural texts were poured in bound order from one work. Readable texts poured sheet by sheet reproduce the sheet effect, and Latin works mixed by sheet also give the flat ratio.",
+    "Well over 100 statistics, plus about 2,500 corpus-by-statistic evaluations in one strand, were tried without preregistration. Several choices, such as the zodiac letter groups and the late herbal comparison, were made after seeing the data. v12 and v13 were fitted to the manuscript, so their agreement is not evidence for a process.",
+    "Reproducibility is good: about 35 script runs compared value by value with stored results. The only differences were five third-decimal changes in r1_prod_breaks. The problems are in units, settings and wording, not in failed reproduction. My scripts are investigation/r1_review_stats_*.py."
+   ],
+   "next_tests": [
+    {
+     "test": "Fix two or three neighbour-order statistics in advance (exact-pair repeats, coarse-feature exchange test, held-out correlation at set sizes). Train the learned dependence on some quires of one hand and score it on others. Run the same on Naibbe with 0-50% nulls, on self-citation with an edge rule, and on readable text.",
+     "why_decisive": "The panel's main argument against token-by-token encoding currently flips with the statistic. A message under one key should give the same dependence table in unseen quires. Dependence made by local copying or passing habits should not transfer."
+    },
+    {
+     "test": "Build the best rival with a message (verbose cipher, sheet-specific tables, edge rule, line-start and line-end rules) and the best rival without one (self-citation from memory with the same number of added rules). Fit both on half the sheets and score both on the other half against a fixed list: sheet effect, flat ratio, rare-word pairs, repeats at distances 1-3, likeness inside lines, edge coupling.",
+     "why_decisive": "Nearly every surviving finding is compatible with both classes. Only an equal-complexity contest on held-out sheets can show whether the text statistics favour one. If both pass, these statistics cannot settle meaning."
+    },
+    {
+     "test": "Estimate each sheet's own spelling habits from the other pages of that sheet, remove them, then retest whether any page-specific vocabulary remains in herbal A. Calibrate with a readable herbal whose spelling is varied by sheet to the manuscript's level.",
+     "why_decisive": "This is the most direct place for a message to show. The present rare-word result is strong but could be hidden by heavy free variation. Recovering topics in the calibrated herbal but not in the manuscript would count against a message about the plants."
+    },
+    {
+     "test": "Examine the f72r to f72v change and the f87/f90 and f93/f96 sheets on the images and by ink measurement, blind to the text: pen, ink, letter forms and spacing.",
+     "why_decisive": "A step in spelling within one sheet with no change of pen or ink would show a deliberate or sudden change of system by one writer. A matching physical change would point to a new sitting or scribe. That separates changing habit from changing key or hand."
+    }
+   ],
+   "position": "How it was written: early fifteenth-century skins, with folded sheets as real working units. Word edges follow strong rules about neighbours, line ends and drawings. Vocabulary habits shift by sheet, and sometimes within one, as at f72. A strict pour of unchanged running text into lines is rejected, and so is Naibbe as published.\n\nMeaning: plain, consistently spelled prose about the pictured plants, and a word-for-word code of prose, are strongly disfavoured. The best evidence is the near absence of page-bound rare words and of repeated exact word pairs. The panel's claim that neighbour order separates the manuscript from ciphers does not survive a change of statistic. No measure here separates message from no message. The estimates below therefore rest largely on plausibility, the missing topic signal and the lack of any confirmed reading.\n\nMy probabilities:\n- Carries a recoverable message: 0.18\n- Once carried a message that is no longer recoverable: 0.20\n- No message: 0.62\n\nI would move by at least 0.15 on a held-out contest between equally complex message and no-message models."
+  },
+  {
+   "key": "meaning",
+   "verdicts": [
+    {
+     "id": "codex-1",
+     "verdict": "confirmed",
+     "reason": "Dates the parchment only. Neutral on meaning. I did not re-run it.",
+     "checked_by_running": false,
+     "confidence": 0.9
+    },
+    {
+     "id": "codex-2",
+     "verdict": "not_checked",
+     "reason": "Not re-run. Writing that follows the section rather than the pen fits a shared source text, so this is as compatible with a message as with a shared procedure.",
+     "checked_by_running": false,
+     "confidence": 0.65
+    },
+    {
+     "id": "codex-3",
+     "verdict": "confirmed",
+     "reason": "The effect stands, but only in the narrow form the claim gives: it disfavours plain spelling copied unchanged from a draft. Position-dependent letter forms at restarts remain untested, and there is no positive control.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "codex-4",
+     "verdict": "confirmed",
+     "reason": "Three independent implementations (codex, prior, prod) agree on the sheet effect. It concerns process and is neutral on meaning.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "codex-5",
+     "verdict": "confirmed",
+     "reason": "The placebo test is appropriate, and the claim draws no conclusion about meaning.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "codex-6",
+     "verdict": "confirmed",
+     "reason": "Fair account of the evidence on hand attribution.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "codex-7",
+     "verdict": "confirmed",
+     "reason": "Codicological facts. As the claim states, they decide nothing about meaning.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "codex-8",
+     "verdict": "confirmed",
+     "reason": "Documentary evidence, and the claim correctly calls it neutral.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "prior-1-sheet",
+     "verdict": "confirmed",
+     "reason": "Agrees with codex-4 and prod-2. It bears on process only. My message-carrying cipher with choices that drift by sheet (E3s) produces sheet-level habits too, so the effect is neutral on meaning.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "prior-2-montemurro",
+     "verdict": "confirmed",
+     "reason": "Generators with no message reach or exceed the natural range, so the main published pro-meaning statistic does not discriminate.",
+     "checked_by_running": false,
+     "confidence": 0.85
+    },
+    {
+     "id": "prior-3-flat",
+     "verdict": "narrowed",
+     "reason": "Surviving wording: common words vary between pages about as much as middling words. This disfavours plain language and word codes, but a message-carrying cipher reproduces it exactly. In my edge cipher with choices drifting by sheet (E3s on Pliny, keeping 6.55 of 7.58 bits per token), the gaps are 1.28, 0.81 and 0.96 against the manuscript's 1.33, 0.87 and 0.99. Top-word unevenness is 0.62, 0.50 and 0.35 against 0.435, 0.343 and 0.242. 'Habits rather than topics' is a false dichotomy: drifting habits in the free choices can sit on top of a message.",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "prior-4-cipher",
+     "verdict": "confirmed",
+     "reason": "Fixed, respaced letter ciphers like Naibbe do flatten page differences. My check confirms that the escape works: if the drift sits only in the free choice within a cipher class, the uneven pages return and the message is untouched (6.5 bits per token kept). The drift itself carries no message, as the claim says.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "prior-5-timm",
+     "verdict": "narrowed",
+     "reason": "True at the scale tested (pairs 1-3 lines apart). For adjacent words the manuscript does differ from languages. Matched for word length, the excess likeness is +0.68 points [0.36, 0.99] in ZL and +0.71 in IT. Every language I tested is negative: Vulgate -0.98, Dante -0.71, Tagalog -1.45, Maori -1.30. So 'does not separate S from N' holds only for distances of a line or more.",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "prior-6-gibberish",
+     "verdict": "confirmed",
+     "reason": "The verdict tracks surface form. An enciphered Latin text with a message gets the same classification.",
+     "checked_by_running": false,
+     "confidence": 0.85
+    },
+    {
+     "id": "prior-7-edges",
+     "verdict": "confirmed",
+     "reason": "I go further: a cipher whose message sits in the edge glyphs produces strong edge coupling by itself (touching information 192-226 mbit, against 215 in ZL). The coupling is therefore not evidence of a writing rule rather than a message.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "prior-8-readings",
+     "verdict": "confirmed",
+     "reason": "No decipherment has independent validation.",
+     "checked_by_running": false,
+     "confidence": 0.9
+    },
+    {
+     "id": "crypt1",
+     "verdict": "narrowed",
+     "reason": "I reproduced ZL exactly: raw 1.338/0.186/0.025, and 1.21/0.115/-0.001 over one line shuffle. Surviving wording: on a statistic that removes the last glyph of the left token and the first glyph of the right, the excess beyond the touching pair is small. This rules out Naibbe as published, word-level writing and frequency-matched code books. It does not rule out 'language encoded token by token under one key without many nulls'. My one-key letter-pair cipher, with no null tokens, letters in the first and last glyph and a free middle, scores 0.007/0.006 (E1), and 0.11/0.12 and -0.01/-0.02 (E3, Pliny and Dante), over the line shuffle. The test is also blind by design to first-to-first and last-to-last dependence between neighbours.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "crypt2",
+     "verdict": "narrowed",
+     "reason": "Correct that the test cannot rule out a message, but the list of escapes is incomplete. A sixth escape needs neither nulls nor key changes: put the message in the edge glyphs and leave the middle free. Its cost shows elsewhere. The dependence between neighbours' first glyphs, given the touching glyph, is 256-286 mbit, against 26-46 in the manuscript.",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "crypt3",
+     "verdict": "narrowed",
+     "reason": "Surviving wording: neighbour dependence is concentrated at the touching glyphs. Both a boundary writing rule and a cipher with its message at token edges produce this, so it does not favour a rule over a message. Separately, the manuscript has first-to-first dependence given the touching glyph: 46 mbit (z 21) in ZL, still 26 mbit (z 10) after removing near-identical pairs and shuffling within paragraphs. The boundary-rule models produce far less (v12 3, euphonic Naibbe 8, Timm 9-10 mbit), so as built they under-fit this.",
+     "checked_by_running": true,
+     "confidence": 0.75
+    },
+    {
+     "id": "crypt4",
+     "verdict": "confirmed",
+     "reason": "My ZL value with benches joined is 2.205, as reported. My edge ciphers give 2.31-2.55, consistent with the claim's own statement that verbose ciphers survive.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "crypt5",
+     "verdict": "narrowed",
+     "reason": "Naibbe as published does fail these properties. But 'the excess of identical neighbours is unlike every message-carrying control' holds only for the panel's controls. My edge cipher with 10% inertia (the writer picks the free form closest to the last word) carries 6.55 bits per token. It gives repeat ratios of 1.80, 0.99 and 0.88 against the manuscript's 1.67, 0.98 and 1.11. So the excess points to a copying habit in the writer's free choices, which can coexist with a message.",
+     "checked_by_running": true,
+     "confidence": 0.75
+    },
+    {
+     "id": "crypt6",
+     "verdict": "confirmed",
+     "reason": "Consistent with my edge-chain check: first-glyph dependence at lag 2, with near pairs removed, is about 1 mbit in the manuscript.",
+     "checked_by_running": true,
+     "confidence": 0.7
+    },
+    {
+     "id": "crypt7",
+     "verdict": "confirmed",
+     "reason": "A fair account of the test's power. It should add the blind spot: dependence between the first glyphs, or the last glyphs, of neighbours is regressed out by design.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "crypt8",
+     "verdict": "confirmed",
+     "reason": "Constrains the self-citation model. On my edge-chain measure Timm also under-produces first-glyph dependence (9-10 against 26-46 mbit).",
+     "checked_by_running": true,
+     "confidence": 0.65
+    },
+    {
+     "id": "ling-1",
+     "verdict": "narrowed",
+     "reason": "I reproduced the manuscript values: coll_J2 1.04 and dgain2 0.059. A cipher with a message reaches the same low values. My edge ciphers give coll_J2 0.94-1.21 and dgain2 0.02-0.10, against Naibbe at 1.40 (z 11). Surviving wording: strongly against word-by-word language, word code books and Naibbe-type chunk ciphers. Not against ciphers whose message sits in token edges, because the junction-preserving null holds those edges fixed. A low value is therefore uninformative about whether a message exists.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "ling-2",
+     "verdict": "narrowed",
+     "reason": "The power demonstration against code books stands. The list of open options is incomplete: a message carried by a few edge glyphs in every token escapes too (coll_J2 0.94-1.06 for E3 and E3s).",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "ling-3",
+     "verdict": "narrowed",
+     "reason": "The values reproduce: ZL 1.67, 0.98 and 1.11. Without inertia my edge ciphers keep the avoidance (0.14-1.03). With 10% inertia in the free choice the Pliny cipher gives 1.80, 0.99 and 0.88. Surviving wording: against plain language and codes with no free choice of form. Within its interval, the herbal A value does not separate the manuscript from a message-carrying cipher with copying habits. Only the stars value of 1.67 exceeds my no-inertia controls.",
+     "checked_by_running": true,
+     "confidence": 0.75
+    },
+    {
+     "id": "ling-4",
+     "verdict": "narrowed",
+     "reason": "Surviving wording: the order dependence is carried by word edges. The test fixes the first two and last two glyphs, so it cannot tell whether those edges carry a joining rule or a message.",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "ling-5",
+     "verdict": "not_checked",
+     "reason": "Not run. By construction, an edge cipher ties spelling (the edges) to context, so it would probably also score high. The test therefore does not separate it from self-citation.",
+     "checked_by_running": false,
+     "confidence": 0.6
+    },
+    {
+     "id": "ling-6",
+     "verdict": "not_checked",
+     "reason": "Not run. My sheet-drift cipher would produce page clustering without topics, and the claim's own controls separate the groups only weakly (AUC 0.24-0.34).",
+     "checked_by_running": false,
+     "confidence": 0.6
+    },
+    {
+     "id": "ling-7",
+     "verdict": "confirmed",
+     "reason": "A weak null that the author admits carries little weight.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "ling-8",
+     "verdict": "confirmed",
+     "reason": "Correctly removes weak arguments on both sides.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "prod-1",
+     "verdict": "confirmed",
+     "reason": "Bears on process. Neutral on meaning.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "prod-2",
+     "verdict": "confirmed",
+     "reason": "Same sheet effect as codex-4 and prior-1. Neutral on meaning.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "prod-3",
+     "verdict": "narrowed",
+     "reason": "Surviving wording: an unaltered stream of words was not poured into the lines. Line ends were adjusted. Ordinary scribal practice with a meaningful text does this, through abbreviation or a choice among equivalent spellings at the margin, so the result is neutral on meaning. In Currier A, ZL and IT disagree.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "prod-4",
+     "verdict": "confirmed",
+     "reason": "Checked with my cipher. Running the edge cipher on continuously keeps the coupling across line breaks (ratio 0.975). Enciphering one verse line per line loses it (0.004 [-0.05, 0.06]), against 0.036 in ZL. Line structure with a message passes.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "prod-5",
+     "verdict": "narrowed",
+     "reason": "The Currier B qo- figure is within the natural range. Positional spelling at restarts, such as ornamental initial forms, is untested and could carry the A result. Surviving wording: the writer partly restarts at drawings, which argues against word forms fixed before writing in plain orthography only.",
+     "checked_by_running": false,
+     "confidence": 0.65
+    },
+    {
+     "id": "prod-6",
+     "verdict": "narrowed",
+     "reason": "The effect survives matching for word length. All pairs: +0.68 points [0.36, 0.99] in ZL, +0.71 in IT. Both words of 4 or more EVA characters: +0.90 [0.44, 1.33]. All languages and Naibbe are negative. The inference 'favours S over N or C' does not hold: an edge cipher carrying 6.5 bits per token, with 10-15% inertia in its free choices, gives +0.36 to +0.69. Surviving wording: favours a copy-the-last-word habit, which can coexist with a message.",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "prod-7",
+     "verdict": "confirmed",
+     "reason": "Bears on process and is neutral on meaning, as the claim states.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "prod-8",
+     "verdict": "confirmed",
+     "reason": "My Naibbe likeness check agrees: -0.52 length-matched. Extended ciphers are not excluded, as the claim says.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "seman-1",
+     "verdict": "confirmed",
+     "reason": "I reproduced the herbal A value exactly: 1.73 [0.58, 3.17]. A message-carrying edge cipher sits at the same level (E3s 1.94 and 2.10, E3si 2.35). The claim already concedes verbose ciphers.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "seman-2",
+     "verdict": "narrowed",
+     "reason": "Free variation per token is not the only price. A cipher that cuts the plaintext into letter pairs across word boundaries hides page topics on its own: E3 without drift gives 1.03 (Pliny) and 0.42 (Dante). Surviving wording: N needs heavy free variation, while a regrouping cipher needs none.",
+     "checked_by_running": true,
+     "confidence": 0.7
+    },
+    {
+     "id": "seman-3",
+     "verdict": "narrowed",
+     "reason": "The pharma pages also depict plant parts, so a late-herbal-to-pharma resemblance can reflect shared subject matter as well as position in the book. The four sheets lie in two quires. Surviving wording: vocabulary in hand 1 correlates with position, but subject is not excluded.",
+     "checked_by_running": false,
+     "confidence": 0.6
+    },
+    {
+     "id": "seman-4",
+     "verdict": "confirmed",
+     "reason": "Valid against plain names spelled the same way. The claim concedes homophonic or verbose ciphers. The biological labels' near-form excess (p=.014-.018) is a weak positive sign that should be kept in view.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "seman-5",
+     "verdict": "narrowed",
+     "reason": "Read from the results file. Zero exact recurrences is not below chance: the expected count is 0.5-1.4 of 95 pages, and the file reports p=1.0. The summary leaves out that in IT the first word, minus its first glyph, recurs in near form on its own page more than elsewhere: 46% against 35%, p=.002 (ZL p=.066). In IT the one-edit form gives p=.049, and herbal B p=.032. Surviving wording: page-first words are not repeated in identical spelling as plain-text names would be. In near form they show a weak tie to their page, similar to Macer's first words but also to Timm's.",
+     "checked_by_running": true,
+     "confidence": 0.75
+    },
+    {
+     "id": "seman-6",
+     "verdict": "narrowed",
+     "reason": "The spelling drift is real. Drift in the free choices sits on top of a message in my E3s cipher, so it does not imply that the labels lack content. Surviving wording: the labels are not a fixed repeated series written one-to-one, and their spelling habits drift.",
+     "checked_by_running": false,
+     "confidence": 0.7
+    },
+    {
+     "id": "seman-7",
+     "verdict": "confirmed",
+     "reason": "Moderate effect, appropriately hedged.",
+     "checked_by_running": false,
+     "confidence": 0.65
+    },
+    {
+     "id": "seman-8",
+     "verdict": "confirmed",
+     "reason": "Weak evidence, as the claim itself says. Something shared across scribes is compatible with a shared source text.",
+     "checked_by_running": false,
+     "confidence": 0.55
+    }
+   ],
+   "missed": [
+    "No control puts the message where the manuscript's dependence actually is, in the token edges. I built one: letter pairs become the first and last glyph class (17 x 8 classes) of a real manuscript word, with a free middle. It has one key, no null tokens and keeps about 6.5 bits per token. Every message-carrying control the panel used (Naibbe, code books, letter homophones) carries the message through whole tokens or token interiors. Scripts: /home/user/voynich-manuscript/investigation/r1_review_meaning_edgecipher.py and /home/user/voynich-manuscript/investigation/r1_review_meaning_wordpick.py.",
+    "The two main 'no word order' tests are blind to edge-carried information by design. crypt1 regresses out the last glyph of the left token and the first glyph of the right. ling-1 and ling-4 hold the first and last two glyphs fixed in the null. Neither can see dependence between the two first glyphs, or the two last glyphs, of neighbours.",
+    "That unseen channel is not empty. Given the touching glyph, the first glyph of one token depends on the first glyph of the next: 46 mbit (z 21) in ZL, 39 in IT. After dropping near-identical pairs and shuffling within paragraphs, 26 mbit (z 10) and 18 mbit (z 6) remain. It falls to about 1 mbit at lag 2. The boundary-habit models (v12 3, euphonic Naibbe 8, Timm 9-10 mbit) and Naibbe (6) under-produce it, and my edge cipher over-produces it (256-286 mbit). Only v13 (104-123) and plain Dante (118-139) come near or above. Script: /home/user/voynich-manuscript/investigation/r1_review_meaning_edgechain.py.",
+    "With 10-15% inertia (the writer picks the free form nearest the last word) and choices that drift by sheet, a single message-carrying construction lands at or near the manuscript on 8 of the panel's anti-meaning statistics at once. These are: crypt1 at edges 1 and 2, coll_J2, dgain2, the repeat ratio (Pliny), the flat ratio of common to middling words, rare-pair page clustering (R2), adjacent likeness (Dante), and line-break loss with line-wise plaintext. It still misses touching coupling at edge 0 (0.78-0.86 against 1.21) and the edge-chain value. It borrows the manuscript's own word list, so it shows possibility, not evidence. Script: /home/user/voynich-manuscript/investigation/r1_review_meaning_inertia.py.",
+    "Several claims call 'no message' the residual explanation when a property is shared only with message-free generators. Yet v12 and v13 were fitted to the manuscript, while the message-carrying controls were not fitted. The comparison is unequal in fitting effort.",
+    "prod-6 and prior-5 conflict over scale: the manuscript is unlike languages at adjacent-word distance, but not at distances of 1-3 lines. My length-matched check confirms the adjacent effect is not caused by short words (+0.90 points for words of 4 or more EVA characters), though prod-6 reported shrinkage for words of 4 or more signs.",
+    "seman-5's headline (zero exact recurrences) is at chance level. The results file contains an omitted IT result in the opposite direction: the stripped first word recurs in near form on its own page, p=.002."
+   ],
+   "next_tests": [
+    {
+     "test": "Find the edge-cipher information rate that matches all of the following at once: first-to-first dependence given the touching glyph (26-46 mbit), the last-glyph counterpart (13-14 mbit), touching information (215 mbit) and crypt1 at edge 1. Vary the folding of letters into glyph classes, homophones at the edges and occasional null tokens. Report the maximum bits per token that still fits.",
+     "why_decisive": "This is the main message channel the panel left open. If no setting carrying 2 or more bits per token fits all four together, the edge escape closes and the case against a recoverable message becomes strong. If one does, the anti-meaning battery does not discriminate."
+    },
+    {
+     "test": "Treat the sequence of (first glyph, last glyph, first glyph, ...) as a letter stream. Measure its conditional-entropy profile and held-out n-gram gains at orders 2-5. Compare with readable texts folded into 17 and 8 classes, with v12 and v13, and with a within-line shuffle that keeps word types.",
+     "why_decisive": "A message carried in the edges predicts language-like structure at higher orders in that stream. A pure boundary habit predicts first-order structure only. The 26-46 mbit residual found here is a first hint that needs this test."
+    },
+    {
+     "test": "Fit one message-carrying construction (edge cipher plus sheet drift plus inertia plus line-wise plaintext) and one message-free generator (self-citation plus an edge rule) with the same number of free parameters. Fit on half the sheets and score the full battery (crypt1, ling-1, repeat ratio, likeness, edge-chain dependence, flat ratio, R2, line-break and drawing-gap loss) on the other half.",
+     "why_decisive": "This turns 'not excluded' into a likelihood ratio between message and no message at equal fitting effort, removing the present unequal comparison with the fitted v12 and v13."
+    },
+    {
+     "test": "Repeat the edge-chain test with a within-line null and within single hand blocks (A1, B2, B3). Separately check whether the first-to-first residual comes from line-level first-glyph habits, such as lines dominated by ch- or qo-.",
+     "why_decisive": "If the residual vanishes under within-line shuffling, it is a line-level habit and the edge-message channel is essentially empty. If it survives, it is the one cross-token signal no tested message-free generator reproduces."
+    }
+   ],
+   "position": "Most of the panel's anti-meaning statistics rule out particular encodings: plain language, word codes and Naibbe-type ciphers. They do not rule out a message. I built a hand-workable cipher with one key and no null tokens that carries about 6.5 bits per token in the first and last glyph of real manuscript words. With sheet-level drift and about 10% copying in the writer's free choices, it lands near the manuscript on 8 of the panel's anti-meaning statistics. The two key tests, crypt1 and ling-1, cannot see edge-carried information by design.\n\nTwo things count against this escape. My cipher gives 6 to 10 times the manuscript's first-to-first-glyph dependence. And the restarts at line breaks and drawings, the neighbour likeness and the sheet habits each need an added rule, while self-citation explains them with fewer. The manuscript keeps a small first-to-first residual (18-26 mbit after controls) that no message-free generator tested here reproduces except the fitted v13. That residual is the only trace of a possible thin message channel.\n\nMy probabilities: carries a recoverable message 0.20; no message 0.55; the remaining 0.25 covers a message too thin, lost or position-coded to recover from the text alone."
+  },
+  {
+   "key": "hoax",
+   "verdicts": [
+    {
+     "id": "codex-1",
+     "verdict": "confirmed",
+     "reason": "I re-ran r1_codex_c14 and got the same numbers: chi2 1.52 on 3 df, p=.68; joint 95% range 1406-1434; leave-one-out ranges 1400-1440; P(after 1450) about 1e-6. The result dates the skins only.",
+     "checked_by_running": true,
+     "confidence": 0.92
+    },
+    {
+     "id": "codex-2",
+     "verdict": "narrowed",
+     "reason": "Surviving wording: within Currier B, Davis's hand labels predict glyph and word profiles less well than section does. Section here bundles subject, layout and place in the book. My rerun of the section-nearest test (r1_review_nomsg_subject) dropped line edges, drawing-gap edges and paragraph-first lines. Hand 3's single herbal sheet f94-95 is still nearer hand 2's herbal than hand 3's stars (margins 0.41 ZL, 0.44 IT), so its likeness is not caused by herbal layout. The f115r result is one block, and the herbal-B profile also attracts text-only pages (see seman-8).",
+     "checked_by_running": true,
+     "confidence": 0.65
+    },
+    {
+     "id": "codex-3",
+     "verdict": "narrowed",
+     "reason": "Surviving wording: the word after a drawing gap begins like a line-first word (y-, d-, s- at about 3.5 times the mid-line rate), and the y-qo coupling is lost across gaps. The qo- deficit is strong in Currier A (obs/exp 0.17), but in B (0.51) it lies within what word-length selection gives natural texts with imposed gaps (prod-5: 0.53-1.44). There is no positive control from a real illustrated text. I read the code; I did not re-run it.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "codex-4",
+     "verdict": "confirmed",
+     "reason": "Three experts independently replicate the sheet as a unit (prod-2, prior-1). My page-jump split agrees: in Herbal A the exact-repeat jump is about 1.0 inside a leaf, 1.21-1.26 at the next folio and 1.40-1.48 where pages are skipped. That pattern fits drift in time of writing by leaf or sheet. It is neutral on meaning.",
+     "checked_by_running": false,
+     "confidence": 0.78
+    },
+    {
+     "id": "codex-5",
+     "verdict": "confirmed",
+     "reason": "The placebo design is sound. In quire 20 the placebo gain equals the true gain, and readable controls recover order only weakly. Not re-run.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "codex-6",
+     "verdict": "confirmed",
+     "reason": "This is a literature claim. Intermediate A/B positions for f58 and the hand-1 pharma pages are replicated independently by prod-7 (f58 lambda 0.71/0.87, f87/f90 0.26-0.49).",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "codex-7",
+     "verdict": "confirmed",
+     "reason": "These are documentary facts from secondary sources. Without a baseline rate of corrections, they are correctly called non-discriminating.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "codex-8",
+     "verdict": "narrowed",
+     "reason": "Surviving wording: the present order is not the original working order, and readable marginalia and ownership records give no key or evidence that any owner could read the text. When the order was fixed is disputed: Zandbergen and Davis allow rebindings, so 'probably fifteenth century' is not carried.",
+     "checked_by_running": false,
+     "confidence": 0.7
+    },
+    {
+     "id": "prior-1-sheet",
+     "verdict": "confirmed",
+     "reason": "prod-2 and codex-4 replicate it with different statistics, and my leaf-boundary split agrees. Neutral on meaning: sheet-level drift in habit and a different exemplar per sheet both produce it.",
+     "checked_by_running": false,
+     "confidence": 0.82
+    },
+    {
+     "id": "prior-2-montemurro",
+     "verdict": "confirmed",
+     "reason": "Stored dI values agree. Timm scores 0.33-0.47 at 10,300 words, Naibbe about 0, v12 0.16, and the manuscript 0.145-0.16. Read 'cannot detect' as 'does not separate message from no message'. Note that the 20% exact page copier that reaches 0.23 would overshoot the manuscript's page clustering of rare words by an order of magnitude (my alter-copy runs). It is a counterexample to the statistic, not a model of the manuscript.",
+     "checked_by_running": false,
+     "confidence": 0.9
+    },
+    {
+     "id": "prior-3-flat",
+     "verdict": "confirmed",
+     "reason": "ling-6 replicates it independently: R_top 1.35/1.34/1.20 against R_mid 1.55/1.84/1.47, and the manuscript ranks 2nd-3rd lowest on fc. The claim states its own limits: single natural windows overlap, and Timm looks language-like, so the measure does not separate message from no message.",
+     "checked_by_running": false,
+     "confidence": 0.72
+    },
+    {
+     "id": "prior-4-cipher",
+     "verdict": "confirmed",
+     "reason": "This follows from the construction, and the stored values agree (Naibbe -0.02 against 0.24-0.44). It applies only to fixed-table respaced ciphers.",
+     "checked_by_running": false,
+     "confidence": 0.85
+    },
+    {
+     "id": "prior-5-timm",
+     "verdict": "confirmed",
+     "reason": "The natural-text range covers the manuscript. My alter-copy runs add a further limit: page-local copying at 30-50% gives rare-pair ratios of 16-37 even when every copy is altered, so a high-rate version of S is excluded by seman-1, not only by this test.",
+     "checked_by_running": false,
+     "confidence": 0.82
+    },
+    {
+     "id": "prior-6-gibberish",
+     "verdict": "confirmed",
+     "reason": "The Naibbe and Macer controls fall in the gibberish range, so the forest scores surface form, not meaning. Not re-run.",
+     "checked_by_running": false,
+     "confidence": 0.85
+    },
+    {
+     "id": "prior-7-edges",
+     "verdict": "confirmed",
+     "reason": "Edge coupling is replicated in this repository (crypt5: 0.204 bits). The literature part rests on unreviewed preprints, but the claim only limits what they show.",
+     "checked_by_running": false,
+     "confidence": 0.72
+    },
+    {
+     "id": "prior-8-readings",
+     "verdict": "confirmed",
+     "reason": "Accurate summary of the literature. No reading has independent validation.",
+     "checked_by_running": false,
+     "confidence": 0.9
+    },
+    {
+     "id": "crypt1",
+     "verdict": "narrowed",
+     "reason": "The stored calibrate results reproduce the numbers (ZL 1.21/0.09/-0.01, IT 1.03/0.11/-0.04, Naibbe-Pliny 0.67/0.48/0.34). However, the separation beyond two glyphs comes from the two Currier B blocks. In the A hand-1 block the message controls are near zero themselves (Dante 0.06, Naibbe-Dante 0.10, Naibbe-Pliny 0.10, against ZL -0.02), so the 'beyond two glyphs' result has little power in Currier A. Surviving wording: beyond one glyph, the manuscript's cross-token dependence is far below Naibbe, the natural texts and the code book. Beyond two glyphs this holds in Currier B.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "crypt2",
+     "verdict": "confirmed",
+     "reason": "Stored values match: nulls0.2 0.15/0.04, letter-homophonic 0.16/0.05, abbreviated Pliny 0.66/0.00. The cost of each escape is stated honestly.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "crypt3",
+     "verdict": "narrowed",
+     "reason": "The boundary-rule Naibbe takes its weights from the manuscript's own edge counts (edge_taste reads voynich()), so it matches the coupling and the y-qo excess by construction. Surviving wording: the manuscript loses 93% of its neighbour dependence once the touching glyph is removed, against 49-70% for natural texts and like v12 (94%). This favours a boundary rule over a message passed token by token, but it is not a demonstration that such a rule plus a cipher fits.",
+     "checked_by_running": false,
+     "confidence": 0.72
+    },
+    {
+     "id": "crypt4",
+     "verdict": "confirmed",
+     "reason": "These are known results, reconfirmed with matched controls. h2 does not separate Naibbe, Timm or v12, as the claim says.",
+     "checked_by_running": false,
+     "confidence": 0.85
+    },
+    {
+     "id": "crypt5",
+     "verdict": "confirmed",
+     "reason": "Consistent with prod-8 and ling-3. The identical-neighbour excess is in Currier B only, as stated.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "crypt6",
+     "verdict": "confirmed",
+     "reason": "The power check against an acrostic is adequate, and the limit is stated.",
+     "checked_by_running": false,
+     "confidence": 0.7
+    },
+    {
+     "id": "crypt7",
+     "verdict": "confirmed",
+     "reason": "A correct limitation of crypt1.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "crypt8",
+     "verdict": "confirmed",
+     "reason": "Stored values match: timm1 0.33/0.03, timm102 0.02/-0.03. It narrows the parameter space of S without excluding it.",
+     "checked_by_running": false,
+     "confidence": 0.65
+    },
+    {
+     "id": "ling-1",
+     "verdict": "confirmed",
+     "reason": "The stored BB results match. Manuscript dgain2 0.057/0.060 and coll_J2 1.06/1.08, against 17 languages at 0.14-1.11, Naibbe at 0.107-0.154 and Timm at 0.002-0.046.",
+     "checked_by_running": false,
+     "confidence": 0.85
+    },
+    {
+     "id": "ling-2",
+     "verdict": "confirmed",
+     "reason": "Stored values agree. One caveat: on dgain2 the most homophonic code book (Avicenna, h=6, 0.077) comes close to the manuscript (0.057). The separation rests on coll_J2 (3.21, z 18.7, against 1.06). Paragraph-shuffled code books fall to 0.97-1.24.",
+     "checked_by_running": false,
+     "confidence": 0.85
+    },
+    {
+     "id": "ling-3",
+     "verdict": "confirmed",
+     "reason": "Summary values agree. In herbal A, ZL is 0.98 against a language maximum of 0.34, and AUC of languages against message-free texts is about 0. Counts are small, ZL and IT differ in herbal A, and homophonic code books can reach 1.44, as stated.",
+     "checked_by_running": false,
+     "confidence": 0.85
+    },
+    {
+     "id": "ling-4",
+     "verdict": "confirmed",
+     "reason": "Consistent with crypt1 and crypt3, which use a different statistic.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "ling-5",
+     "verdict": "confirmed",
+     "reason": "Single samples and no interval, as stated. Herbal A is only marginally above the controls.",
+     "checked_by_running": false,
+     "confidence": 0.72
+    },
+    {
+     "id": "ling-6",
+     "verdict": "confirmed",
+     "reason": "Separation between control groups is only moderate, as stated.",
+     "checked_by_running": false,
+     "confidence": 0.7
+    },
+    {
+     "id": "ling-7",
+     "verdict": "confirmed",
+     "reason": "A weak null, correctly called weak.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "ling-8",
+     "verdict": "confirmed",
+     "reason": "Correctly removes non-separating measures.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "prod-1",
+     "verdict": "confirmed",
+     "reason": "Planted-copy power and the Timm positive control are adequate.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "prod-2",
+     "verdict": "confirmed",
+     "reason": "Replicated by codex-4 and prior-1. My leaf split points the same way: the exact-repeat jump in Herbal A is about 1.0 within a leaf, larger at the next folio and largest where pages are skipped.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "prod-3",
+     "verdict": "narrowed",
+     "reason": "Surviving wording: with EVA character counts as widths, a fixed word stream with unaltered line edges is disfavoured. ZL and IT disagree on the edge share for Currier A (0.79 against 0.26), and measured ink widths are not used.",
+     "checked_by_running": false,
+     "confidence": 0.72
+    },
+    {
+     "id": "prod-4",
+     "verdict": "confirmed",
+     "reason": "Verse controls show that the loss at line breaks does not bear on meaning.",
+     "checked_by_running": false,
+     "confidence": 0.85
+    },
+    {
+     "id": "prod-5",
+     "verdict": "confirmed",
+     "reason": "The claim already says the B qo- deficit is within the natural range and that generators do not model drawing gaps.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "prod-6",
+     "verdict": "confirmed",
+     "reason": "The limit to short words is stated. All 22 languages are negative at lag 1.",
+     "checked_by_running": false,
+     "confidence": 0.72
+    },
+    {
+     "id": "prod-7",
+     "verdict": "confirmed",
+     "reason": "Agrees with codex-6. Hand and variety are confounded, as stated.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "prod-8",
+     "verdict": "confirmed",
+     "reason": "Consistent with crypt5. Only one published ciphertext was tested.",
+     "checked_by_running": false,
+     "confidence": 0.85
+    },
+    {
+     "id": "seman-1",
+     "verdict": "narrowed",
+     "reason": "Re-run: ZL R2 1.73 [0.58, 3.17], Rnear 2.32 [1.71, 2.88]. Narrowed on 'compatible with S that nearly always alters what it copies'. In my unfitted alter-copy generator every copy from the same page carries one glyph edit, yet it gives R2 16-34 and Rnear 23-37 at copy rates of 30-50%. It matches the manuscript only at about 2% of tokens copied from the page (R2 0.2-1.3, Rnear 2.2-2.5), or when copies come from a long memory crossing pages (50% copying from the last 1,500 tokens gives R2 1.1-1.4 and Rnear 1.5-2.2). Surviving wording: the manuscript's page-bound vocabulary is close to memoryless. It excludes topic prose, fixed codes, Timm's program, and any copying from the current page at more than a few per cent of tokens.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "seman-2",
+     "verdict": "confirmed",
+     "reason": "Reasonable simulation. One addition: the same near-form clustering is reached by a message-free process with only about 2% of tokens as altered page-local copies. A topic-bearing text instead needs 75-90% of its tokens respelled, so this measure favours no message on parsimony, though it does not decide.",
+     "checked_by_running": false,
+     "confidence": 0.72
+    },
+    {
+     "id": "seman-3",
+     "verdict": "confirmed",
+     "reason": "Stored values match (0.77 ZL, 0.75 IT). The claim already notes that four sheets in two quires make p optimistic.",
+     "checked_by_running": false,
+     "confidence": 0.72
+    },
+    {
+     "id": "seman-4",
+     "verdict": "confirmed",
+     "reason": "The power control and the page-word-as-label control are adequate. It cannot exclude labels naming things the paragraphs never mention, as stated.",
+     "checked_by_running": false,
+     "confidence": 0.82
+    },
+    {
+     "id": "seman-5",
+     "verdict": "confirmed",
+     "reason": "Macer headings recur on their own page 55% of the time; the manuscript's first words never do. The one-edit p=0.049 in IT is marginal and goes unreplicated in ZL.",
+     "checked_by_running": false,
+     "confidence": 0.85
+    },
+    {
+     "id": "seman-6",
+     "verdict": "confirmed",
+     "reason": "Ordinal and name-list controls are appropriate. A formula changing by sign is acknowledged as an alternative.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "seman-7",
+     "verdict": "narrowed",
+     "reason": "My check (r1_review_nomsg_pagejump, r1_review_nomsg_leafdiff). Dropping paragraph-first and paragraph-last lines and line-edge words leaves the near-form jump intact (1.19 ZL, 1.25 IT), so it is not a layout artefact. But in Herbal A, where each side shows a different plant, the exact-repeat jump inside a leaf is about 1.0 (0.99 [0.82, 1.19] ZL; 1.01 IT). It rises to 1.21-1.26 at the next folio and 1.40-1.48 where pages are skipped. Rare near forms show 1.08-1.18, then 1.57-1.64, then 1.95-2.21. Stars show the same pattern: within leaf 0.79-0.85, next folio 1.57-1.77. The Macer control, one plant per side, gives equal jumps (1.11 against 1.10). Bio goes the other way, but only 9 cuts each. Surviving wording: near forms change slightly at every side, but most of the page jump is a leaf and sheet boundary effect that grows with distance in the book. That fits drift in time of writing better than one topic per page.",
+     "checked_by_running": true,
+     "confidence": 0.68
+    },
+    {
+     "id": "seman-8",
+     "verdict": "narrowed",
+     "reason": "Hand 5's herbal sheets (F1 f41/f48, H1 f57/f66v) sit inside quires F and H among hand 2's herbal sheets, so their nearness is also nearness in the book. Text-only pages f66r (hand 5) and f85r1 (hand 2, next to the Bio quire) also fall nearest the hand-2 herbal profile, which therefore behaves as the default Currier B class. My rerun without line, gap and paragraph-first edges changes nothing. Surviving wording: hand 3's single herbal sheet f94-95 is nearer hand 2's herbal than hand 3's stars, so vocabulary is not a private habit of each scribe. This gives no evidence for subject over a shared stage of writing.",
+     "checked_by_running": true,
+     "confidence": 0.6
+    }
+   ],
+   "missed": [
+    "The page jump (seman-7) sits mostly at leaf boundaries and grows with distance in the book. In Herbal A, exact repeats show about 1.0 within a leaf, 1.21-1.26 at the next folio and 1.40-1.48 across skipped pages; Stars show the same. Recto and verso carry different plants, so one topic per page predicts a flat jump (Macer control: 1.11 against 1.10). Drift in time of writing by leaf or sheet explains the pattern. Scripts: /home/user/voynich-manuscript/investigation/r1_review_nomsg_pagejump.py and r1_review_nomsg_leafdiff.py.",
+    "No control matches seman-1's weak exact clustering together with stronger near-form clustering. My unfitted alter-copy generator (/home/user/voynich-manuscript/investigation/r1_review_nomsg_altercopy.py and altercopy2.py) shows that page-local copying at 30-50%, even with every copy altered, gives R2 16-34. Only about 2% page-local copying, or copying from a memory of more than 1,000 tokens, fits. So 'S that alters what it copies' survives only in a sparse or long-memory form, and the 20% exact page copier used in prior-2 is not a model of the manuscript.",
+    "seman-8 is confounded by quire: hand 5's herbal sheets share quires F and H with hand 2's herbal. Text-only pages f66r and f85r1 also go to the herbal-B profile, which acts as a default class rather than a subject signal.",
+    "crypt1 beyond two glyphs has little power in Currier A. In the A hand-1 block, Dante (0.06) and Naibbe (0.10) are already near the manuscript's -0.02, so claims against plain N rest mainly on Currier B.",
+    "crypt3's boundary-rule Naibbe uses the manuscript's own edge counts (edge_taste), so its success on coupling and y-qo is fitted by construction.",
+    "Three of my own suspected confounds failed. Removing drawing-gap and line-edge words changes neither the seman-7 near-form jump nor the seman-8 result. The radiocarbon recalibration reproduces exactly.",
+    "Across the panel, every expert concedes that no statistic separates message from no message in general. The case against meaning is cumulative: each message-bearing escape (20-30% nulls, a new key each page, code books with 50 or more homophones, 75-90% free respelling, position-dependent spelling) pays a separate price. A memoryless or drifting procedure fits all of them with fewer additions. That is a parsimony argument, not a test result, and about 2,700 statistics were computed with no preregistration.",
+    "The strongest argument for meaning is not statistical: costly, illustrated, multi-scribe production with a shared procedure. No panel member weighed this against base rates for fifteenth-century ritual or pseudo-script books."
+   ],
+   "next_tests": [
+    {
+     "test": "Fit two rival generators on half the Herbal A and Currier B sheets, with the same number of free parameters, and score them on held-out quires on R2, Rnear, the page jump split by cut type, rep1, edge coupling and cross-token dependence. The message-free one is a drifting vocabulary per leaf or sheet with sparse alter-copying and an edge rule. The message-bearing one is a verbose or homophonic cipher of a one-plant-per-page herbal with nulls, per-sheet tables and an edge rule.",
+     "why_decisive": "At present each side 'survives' only by untested assertion. A held-out likelihood or score comparison at equal complexity is the only way these statistics can bear on meaning."
+    },
+    {
+     "test": "Repeat the within-leaf versus between-leaf page-jump split on a real illustrated herbal with one plant per side, transcribed diplomatically and laid out in the Herbal A page sizes. Add Herbal B and the pharma section of the manuscript.",
+     "why_decisive": "If a real one-plant-per-side herbal shows an exact-repeat jump inside leaves at this sample size while the manuscript does not, topic per page is excluded. If real herbals also show no within-leaf jump, the test has no power."
+    },
+    {
+     "test": "Order the Herbal A and Stars sheets by physical evidence only (stains, offsets, ink), then test whether vocabulary state changes smoothly along that order and whether the jump at a cut scales with physical distance.",
+     "why_decisive": "Smooth drift along an independent physical order is predicted by habit drift and not by plant topics. A text-independent order removes the circularity in the leaf and sheet results."
+    },
+    {
+     "test": "Collect long human pseudo-writing, several thousand tokens per writer on folded sheets around drawings, with earlier pages out of view. Score it on R2, Rnear, the leaf-split jump, rep1 and the drawing-gap restart.",
+     "why_decisive": "This is the missing positive control for G. If practised writers reproduce weak exact clustering, near-form clustering, leaf-level drift and restarts at drawings, the no-message account needs no special generator."
+    }
+   ],
+   "position": "My estimate: about 12% that the text carries a recoverable message, about 68% that it carries no message, and about 20% that a message exists but is unrecoverable in practice. Every message-bearing reading needs costly additions: a quarter of tokens as nulls, keys changing by page, 50 or more homophones per code word, or 75-90% free respelling. A memoryless or slowly drifting procedure, with an edge rule and sparse copying, fits the same facts with fewer assumptions. The text lacks word-specific order beyond edge glyphs, lacks the avoidance of immediate repeats, and does not repeat labels or headings on their own pages. Its page clustering is near memoryless, and its page jumps sit at leaf boundaries rather than at plants. None of this proves meaninglessness. No statistic here separates message from no message in general, and the strongest case for meaning, costly multi-scribe production, is not statistical. How it was written: one loose sheet at a time, with habits that drift by leaf and sheet, and with lines and drawing-gap segments composed and restarted at the page."
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "summary": {
+  "none": {
+   "n": 12,
+   "share_best_rate_ge_0_5": 0.08,
+   "share_Lh_est_ge_0_5": 0.08,
+   "share_Ls_est_ge_0_5": 0.08,
+   "share_Mh_est_ge_0_5": 0.08,
+   "median_D_none": 12.9
+  },
+  "dword": {
+   "n": 12,
+   "share_best_rate_ge_0_5": 0.33,
+   "share_Lh_est_ge_0_5": 0.33,
+   "share_Ls_est_ge_0_5": 0.33,
+   "share_Mh_est_ge_0_5": 0.42,
+   "median_D_none": 16.55
+  }
+ },
+ "rows": [
+  {
+   "truth": "none",
+   "best": "Nh@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.25,
+   "est_Ls": 0.25,
+   "est_Mh": 0.1,
+   "D_none": 21.5,
+   "D_min": 14.5
+  },
+  {
+   "truth": "dword",
+   "best": "Wh@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.25,
+   "est_Ls": 0.5,
+   "est_Mh": 0.0,
+   "D_none": 15.9,
+   "D_min": 10.6
+  },
+  {
+   "truth": "none",
+   "best": "Nh@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.1,
+   "est_Ls": 0.0,
+   "est_Mh": 0.25,
+   "D_none": 11.6,
+   "D_min": 6.9
+  },
+  {
+   "truth": "dword",
+   "best": "Mh@0.5",
+   "best_rate": 0.5,
+   "est_Lh": 0.0,
+   "est_Ls": 0.1,
+   "est_Mh": 0.5,
+   "D_none": 11.2,
+   "D_min": 8.7
+  },
+  {
+   "truth": "none",
+   "best": "Lh@0.25",
+   "best_rate": 0.25,
+   "est_Lh": 0.25,
+   "est_Ls": 0.1,
+   "est_Mh": 0.0,
+   "D_none": 5.6,
+   "D_min": 3.9
+  },
+  {
+   "truth": "dword",
+   "best": "Nh@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.0,
+   "est_Ls": 0.0,
+   "est_Mh": 0.0,
+   "D_none": 10.0,
+   "D_min": 7.8
+  },
+  {
+   "truth": "none",
+   "best": "Lh@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.1,
+   "est_Ls": 0.5,
+   "est_Mh": 0.25,
+   "D_none": 7.6,
+   "D_min": 4.5
+  },
+  {
+   "truth": "dword",
+   "best": "Nh@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.5,
+   "est_Ls": 0.5,
+   "est_Mh": 0.5,
+   "D_none": 17.2,
+   "D_min": 9.0
+  },
+  {
+   "truth": "none",
+   "best": "Ms@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.5,
+   "est_Ls": 0.0,
+   "est_Mh": 0.25,
+   "D_none": 15.0,
+   "D_min": 7.4
+  },
+  {
+   "truth": "dword",
+   "best": "Lh@1.0",
+   "best_rate": 1.0,
+   "est_Lh": 1.0,
+   "est_Ls": 0.1,
+   "est_Mh": 0.0,
+   "D_none": 18.8,
+   "D_min": 13.1
+  },
+  {
+   "truth": "none",
+   "best": "Ms@0.25",
+   "best_rate": 0.25,
+   "est_Lh": 0.0,
+   "est_Ls": 0.0,
+   "est_Mh": 0.25,
+   "D_none": 8.8,
+   "D_min": 6.2
+  },
+  {
+   "truth": "dword",
+   "best": "Ns@0.25",
+   "best_rate": 0.25,
+   "est_Lh": 1.0,
+   "est_Ls": 1.0,
+   "est_Mh": 1.0,
+   "D_none": 30.4,
+   "D_min": 10.9
+  },
+  {
+   "truth": "none",
+   "best": "none@0.0",
+   "best_rate": 0.0,
+   "est_Lh": 0.0,
+   "est_Ls": 0.0,
+   "est_Mh": 0.0,
+   "D_none": 14.1,
+   "D_min": 14.1
+  },
+  {
+   "truth": "dword",
+   "best": "Ph@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.0,
+   "est_Ls": 0.0,
+   "est_Mh": 0.0,
+   "D_none": 13.1,
+   "D_min": 10.8
+  },
+  {
+   "truth": "none",
+   "best": "Ns@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.1,
+   "est_Ls": 0.25,
+   "est_Mh": 0.1,
+   "D_none": 11.8,
+   "D_min": 6.6
+  },
+  {
+   "truth": "dword",
+   "best": "none@0.0",
+   "best_rate": 0.0,
+   "est_Lh": 0.0,
+   "est_Ls": 0.0,
+   "est_Mh": 0.0,
+   "D_none": 15.3,
+   "D_min": 15.3
+  },
+  {
+   "truth": "none",
+   "best": "Lh@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.1,
+   "est_Ls": 0.1,
+   "est_Mh": 0.1,
+   "D_none": 15.9,
+   "D_min": 9.8
+  },
+  {
+   "truth": "dword",
+   "best": "Lh@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.1,
+   "est_Ls": 0.0,
+   "est_Mh": 0.0,
+   "D_none": 24.2,
+   "D_min": 24.1
+  },
+  {
+   "truth": "none",
+   "best": "Mh@0.5",
+   "best_rate": 0.5,
+   "est_Lh": 0.0,
+   "est_Ls": 0.0,
+   "est_Mh": 0.5,
+   "D_none": 15.9,
+   "D_min": 11.6
+  },
+  {
+   "truth": "dword",
+   "best": "Mh@0.5",
+   "best_rate": 0.5,
+   "est_Lh": 0.0,
+   "est_Ls": 0.0,
+   "est_Mh": 0.5,
+   "D_none": 9.4,
+   "D_min": 7.4
+  },
+  {
+   "truth": "none",
+   "best": "Lh@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.1,
+   "est_Ls": 0.25,
+   "est_Mh": 0.1,
+   "D_none": 14.0,
+   "D_min": 8.5
+  },
+  {
+   "truth": "dword",
+   "best": "Lh@1.0",
+   "best_rate": 1.0,
+   "est_Lh": 1.0,
+   "est_Ls": 1.0,
+   "est_Mh": 1.0,
+   "D_none": 32.1,
+   "D_min": 21.1
+  },
+  {
+   "truth": "none",
+   "best": "Lh@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.1,
+   "est_Ls": 0.0,
+   "est_Mh": 0.0,
+   "D_none": 7.9,
+   "D_min": 7.0
+  },
+  {
+   "truth": "dword",
+   "best": "Ns@0.1",
+   "best_rate": 0.1,
+   "est_Lh": 0.0,
+   "est_Ls": 0.0,
+   "est_Mh": 0.0,
+   "D_none": 20.8,
+   "D_min": 18.4
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "none": {
+  "D_fit": 19.9,
+  "D_test": 35.4,
+  "p_fit": 0.0,
+  "p_test": 0.0,
+  "boot_median": 15.5,
+  "theta": [
+   1.238,
+   0.499,
+   0.0,
+   0.025,
+   0.079,
+   0.136,
+   0.102
+  ]
+ },
+ "dword@1.0": {
+  "D_fit": 22.1,
+  "D_test": 67.5,
+  "p_fit": 0.0,
+  "p_test": 0.0,
+  "boot_median": 17.6,
+  "theta": {
+   "beta": 1.67,
+   "s_sheet": 0.797,
+   "s_leaf": 0.712,
+   "c_exact": 0.007,
+   "c_alt": 0.333,
+   "rho": 0.082,
+   "nu": 0.05
+  },
+  "surrogate_R2_median": 0.83,
+  "z_test": {
+   "edge": -0.5,
+   "brk": -2.0,
+   "chain": 5.0,
+   "J": -1.0,
+   "Js": -0.8,
+   "Jm": -0.3,
+   "rep": -2.3,
+   "like1": -0.3,
+   "like23": -0.1,
+   "R2": -0.5,
+   "phiT": 0.2,
+   "phiM": 0.1,
+   "sheet": -0.9,
+   "ttr": -0.0,
+   "ledge": 3.8
+  },
+  "sec": 44
+ },
+ "dstrat@1.0": {
+  "D_fit": 28.6,
+  "D_test": 56.5,
+  "p_fit": 0.0,
+  "p_test": 0.0,
+  "boot_median": 17.7,
+  "theta": {
+   "beta": 1.586,
+   "s_sheet": 0.963,
+   "s_leaf": 0.748,
+   "c_exact": 0.0,
+   "c_alt": 0.28,
+   "rho": 0.065,
+   "nu": 0.05
+  },
+  "surrogate_R2_median": 0.83,
+  "z_test": {
+   "edge": -0.7,
+   "brk": -0.2,
+   "chain": 4.9,
+   "J": -1.1,
+   "Js": -1.0,
+   "Jm": -0.2,
+   "rep": -1.7,
+   "like1": 0.2,
+   "like23": 0.2,
+   "R2": -1.8,
+   "phiT": -0.0,
+   "phiM": -1.8,
+   "sheet": -2.3,
+   "ttr": 0.5,
+   "ledge": 2.4
+  },
+  "sec": 46
+ }
+}

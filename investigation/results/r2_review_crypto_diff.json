@@ -1,0 +1,338 @@
+{
+ "theta=none|L|la_pliny": {
+  "D_test": 73.2,
+  "z": {
+   "edge": -0.2,
+   "brk": -1.6,
+   "chain": 3.7,
+   "J": -0.9,
+   "Js": -0.9,
+   "Jm": 0.1,
+   "rep": 5.3,
+   "like1": 0.7,
+   "like23": 0.9,
+   "R2": 2.5,
+   "phiT": 1.0,
+   "phiM": 1.9,
+   "sheet": 0.3,
+   "ttr": 1.0,
+   "ledge": -1.0
+  },
+  "decode_acc": null
+ },
+ "theta=none|L|de_herbarium": {
+  "D_test": 62.3,
+  "z": {
+   "edge": 0.0,
+   "brk": -1.0,
+   "chain": 3.2,
+   "J": -1.7,
+   "Js": -1.8,
+   "Jm": -0.3,
+   "rep": 4.7,
+   "like1": 0.5,
+   "like23": 0.9,
+   "R2": 2.9,
+   "phiT": 1.0,
+   "phiM": 2.0,
+   "sheet": 0.4,
+   "ttr": 0.4,
+   "ledge": -0.7
+  },
+  "decode_acc": null
+ },
+ "theta=none|dword|la_pliny": {
+  "D_test": 43.1,
+  "z": {
+   "edge": 0.2,
+   "brk": -1.0,
+   "chain": 3.3,
+   "J": -1.3,
+   "Js": -1.1,
+   "Jm": -0.0,
+   "rep": -1.9,
+   "like1": 0.7,
+   "like23": 1.0,
+   "R2": 2.7,
+   "phiT": 1.1,
+   "phiM": 1.7,
+   "sheet": 0.5,
+   "ttr": -0.5,
+   "ledge": -1.8
+  },
+  "decode_acc": 1.0
+ },
+ "theta=none|dword|de_herbarium": {
+  "D_test": 42.5,
+  "z": {
+   "edge": 0.5,
+   "brk": -0.7,
+   "chain": 3.4,
+   "J": -1.4,
+   "Js": -1.3,
+   "Jm": -0.1,
+   "rep": -0.0,
+   "like1": 0.7,
+   "like23": 1.3,
+   "R2": 3.7,
+   "phiT": 1.1,
+   "phiM": 2.2,
+   "sheet": 0.7,
+   "ttr": -1.0,
+   "ledge": -1.5
+  },
+  "decode_acc": 1.0
+ },
+ "theta=none|dmid|la_pliny": {
+  "D_test": 65.3,
+  "z": {
+   "edge": 1.1,
+   "brk": -0.7,
+   "chain": 3.1,
+   "J": -1.7,
+   "Js": -1.6,
+   "Jm": -3.2,
+   "rep": -1.6,
+   "like1": -0.1,
+   "like23": 1.4,
+   "R2": 4.0,
+   "phiT": 1.1,
+   "phiM": 1.7,
+   "sheet": 0.6,
+   "ttr": -1.4,
+   "ledge": -1.0
+  },
+  "decode_acc": 1.0
+ },
+ "theta=none|dmid|de_herbarium": {
+  "D_test": 56.6,
+  "z": {
+   "edge": 1.5,
+   "brk": -1.7,
+   "chain": 3.0,
+   "J": -2.2,
+   "Js": -2.5,
+   "Jm": -3.8,
+   "rep": -0.2,
+   "like1": -0.2,
+   "like23": 0.9,
+   "R2": 2.8,
+   "phiT": 1.1,
+   "phiM": 1.9,
+   "sheet": 0.9,
+   "ttr": -1.9,
+   "ledge": -0.6
+  },
+  "decode_acc": 1.0
+ },
+ "theta=none|dstrat|la_pliny": {
+  "D_test": 42.5,
+  "z": {
+   "edge": 0.1,
+   "brk": -0.5,
+   "chain": 3.5,
+   "J": -1.5,
+   "Js": -1.0,
+   "Jm": -0.1,
+   "rep": -1.3,
+   "like1": 0.8,
+   "like23": 0.4,
+   "R2": 2.0,
+   "phiT": 0.9,
+   "phiM": 1.5,
+   "sheet": 0.1,
+   "ttr": -1.8,
+   "ledge": -2.0
+  },
+  "decode_acc": 1.0
+ },
+ "theta=none|dstrat|de_herbarium": {
+  "D_test": 33.8,
+  "z": {
+   "edge": 0.4,
+   "brk": -0.7,
+   "chain": 3.1,
+   "J": -2.1,
+   "Js": -2.0,
+   "Jm": -0.2,
+   "rep": 0.2,
+   "like1": 0.8,
+   "like23": 0.9,
+   "R2": 1.8,
+   "phiT": 1.1,
+   "phiM": 1.9,
+   "sheet": 0.5,
+   "ttr": -0.9,
+   "ledge": -1.8
+  },
+  "decode_acc": 1.0
+ },
+ "theta=Lh@1.0|L|la_pliny": {
+  "D_test": 83.0,
+  "z": {
+   "edge": 1.2,
+   "brk": -1.6,
+   "chain": 3.0,
+   "J": -1.1,
+   "Js": -1.0,
+   "Jm": 0.1,
+   "rep": 4.6,
+   "like1": 0.1,
+   "like23": 0.0,
+   "R2": -0.6,
+   "phiT": 0.4,
+   "phiM": 0.6,
+   "sheet": -1.8,
+   "ttr": 1.8,
+   "ledge": 5.2
+  },
+  "decode_acc": null
+ },
+ "theta=Lh@1.0|L|de_herbarium": {
+  "D_test": 89.5,
+  "z": {
+   "edge": -0.0,
+   "brk": -0.9,
+   "chain": 3.4,
+   "J": -1.5,
+   "Js": -1.6,
+   "Jm": -0.2,
+   "rep": 5.8,
+   "like1": -0.1,
+   "like23": 0.5,
+   "R2": 0.5,
+   "phiT": 0.2,
+   "phiM": 0.9,
+   "sheet": -2.4,
+   "ttr": 1.5,
+   "ledge": 4.2
+  },
+  "decode_acc": null
+ },
+ "theta=Lh@1.0|dword|la_pliny": {
+  "D_test": 46.7,
+  "z": {
+   "edge": 0.7,
+   "brk": -1.3,
+   "chain": 2.9,
+   "J": -1.2,
+   "Js": -1.1,
+   "Jm": -0.2,
+   "rep": -1.0,
+   "like1": -0.1,
+   "like23": -0.3,
+   "R2": -0.0,
+   "phiT": 0.5,
+   "phiM": 0.7,
+   "sheet": -1.5,
+   "ttr": -1.7,
+   "ledge": 3.9
+  },
+  "decode_acc": 1.0
+ },
+ "theta=Lh@1.0|dword|de_herbarium": {
+  "D_test": 47.7,
+  "z": {
+   "edge": 0.1,
+   "brk": -0.8,
+   "chain": 3.3,
+   "J": -2.0,
+   "Js": -2.0,
+   "Jm": -0.1,
+   "rep": 0.2,
+   "like1": 0.1,
+   "like23": 0.2,
+   "R2": 1.3,
+   "phiT": 0.7,
+   "phiM": 1.1,
+   "sheet": -1.2,
+   "ttr": -1.4,
+   "ledge": 3.8
+  },
+  "decode_acc": 1.0
+ },
+ "theta=Lh@1.0|dmid|la_pliny": {
+  "D_test": 45.8,
+  "z": {
+   "edge": -0.2,
+   "brk": -0.7,
+   "chain": 3.1,
+   "J": -1.4,
+   "Js": -1.4,
+   "Jm": -3.0,
+   "rep": -1.5,
+   "like1": -0.9,
+   "like23": 0.5,
+   "R2": -1.0,
+   "phiT": 0.6,
+   "phiM": 0.9,
+   "sheet": -0.8,
+   "ttr": -1.0,
+   "ledge": 1.8
+  },
+  "decode_acc": 1.0
+ },
+ "theta=Lh@1.0|dmid|de_herbarium": {
+  "D_test": 45.5,
+  "z": {
+   "edge": 0.5,
+   "brk": -1.0,
+   "chain": 3.2,
+   "J": -1.8,
+   "Js": -1.7,
+   "Jm": -3.9,
+   "rep": -0.4,
+   "like1": -0.3,
+   "like23": 0.6,
+   "R2": 0.7,
+   "phiT": 0.8,
+   "phiM": 1.0,
+   "sheet": -1.0,
+   "ttr": -1.1,
+   "ledge": 2.3
+  },
+  "decode_acc": 1.0
+ },
+ "theta=Lh@1.0|dstrat|la_pliny": {
+  "D_test": 45.0,
+  "z": {
+   "edge": 0.2,
+   "brk": -0.5,
+   "chain": 3.1,
+   "J": -1.7,
+   "Js": -1.4,
+   "Jm": -0.2,
+   "rep": -1.8,
+   "like1": -0.5,
+   "like23": -0.0,
+   "R2": -0.2,
+   "phiT": 0.7,
+   "phiM": 0.8,
+   "sheet": -1.1,
+   "ttr": -1.3,
+   "ledge": 3.2
+  },
+  "decode_acc": 1.0
+ },
+ "theta=Lh@1.0|dstrat|de_herbarium": {
+  "D_test": 43.7,
+  "z": {
+   "edge": 0.3,
+   "brk": -0.5,
+   "chain": 3.2,
+   "J": -1.8,
+   "Js": -1.4,
+   "Jm": 0.2,
+   "rep": -0.7,
+   "like1": -0.3,
+   "like23": 0.0,
+   "R2": 0.7,
+   "phiT": 0.7,
+   "phiM": 1.1,
+   "sheet": -0.8,
+   "ttr": -1.8,
+   "ledge": 3.2
+  },
+  "decode_acc": 1.0
+ }
+}

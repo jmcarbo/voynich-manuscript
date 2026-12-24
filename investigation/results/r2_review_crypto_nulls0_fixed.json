@@ -1,0 +1,94 @@
+{
+ "la_pliny": {
+  "D_test": 73.7,
+  "z": {
+   "edge": 0.2,
+   "brk": -1.0,
+   "chain": 3.4,
+   "J": -1.6,
+   "Js": -1.3,
+   "Jm": -0.5,
+   "rep": 0.9,
+   "like1": 2.6,
+   "like23": 4.3,
+   "R2": -1.6,
+   "phiT": 1.2,
+   "phiM": 1.5,
+   "sheet": 0.9,
+   "ttr": -1.2,
+   "ledge": -1.5
+  },
+  "info": [
+   {
+    "rate": 0.91,
+    "read_as_letters": 18163,
+    "carried": 17236,
+    "acc_aligned": 0.071
+   },
+   {
+    "rate": 0.908,
+    "read_as_letters": 18120,
+    "carried": 17187,
+    "acc_aligned": 0.069
+   },
+   {
+    "rate": 0.906,
+    "read_as_letters": 18074,
+    "carried": 17148,
+    "acc_aligned": 0.07
+   },
+   {
+    "rate": 0.906,
+    "read_as_letters": 18124,
+    "carried": 17155,
+    "acc_aligned": 0.07
+   }
+  ]
+ },
+ "de_herbarium": {
+  "D_test": 77.4,
+  "z": {
+   "edge": 0.3,
+   "brk": -1.3,
+   "chain": 3.5,
+   "J": -1.7,
+   "Js": -1.3,
+   "Jm": -0.5,
+   "rep": 0.4,
+   "like1": 3.0,
+   "like23": 4.3,
+   "R2": -0.7,
+   "phiT": 1.1,
+   "phiM": 1.8,
+   "sheet": 0.8,
+   "ttr": -1.5,
+   "ledge": -1.7
+  },
+  "info": [
+   {
+    "rate": 0.907,
+    "read_as_letters": 18102,
+    "carried": 17166,
+    "acc_aligned": 0.07
+   },
+   {
+    "rate": 0.907,
+    "read_as_letters": 18081,
+    "carried": 17178,
+    "acc_aligned": 0.068
+   },
+   {
+    "rate": 0.908,
+    "read_as_letters": 18144,
+    "carried": 17193,
+    "acc_aligned": 0.071
+   },
+   {
+    "rate": 0.907,
+    "read_as_letters": 18087,
+    "carried": 17177,
+    "acc_aligned": 0.07
+   }
+  ]
+ }
+}

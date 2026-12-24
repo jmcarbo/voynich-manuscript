@@ -1,0 +1,274 @@
+{
+ "IT all": {
+  "features": {
+   "features": 18,
+   "null95": 0.026,
+   "p": 0.2229,
+   "pages": 88,
+   "r": 0.009
+  },
+  "pools": {
+   "no_pool_diff": 0.231,
+   "no_pool_p": 0.008,
+   "pool_sheets_rank_of_10": 2
+  },
+  "same": {
+   "null": 0.99,
+   "null95": 1.11,
+   "p": 0.7806,
+   "pairs": 7,
+   "ratio": 0.93
+  },
+  "same_or_similar": {
+   "null": 1.0,
+   "null95": 1.08,
+   "p": 0.8116,
+   "pairs": 12,
+   "ratio": 0.96
+  }
+ },
+ "IT gram": {
+  "features": {
+   "features": 18,
+   "null95": 0.019,
+   "p": 0.01,
+   "pages": 88,
+   "r": 0.029
+  },
+  "pools": {
+   "no_pool_diff": 0.096,
+   "no_pool_p": 0.017,
+   "pool_sheets_rank_of_10": 2
+  },
+  "same": {
+   "null": 0.98,
+   "null95": 1.02,
+   "p": 0.6237,
+   "pairs": 7,
+   "ratio": 0.97
+  },
+  "same_or_similar": {
+   "null": 1.0,
+   "null95": 1.04,
+   "p": 0.1319,
+   "pairs": 12,
+   "ratio": 1.02
+  }
+ },
+ "IT near": {
+  "features": {
+   "features": 18,
+   "null95": 0.026,
+   "p": 0.1699,
+   "pages": 88,
+   "r": 0.014
+  },
+  "pools": {
+   "no_pool_diff": 0.269,
+   "no_pool_p": 0.008,
+   "pool_sheets_rank_of_10": 3
+  },
+  "same": {
+   "null": 0.98,
+   "null95": 1.2,
+   "p": 0.2489,
+   "pairs": 7,
+   "ratio": 1.06
+  },
+  "same_or_similar": {
+   "null": 0.96,
+   "null95": 1.13,
+   "p": 0.0595,
+   "pairs": 12,
+   "ratio": 1.12
+  }
+ },
+ "IT rare": {
+  "features": {
+   "features": 18,
+   "null95": 0.026,
+   "p": 0.2519,
+   "pages": 88,
+   "r": 0.012
+  },
+  "pools": {
+   "no_pool_diff": 0.162,
+   "no_pool_p": 0.067,
+   "pool_sheets_rank_of_10": 2
+  },
+  "same": {
+   "null": 0.72,
+   "null95": 1.52,
+   "p": 0.8206,
+   "pairs": 7,
+   "ratio": 0.28
+  },
+  "same_or_similar": {
+   "null": 0.87,
+   "null95": 1.57,
+   "p": 0.5812,
+   "pairs": 12,
+   "ratio": 0.76
+  }
+ },
+ "ZL all": {
+  "features": {
+   "features": 18,
+   "null95": 0.024,
+   "p": 0.1749,
+   "pages": 88,
+   "r": 0.012
+  },
+  "pools": {
+   "no_pool_diff": 0.214,
+   "no_pool_p": 0.017,
+   "pool_sheets_rank_of_10": 2
+  },
+  "same": {
+   "null": 0.99,
+   "null95": 1.1,
+   "p": 0.8196,
+   "pairs": 7,
+   "ratio": 0.92
+  },
+  "same_or_similar": {
+   "null": 1.0,
+   "null95": 1.08,
+   "p": 0.9195,
+   "pairs": 12,
+   "ratio": 0.93
+  }
+ },
+ "ZL gram": {
+  "features": {
+   "features": 18,
+   "null95": 0.02,
+   "p": 0.012,
+   "pages": 88,
+   "r": 0.03
+  },
+  "pools": {
+   "no_pool_diff": 0.099,
+   "no_pool_p": 0.017,
+   "pool_sheets_rank_of_10": 2
+  },
+  "same": {
+   "null": 0.98,
+   "null95": 1.03,
+   "p": 0.5552,
+   "pairs": 7,
+   "ratio": 0.97
+  },
+  "same_or_similar": {
+   "null": 0.99,
+   "null95": 1.03,
+   "p": 0.1724,
+   "pairs": 12,
+   "ratio": 1.02
+  }
+ },
+ "ZL near": {
+  "features": {
+   "features": 18,
+   "null95": 0.027,
+   "p": 0.4103,
+   "pages": 88,
+   "r": 0.003
+  },
+  "pools": {
+   "no_pool_diff": 0.307,
+   "no_pool_p": 0.008,
+   "pool_sheets_rank_of_10": 3
+  },
+  "same": {
+   "null": 1.0,
+   "null95": 1.24,
+   "p": 0.7126,
+   "pairs": 7,
+   "ratio": 0.92
+  },
+  "same_or_similar": {
+   "null": 0.96,
+   "null95": 1.15,
+   "p": 0.1024,
+   "pairs": 12,
+   "ratio": 1.1
+  }
+ },
+ "ZL rare": {
+  "features": {
+   "features": 18,
+   "null95": 0.027,
+   "p": 0.052,
+   "pages": 88,
+   "r": 0.027
+  },
+  "pools": {
+   "no_pool_diff": 0.107,
+   "no_pool_p": 0.117,
+   "pool_sheets_rank_of_10": 4
+  },
+  "same": {
+   "null": 1.0,
+   "null95": 2.48,
+   "p": 0.7846,
+   "pairs": 7,
+   "ratio": 0.3
+  },
+  "same_or_similar": {
+   "null": 0.98,
+   "null95": 1.92,
+   "p": 0.6922,
+   "pairs": 12,
+   "ratio": 0.65
+  }
+ },
+ "power en_culpeper matched": {
+  "ratio": [
+   0.69,
+   1.29,
+   2.38
+  ],
+  "seen": 0.25
+ },
+ "power en_culpeper whole": {
+  "ratio": [
+   1.12,
+   2.16,
+   3.85
+  ],
+  "seen": 0.6
+ },
+ "power it_artusi matched": {
+  "ratio": [
+   0.79,
+   1.53,
+   2.97
+  ],
+  "seen": 0.35
+ },
+ "power it_artusi whole": {
+  "ratio": [
+   1.21,
+   1.91,
+   2.84
+  ],
+  "seen": 0.65
+ },
+ "power la_macer matched": {
+  "ratio": [
+   0.69,
+   1.17,
+   2.71
+  ],
+  "seen": 0.05
+ },
+ "power la_macer whole": {
+  "ratio": [
+   0.74,
+   1.25,
+   1.78
+  ],
+  "seen": 0.05
+ }
+}
