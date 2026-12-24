@@ -1,0 +1,920 @@
+{
+ "IT": {
+  "Rule 1 for the first word: share of q- after y, after other; later words": [
+   [
+    0.294,
+    0.063
+   ],
+   [
+    0.283,
+    0.077
+   ]
+  ],
+  "escapes": {
+   "first>next first": {
+    "LLR": -3.8,
+    "OR": [
+     1.22,
+     0.76,
+     1.88
+    ],
+    "exp": 22.6,
+    "obs": 26,
+    "p if none (LLR this high)": 0.163,
+    "p if stream (LLR this low)": 0.0
+   },
+   "first>next last": {
+    "LLR": -4.21,
+    "OR": [
+     0.86,
+     0.38,
+     1.7
+    ],
+    "exp": 9.1,
+    "obs": 8,
+    "p if none (LLR this high)": 0.728,
+    "p if stream (LLR this low)": 0.0
+   },
+   "inside lag 2": {
+    "LLR": -92.95,
+    "OR": [
+     1.05,
+     0.95,
+     1.18
+    ],
+    "exp": 381.2,
+    "obs": 395,
+    "p if none (LLR this high)": 0.19,
+    "p if stream (LLR this low)": 0.0
+   },
+   "inside lag 3": {
+    "LLR": -55.49,
+    "OR": [
+     1.2,
+     1.06,
+     1.35
+    ],
+    "exp": 340.2,
+    "obs": 383,
+    "p if none (LLR this high)": 0.003,
+    "p if stream (LLR this low)": 0.0
+   },
+   "last-1>first": {
+    "LLR": -10.32,
+    "OR": [
+     0.95,
+     0.61,
+     1.39
+    ],
+    "exp": 32.4,
+    "obs": 31,
+    "p if none (LLR this high)": 0.675,
+    "p if stream (LLR this low)": 0.0
+   },
+   "last-1>second": {
+    "LLR": -8.66,
+    "OR": [
+     1.0,
+     0.66,
+     1.49
+    ],
+    "exp": 31.0,
+    "obs": 31,
+    "p if none (LLR this high)": 0.535,
+    "p if stream (LLR this low)": 0.0
+   },
+   "last>first": {
+    "LLR": -4.35,
+    "OR": [
+     1.05,
+     0.58,
+     1.76
+    ],
+    "exp": 15.4,
+    "obs": 16,
+    "p if none (LLR this high)": 0.458,
+    "p if stream (LLR this low)": 0.0
+   },
+   "last>next last": {
+    "LLR": -5.53,
+    "OR": [
+     0.49,
+     0.15,
+     1.2
+    ],
+    "exp": 7.5,
+    "obs": 4,
+    "p if none (LLR this high)": 0.958,
+    "p if stream (LLR this low)": 0.0
+   },
+   "last>second": {
+    "LLR": -3.45,
+    "OR": [
+     1.1,
+     0.6,
+     1.91
+    ],
+    "exp": 13.8,
+    "obs": 15,
+    "p if none (LLR this high)": 0.417,
+    "p if stream (LLR this low)": 0.003
+   },
+   "next first>first": {
+    "LLR": 11.15,
+    "OR": [
+     2.58,
+     1.79,
+     3.73
+    ],
+    "exp": 27.4,
+    "obs": 50,
+    "p if none (LLR this high)": 0.0,
+    "p if stream (LLR this low)": 0.68
+   },
+   "next first>last": {
+    "LLR": -0.53,
+    "OR": [
+     1.49,
+     0.89,
+     2.37
+    ],
+    "exp": 15.6,
+    "obs": 21,
+    "p if none (LLR this high)": 0.105,
+    "p if stream (LLR this low)": 0.025
+   },
+   "next last>first": {
+    "LLR": -1.55,
+    "OR": [
+     1.35,
+     0.76,
+     2.22
+    ],
+    "exp": 13.6,
+    "obs": 17,
+    "p if none (LLR this high)": 0.107,
+    "p if stream (LLR this low)": 0.028
+   },
+   "next last>last": {
+    "LLR": 0.88,
+    "OR": [
+     1.73,
+     0.9,
+     3.05
+    ],
+    "exp": 8.3,
+    "obs": 13,
+    "p if none (LLR this high)": 0.033,
+    "p if stream (LLR this low)": 0.228
+   }
+  },
+  "first word against later words (chosen after seeing the table above)": [
+   [
+    1.32,
+    0.84,
+    2.01
+   ],
+   [
+    2.45,
+    2.22,
+    2.67
+   ],
+   7.5,
+   0.0062
+  ],
+  "place from end": {
+   "b is last": [
+    2.67,
+    1.88,
+    3.67
+   ],
+   "b last but 1": [
+    2.5,
+    1.88,
+    3.32
+   ],
+   "b last but 2": [
+    2.22,
+    1.7,
+    2.9
+   ],
+   "common value: LR, df, p": [
+    1.7,
+    3,
+    0.6391
+   ],
+   "earlier": [
+    2.18,
+    1.94,
+    2.41
+   ]
+  },
+  "place from start": {
+   "2-3": [
+    2.33,
+    1.91,
+    2.85
+   ],
+   "3-4": [
+    2.41,
+    1.88,
+    3.1
+   ],
+   "4-5": [
+    2.26,
+    1.73,
+    2.95
+   ],
+   "5-6": [
+    2.37,
+    1.79,
+    3.15
+   ],
+   "6-7": [
+    1.76,
+    1.3,
+    2.41
+   ],
+   "7+": [
+    2.58,
+    2.11,
+    3.1
+   ],
+   "common value: LR, df, p": [
+    10.3,
+    6,
+    0.1112
+   ],
+   "pair 1-2": [
+    1.32,
+    0.84,
+    2.01
+   ]
+  },
+  "sh inside the word against ch inside, same word otherwise": {
+   "OR": [
+    1.54,
+    1.24,
+    1.94
+   ],
+   "exp": 188.4,
+   "obs": 220,
+   "z": 3.8
+  },
+  "word BEFORE sh- against before ch- starts q-": [
+   0.84,
+   0.74,
+   0.96
+  ],
+  "words": {
+   "all tails": [
+    1.98,
+    1.76,
+    2.26
+   ],
+   "both rare": [
+    1.26,
+    0.69,
+    2.22
+   ],
+   "commonest pairs": [
+    [
+     "shedy qokedy",
+     21
+    ],
+    [
+     "shedy qokaiin",
+     18
+    ],
+    [
+     "shey qokain",
+     18
+    ],
+    [
+     "shedy qokeedy",
+     16
+    ],
+    [
+     "shedy qokeey",
+     12
+    ],
+    [
+     "shedy qokain",
+     11
+    ]
+   ],
+   "distinct q- words after sh-": 241,
+   "distinct sh- words before q-": 180,
+   "one value for all tails: LR, simulated mean, p": [
+    152.5,
+    140.4,
+    0.167
+   ],
+   "pairs": 893,
+   "q- words seen <=3 times only": [
+    2.26,
+    1.7,
+    3.05
+   ],
+   "sh/ch words seen <=3 times (block x last glyph)": [
+    1.76,
+    1.3,
+    2.37
+   ],
+   "share of net excess in top 1, 3, 10 tails": [
+    0.13,
+    0.34,
+    0.61
+   ],
+   "tails above / below expectation": [
+    88.0,
+    35.0
+   ],
+   "top tails [OR, excess]": {
+    "shdy": [
+     [
+      2.58,
+      1.16,
+      5.76
+     ],
+     5.4
+    ],
+    "sheckhy": [
+     [
+      3.61,
+      1.37,
+      10.33
+     ],
+     5.2
+    ],
+    "shedy": [
+     [
+      1.46,
+      1.12,
+      1.91
+     ],
+     19.3
+    ],
+    "sheey": [
+     [
+      1.44,
+      0.89,
+      2.33
+     ],
+     5.8
+    ],
+    "sheo": [
+     [
+      16.22,
+      2.85,
+      40.0
+     ],
+     4.7
+    ],
+    "sheol": [
+     [
+      3.79,
+      2.08,
+      7.03
+     ],
+     14.1
+    ],
+    "sheor": [
+     [
+      5.38,
+      1.88,
+      17.93
+     ],
+     6.0
+    ],
+    "shey": [
+     [
+      1.98,
+      1.39,
+      2.85
+     ],
+     20.4
+    ],
+    "shol": [
+     [
+      2.71,
+      1.44,
+      5.21
+     ],
+     9.1
+    ],
+    "shor": [
+     [
+      3.67,
+      1.41,
+      10.33
+     ],
+     5.3
+    ]
+   },
+   "without top 1 / 3 / 5 / 10 tails": [
+    [
+     1.98,
+     1.76,
+     2.26
+    ],
+    [
+     2.11,
+     1.82,
+     2.5
+    ],
+    [
+     2.04,
+     1.73,
+     2.41
+    ],
+    [
+     1.94,
+     1.62,
+     2.37
+    ]
+   ],
+   "without top 10 of both": [
+    1.82,
+    1.44,
+    2.33
+   ],
+   "without top 5 / 10 / 20 q- words": [
+    [
+     1.94,
+     1.7,
+     2.26
+    ],
+    [
+     2.04,
+     1.76,
+     2.37
+    ],
+    [
+     2.15,
+     1.79,
+     2.54
+    ]
+   ]
+  }
+ },
+ "ZL": {
+  "Rule 1 for the first word: share of q- after y, after other; later words": [
+   [
+    0.284,
+    0.062
+   ],
+   [
+    0.283,
+    0.075
+   ]
+  ],
+  "escapes": {
+   "first>next first": {
+    "LLR": -2.35,
+    "OR": [
+     1.37,
+     0.87,
+     2.11
+    ],
+    "exp": 21.5,
+    "obs": 27,
+    "p if none (LLR this high)": 0.072,
+    "p if stream (LLR this low)": 0.005
+   },
+   "first>next last": {
+    "LLR": -5.28,
+    "OR": [
+     0.76,
+     0.32,
+     1.54
+    ],
+    "exp": 8.9,
+    "obs": 7,
+    "p if none (LLR this high)": 0.723,
+    "p if stream (LLR this low)": 0.0
+   },
+   "inside lag 2": {
+    "LLR": -97.57,
+    "OR": [
+     1.08,
+     0.96,
+     1.2
+    ],
+    "exp": 373.4,
+    "obs": 394,
+    "p if none (LLR this high)": 0.138,
+    "p if stream (LLR this low)": 0.0
+   },
+   "inside lag 3": {
+    "LLR": -68.12,
+    "OR": [
+     1.18,
+     1.03,
+     1.3
+    ],
+    "exp": 330.1,
+    "obs": 367,
+    "p if none (LLR this high)": 0.013,
+    "p if stream (LLR this low)": 0.0
+   },
+   "last-1>first": {
+    "LLR": -10.38,
+    "OR": [
+     1.0,
+     0.67,
+     1.46
+    ],
+    "exp": 32.9,
+    "obs": 33,
+    "p if none (LLR this high)": 0.443,
+    "p if stream (LLR this low)": 0.0
+   },
+   "last-1>second": {
+    "LLR": -12.24,
+    "OR": [
+     0.86,
+     0.55,
+     1.3
+    ],
+    "exp": 30.1,
+    "obs": 27,
+    "p if none (LLR this high)": 0.81,
+    "p if stream (LLR this low)": 0.0
+   },
+   "last>first": {
+    "LLR": -7.07,
+    "OR": [
+     0.86,
+     0.46,
+     1.49
+    ],
+    "exp": 15.8,
+    "obs": 14,
+    "p if none (LLR this high)": 0.62,
+    "p if stream (LLR this low)": 0.0
+   },
+   "last>next last": {
+    "LLR": -4.53,
+    "OR": [
+     0.75,
+     0.28,
+     1.62
+    ],
+    "exp": 7.7,
+    "obs": 6,
+    "p if none (LLR this high)": 0.775,
+    "p if stream (LLR this low)": 0.0
+   },
+   "last>second": {
+    "LLR": -3.2,
+    "OR": [
+     1.18,
+     0.64,
+     2.01
+    ],
+    "exp": 13.1,
+    "obs": 15,
+    "p if none (LLR this high)": 0.217,
+    "p if stream (LLR this low)": 0.01
+   },
+   "next first>first": {
+    "LLR": 10.78,
+    "OR": [
+     2.54,
+     1.76,
+     3.67
+    ],
+    "exp": 27.2,
+    "obs": 49,
+    "p if none (LLR this high)": 0.0,
+    "p if stream (LLR this low)": 0.645
+   },
+   "next first>last": {
+    "LLR": -1.96,
+    "OR": [
+     1.37,
+     0.8,
+     2.22
+    ],
+    "exp": 15.0,
+    "obs": 19,
+    "p if none (LLR this high)": 0.163,
+    "p if stream (LLR this low)": 0.005
+   },
+   "next last>first": {
+    "LLR": -2.78,
+    "OR": [
+     1.24,
+     0.69,
+     2.11
+    ],
+    "exp": 13.5,
+    "obs": 16,
+    "p if none (LLR this high)": 0.273,
+    "p if stream (LLR this low)": 0.005
+   },
+   "next last>last": {
+    "LLR": -1.5,
+    "OR": [
+     1.32,
+     0.66,
+     2.41
+    ],
+    "exp": 8.7,
+    "obs": 11,
+    "p if none (LLR this high)": 0.155,
+    "p if stream (LLR this low)": 0.04
+   }
+  },
+  "first word against later words (chosen after seeing the table above)": [
+   [
+    1.3,
+    0.83,
+    2.01
+   ],
+   [
+    2.54,
+    2.33,
+    2.81
+   ],
+   8.8,
+   0.003
+  ],
+  "place from end": {
+   "b is last": [
+    2.58,
+    1.82,
+    3.61
+   ],
+   "b last but 1": [
+    2.9,
+    2.15,
+    3.85
+   ],
+   "b last but 2": [
+    2.26,
+    1.73,
+    3.0
+   ],
+   "common value: LR, df, p": [
+    2.5,
+    3,
+    0.4819
+   ],
+   "earlier": [
+    2.26,
+    2.04,
+    2.54
+   ]
+  },
+  "place from start": {
+   "2-3": [
+    2.45,
+    2.01,
+    3.0
+   ],
+   "3-4": [
+    2.58,
+    2.01,
+    3.26
+   ],
+   "4-5": [
+    2.26,
+    1.73,
+    2.9
+   ],
+   "5-6": [
+    2.67,
+    2.01,
+    3.55
+   ],
+   "6-7": [
+    1.64,
+    1.2,
+    2.22
+   ],
+   "7+": [
+    2.71,
+    2.22,
+    3.26
+   ],
+   "common value: LR, df, p": [
+    15.9,
+    6,
+    0.0143
+   ],
+   "pair 1-2": [
+    1.3,
+    0.83,
+    2.01
+   ]
+  },
+  "sh inside the word against ch inside, same word otherwise": {
+   "OR": [
+    1.51,
+    1.22,
+    1.91
+   ],
+   "exp": 181.0,
+   "obs": 210,
+   "z": 3.5
+  },
+  "word BEFORE sh- against before ch- starts q-": [
+   0.83,
+   0.72,
+   0.95
+  ],
+  "words": {
+   "all tails": [
+    2.08,
+    1.85,
+    2.37
+   ],
+   "both rare": [
+    1.59,
+    0.8,
+    3.15
+   ],
+   "commonest pairs": [
+    [
+     "shedy qokedy",
+     21
+    ],
+    [
+     "shedy qokaiin",
+     17
+    ],
+    [
+     "shey qokain",
+     17
+    ],
+    [
+     "shedy qokeedy",
+     15
+    ],
+    [
+     "shedy qokeey",
+     13
+    ],
+    [
+     "shedy qokain",
+     11
+    ]
+   ],
+   "distinct q- words after sh-": 244,
+   "distinct sh- words before q-": 173,
+   "one value for all tails: LR, simulated mean, p": [
+    158.8,
+    145.2,
+    0.117
+   ],
+   "pairs": 894,
+   "q- words seen <=3 times only": [
+    2.5,
+    1.85,
+    3.32
+   ],
+   "sh/ch words seen <=3 times (block x last glyph)": [
+    1.91,
+    1.39,
+    2.62
+   ],
+   "share of net excess in top 1, 3, 10 tails": [
+    0.13,
+    0.34,
+    0.6
+   ],
+   "tails above / below expectation": [
+    89.0,
+    36.0
+   ],
+   "top tails [OR, excess]": {
+    "shdy": [
+     [
+      2.37,
+      1.05,
+      5.38
+     ],
+     4.7
+    ],
+    "sheckhy": [
+     [
+      4.26,
+      1.56,
+      12.21
+     ],
+     5.8
+    ],
+    "shedy": [
+     [
+      1.44,
+      1.1,
+      1.88
+     ],
+     19.0
+    ],
+    "sheey": [
+     [
+      1.59,
+      1.0,
+      2.54
+     ],
+     7.7
+    ],
+    "sheo": [
+     [
+      20.85,
+      3.73,
+      40.0
+     ],
+     5.6
+    ],
+    "sheol": [
+     [
+      4.71,
+      2.58,
+      8.89
+     ],
+     16.3
+    ],
+    "sheor": [
+     [
+      7.4,
+      2.37,
+      27.69
+     ],
+     6.5
+    ],
+    "shey": [
+     [
+      2.11,
+      1.46,
+      3.0
+     ],
+     22.0
+    ],
+    "shol": [
+     [
+      2.76,
+      1.46,
+      5.21
+     ],
+     9.2
+    ],
+    "shor": [
+     [
+      3.73,
+      1.37,
+      11.23
+     ],
+     5.0
+    ]
+   },
+   "without top 1 / 3 / 5 / 10 tails": [
+    [
+     2.08,
+     1.85,
+     2.37
+    ],
+    [
+     2.26,
+     1.91,
+     2.62
+    ],
+    [
+     2.33,
+     1.94,
+     2.81
+    ],
+    [
+     2.08,
+     1.7,
+     2.5
+    ]
+   ],
+   "without top 10 of both": [
+    1.94,
+    1.54,
+    2.5
+   ],
+   "without top 5 / 10 / 20 q- words": [
+    [
+     2.08,
+     1.79,
+     2.37
+    ],
+    [
+     2.15,
+     1.85,
+     2.5
+    ],
+    [
+     2.22,
+     1.88,
+     2.67
+    ]
+   ]
+  }
+ }
+}

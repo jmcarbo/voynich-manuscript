@@ -1,0 +1,141 @@
+{
+ "pages": {
+  "f103v": {
+   "id": "1006255",
+   "label": "103v",
+   "size": [
+    2762,
+    3697
+   ]
+  },
+  "f115r": {
+   "id": "1006274",
+   "label": "115r",
+   "size": [
+    2584,
+    3786
+   ]
+  },
+  "f1r": {
+   "id": "1006076",
+   "label": "1r",
+   "size": [
+    2972,
+    3766
+   ]
+  },
+  "f31v": {
+   "id": "1006135",
+   "label": "31v",
+   "size": [
+    2849,
+    3769
+   ]
+  },
+  "f41r": {
+   "id": "1006154",
+   "label": "41r",
+   "size": [
+    2840,
+    3743
+   ]
+  },
+  "f67r1": {
+   "id": "1006194",
+   "label": "67r",
+   "size": [
+    4972,
+    3738
+   ]
+  },
+  "f72r": {
+   "id": "1006203",
+   "label": "71v and 72r",
+   "size": [
+    8865,
+    3018
+   ]
+  },
+  "f72v": {
+   "id": "1006204",
+   "label": "72v (part)",
+   "size": [
+    5976,
+    3794
+   ]
+  },
+  "f75v": {
+   "id": "1006209",
+   "label": "75v",
+   "size": [
+    2868,
+    3735
+   ]
+  },
+  "f86v6": {
+   "id": "1006229",
+   "label": "85r (part) 86v (part) (part of 85-86 foldout)",
+   "size": [
+    7754,
+    3890
+   ]
+  },
+  "f87r": {
+   "id": "1006232",
+   "label": "87r",
+   "size": [
+    2753,
+    3745
+   ]
+  },
+  "f89v1": {
+   "id": "1006234",
+   "label": "89v (part)",
+   "size": [
+    4204,
+    3809
+   ]
+  },
+  "f90r": {
+   "id": "1006236",
+   "label": "90r",
+   "size": [
+    2737,
+    3752
+   ]
+  },
+  "f93r": {
+   "id": "1006238",
+   "label": "93r",
+   "size": [
+    2718,
+    3758
+   ]
+  },
+  "f94r": {
+   "id": "1006240",
+   "label": "94r",
+   "size": [
+    2728,
+    3754
+   ]
+  },
+  "f96r": {
+   "id": "1006244",
+   "label": "96r",
+   "size": [
+    2699,
+    3745
+   ]
+  },
+  "fRos": {
+   "id": "1006231",
+   "label": "85v and 86r (foldout)",
+   "size": [
+    7925,
+    7268
+   ]
+  }
+ },
+ "rule": "Rule fixed before any image was opened.\n  Forced by the brief: f1r, f72r, f72v, f87r, f90r, f93r, f96r, f115r.\n  Added: for each (hand, section) cell with at least four pages in the ZL\n  header codes and no forced page of its own, the page whose word count is\n  nearest the cell median, first page on a tie. f115r stands for no cell because its hand\n  code is '@' (mixed).\nEach viewing sheet shows the page at low resolution beside two native-size\ncrops placed by rule: the inked centre at 28% and at 72% of the page height."
+}

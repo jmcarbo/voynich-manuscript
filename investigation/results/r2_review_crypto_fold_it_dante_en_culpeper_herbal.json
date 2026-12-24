@@ -1,0 +1,98 @@
+{
+ "it_dante|nospace|4x2": {
+  "bits_per_token": 3.0,
+  "letter_acc": 0.34,
+  "sample_true": "italeilgiudicioetternoavoimortalipoisiquetaroqueilucentiince",
+  "sample_read": "ioaluichiamavanteebeneassaichelaragionaltracostorseguitarive"
+ },
+ "it_dante|nospace|4x4": {
+  "bits_per_token": 4.0,
+  "letter_acc": 0.544,
+  "sample_true": "italeilgiudicioetternoavoimortalipoisiquetaroqueilucentiince",
+  "sample_read": "meacuicomediciotuttisolanimortachesifrateecinqueilucentidove"
+ },
+ "it_dante|nospace|8x4": {
+  "bits_per_token": 5.0,
+  "letter_acc": 0.797,
+  "sample_true": "italeilgiudicioetternoavoimortalipoisiquetaroqueilucentiince",
+  "sample_read": "italeilfiericimetternoalormortaliportisuetammantilucentiiofe"
+ },
+ "it_dante|nospace|16x8": {
+  "bits_per_token": 7.0,
+  "letter_acc": 0.962,
+  "sample_true": "italeilgiudicioetternoavoimortalipoisiquetaroqueilucentiince",
+  "sample_read": "italeilgiudicioetternoanoimortalipoisiquetaposueilucentiince"
+ },
+ "it_dante|space|4x2": {
+  "bits_per_token": 3.0,
+  "letter_acc": 0.527,
+  "sample_true": "so il nido si rigira poi c ha pasciuti la cicogna i figli e ",
+  "sample_read": "so al cerchio disiri poi c ha discorta la via santo segno e "
+ },
+ "it_dante|space|4x4": {
+  "bits_per_token": 4.0,
+  "letter_acc": 0.775,
+  "sample_true": "so il nido si rigira poi c ha pasciuti la cicogna i figli e ",
+  "sample_read": "go il nodo si dimora poi ch a pasciuto la consola ghisolo e "
+ },
+ "it_dante|space|8x4": {
+  "bits_per_token": 5.0,
+  "letter_acc": 0.888,
+  "sample_true": "so il nido si rigira poi c ha pasciuti la cicogna i figli e ",
+  "sample_read": "so il nodo si rigira poi c ha lasciuto la conselmui figli e "
+ },
+ "it_dante|space|16x8": {
+  "bits_per_token": 7.0,
+  "letter_acc": 0.976,
+  "sample_true": "so il nido si rigira poi c ha pasciuti la cicogna i figli e ",
+  "sample_read": "so il nido si rigira poi c ha pasciuti la cicogna i figli e "
+ },
+ "en_culpeper_herbal|nospace|4x2": {
+  "bits_per_token": 3.0,
+  "letter_acc": 0.552,
+  "sample_true": "eminthemorningtheycleansethebodyofcholerbutpurgenotornottoan",
+  "sample_read": "esinthemorningitbygreenorthebodyofcholerupturesandtherootisa"
+ },
+ "en_culpeper_herbal|nospace|4x4": {
+  "bits_per_token": 4.0,
+  "letter_acc": 0.824,
+  "sample_true": "eminthemorningtheycleansethebodyofcholerbutpurgenotornottoan",
+  "sample_read": "eminthemorningtheycleansethebodyofcholerbutpurgeonthehottoan"
+ },
+ "en_culpeper_herbal|nospace|8x4": {
+  "bits_per_token": 5.0,
+  "letter_acc": 0.93,
+  "sample_true": "eminthemorningtheycleansethebodyofcholerbutpurgenotornottoan",
+  "sample_read": "eminthemorningtheycleansethebodyofcholerbutpurgedytoknowbyan"
+ },
+ "en_culpeper_herbal|nospace|16x8": {
+  "bits_per_token": 7.0,
+  "letter_acc": 0.988,
+  "sample_true": "eminthemorningtheycleansethebodyofcholerbutpurgenotornottoan",
+  "sample_read": "eminthemorningtheycleansethebodyofcholerbutpurgenotornottoan"
+ },
+ "en_culpeper_herbal|space|4x2": {
+  "bits_per_token": 3.0,
+  "letter_acc": 0.828,
+  "sample_true": "h as have phthisicks and such as spit blood but ought to be ",
+  "sample_read": "h as have restisicks and such as spit blood but might to thr"
+ },
+ "en_culpeper_herbal|space|4x4": {
+  "bits_per_token": 4.0,
+  "letter_acc": 0.9,
+  "sample_true": "h as have phthisicks and such as spit blood but ought to be ",
+  "sample_read": "h as have servaticus and such as spit blood but a her to be "
+ },
+ "en_culpeper_herbal|space|8x4": {
+  "bits_per_token": 5.0,
+  "letter_acc": 0.984,
+  "sample_true": "h as have phthisicks and such as spit blood but ought to be ",
+  "sample_read": "h as have phthisicks and such as spit blood but ought to be "
+ },
+ "en_culpeper_herbal|space|16x8": {
+  "bits_per_token": 7.0,
+  "letter_acc": 0.996,
+  "sample_true": "h as have phthisicks and such as spit blood but ought to be ",
+  "sample_read": "h as have phthisicks and such as spit blood but ought to be "
+ }
+}

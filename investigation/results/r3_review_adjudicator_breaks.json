@@ -1,0 +1,144 @@
+{
+ "IT": {
+  "column class, null A page": {
+   "exp": 436.0,
+   "pairs": 2593,
+   "ratio": 0.53,
+   "same": 231,
+   "z": -11.8
+  },
+  "column class, null B paragraph": {
+   "exp": 398.4,
+   "pairs": 2593,
+   "ratio": 0.58,
+   "same": 231,
+   "z": -11.1
+  },
+  "column class, null C page+linebin": {
+   "exp": 391.9,
+   "pairs": 2593,
+   "ratio": 0.59,
+   "same": 231,
+   "z": -10.3
+  },
+  "column first glyph, null A page": {
+   "exp": 424.1,
+   "pairs": 2593,
+   "ratio": 0.51,
+   "same": 218,
+   "z": -12.5
+  },
+  "column first glyph, null B paragraph": {
+   "exp": 384.4,
+   "pairs": 2593,
+   "ratio": 0.57,
+   "same": 218,
+   "z": -11.8
+  },
+  "column first glyph, null C page+linebin": {
+   "exp": 380.1,
+   "pairs": 2593,
+   "ratio": 0.57,
+   "same": 218,
+   "z": -10.6
+  },
+  "q->q, o->o, s->s raw": [
+   18,
+   14,
+   60
+  ],
+  "rule2 across break": {
+   "OR": 1.28,
+   "exp": 13.3,
+   "n_sh": 87,
+   "obs": 16,
+   "page_boot95": [
+    0.72,
+    2.13
+   ],
+   "z": 0.8
+  },
+  "rule2 within": {
+   "OR": 2.32,
+   "exp": 507.2,
+   "n_sh": 2407,
+   "obs": 800,
+   "page_boot95": [
+    2.03,
+    2.6
+   ],
+   "z": 16.9
+  }
+ },
+ "ZL": {
+  "column class, null A page": {
+   "exp": 440.9,
+   "pairs": 2637,
+   "ratio": 0.54,
+   "same": 240,
+   "z": -11.5
+  },
+  "column class, null B paragraph": {
+   "exp": 403.0,
+   "pairs": 2637,
+   "ratio": 0.6,
+   "same": 240,
+   "z": -10.6
+  },
+  "column class, null C page+linebin": {
+   "exp": 395.6,
+   "pairs": 2637,
+   "ratio": 0.61,
+   "same": 240,
+   "z": -10.2
+  },
+  "column first glyph, null A page": {
+   "exp": 426.7,
+   "pairs": 2637,
+   "ratio": 0.53,
+   "same": 227,
+   "z": -11.0
+  },
+  "column first glyph, null B paragraph": {
+   "exp": 386.4,
+   "pairs": 2637,
+   "ratio": 0.59,
+   "same": 227,
+   "z": -11.1
+  },
+  "column first glyph, null C page+linebin": {
+   "exp": 381.4,
+   "pairs": 2637,
+   "ratio": 0.6,
+   "same": 227,
+   "z": -10.3
+  },
+  "q->q, o->o, s->s raw": [
+   22,
+   16,
+   60
+  ],
+  "rule2 across break": {
+   "OR": 0.92,
+   "exp": 12.9,
+   "n_sh": 85,
+   "obs": 12,
+   "page_boot95": [
+    0.42,
+    1.63
+   ],
+   "z": -0.3
+  },
+  "rule2 within": {
+   "OR": 2.47,
+   "exp": 475.2,
+   "n_sh": 2291,
+   "obs": 775,
+   "page_boot95": [
+    2.18,
+    2.82
+   ],
+   "z": 17.8
+  }
+ }
+}

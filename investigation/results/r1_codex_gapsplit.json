@@ -1,0 +1,94 @@
+{
+ "IT": {
+  "join_attested": {
+   "gap": 0.027,
+   "mid": 0.035,
+   "p": 0.954
+  },
+  "qo_after_gap": {
+   "null_mean": 0.099,
+   "null_sd": 0.012,
+   "observed": 0.047,
+   "p": 0.001
+  },
+  "strip_aftergap": [
+   156,
+   187,
+   0.834
+  ],
+  "strip_linestart": [
+   433,
+   527,
+   0.822
+  ],
+  "strip_mid": [
+   696,
+   832,
+   0.837
+  ],
+  "yds_after_gap": {
+   "null_mean": 0.208,
+   "null_sd": 0.017,
+   "observed": 0.433,
+   "p": 0.001
+  },
+  "yds_initial_len4plus_aftergap": [
+   0.432,
+   389
+  ],
+  "yds_initial_len4plus_linestart": [
+   0.43,
+   1068
+  ],
+  "yds_initial_len4plus_mid": [
+   0.13,
+   4834
+  ]
+ },
+ "ZL": {
+  "join_attested": {
+   "gap": 0.024,
+   "mid": 0.048,
+   "p": 1.0
+  },
+  "qo_after_gap": {
+   "null_mean": 0.102,
+   "null_sd": 0.013,
+   "observed": 0.048,
+   "p": 0.001
+  },
+  "strip_aftergap": [
+   147,
+   174,
+   0.845
+  ],
+  "strip_linestart": [
+   407,
+   500,
+   0.814
+  ],
+  "strip_mid": [
+   595,
+   699,
+   0.851
+  ],
+  "yds_after_gap": {
+   "null_mean": 0.202,
+   "null_sd": 0.017,
+   "observed": 0.437,
+   "p": 0.001
+  },
+  "yds_initial_len4plus_aftergap": [
+   0.418,
+   359
+  ],
+  "yds_initial_len4plus_linestart": [
+   0.422,
+   1024
+  ],
+  "yds_initial_len4plus_mid": [
+   0.118,
+   4407
+  ]
+ }
+}

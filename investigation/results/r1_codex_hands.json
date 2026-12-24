@@ -1,0 +1,422 @@
+{
+ "IT": {
+  "axis_bio_hand2_vs_stars_hand3": {
+   "auc_heldout": 0.98,
+   "f115r_1-12_hand2": {
+    "blocks": 1,
+    "mean": 0.864,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.51,
+    "sd": null,
+    "share_pos_side": 1.0
+   },
+   "f115r_13-_hand3": {
+    "blocks": 3,
+    "mean": 1.039,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.72,
+    "sd": 0.323,
+    "share_pos_side": 1.0
+   },
+   "f58_hand3": {
+    "blocks": 6,
+    "mean": 0.875,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.51,
+    "sd": 0.134,
+    "share_pos_side": 1.0
+   },
+   "herbal_hand1": {
+    "blocks": 103,
+    "mean": 0.971,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.62,
+    "sd": 0.467,
+    "share_pos_side": 0.98
+   },
+   "herbal_hand2": {
+    "blocks": 21,
+    "mean": 0.601,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.37,
+    "sd": 0.362,
+    "share_pos_side": 0.95
+   },
+   "herbal_hand3": {
+    "blocks": 6,
+    "mean": 0.56,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.34,
+    "sd": 0.26,
+    "share_pos_side": 1.0
+   },
+   "herbal_hand5": {
+    "blocks": 6,
+    "mean": 1.105,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.76,
+    "sd": 0.595,
+    "share_pos_side": 1.0
+   },
+   "midpoint": 0.2,
+   "neg": {
+    "blocks": 67,
+    "mean": -0.407,
+    "pct_in_neg": 0.55,
+    "pct_in_pos": 0.0,
+    "sd": 0.231,
+    "share_pos_side": 0.01
+   },
+   "pos": {
+    "blocks": 87,
+    "mean": 0.764,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.46,
+    "sd": 0.53,
+    "share_pos_side": 0.83
+   },
+   "text_hand2_f85-86": {
+    "blocks": 16,
+    "mean": 0.917,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.56,
+    "sd": 0.297,
+    "share_pos_side": 1.0
+   }
+  },
+  "axis_herbal_A_hand1_vs_herbal_B_hand2": {
+   "astro_hand4": {
+    "blocks": 4,
+    "mean": 0.231,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.0,
+    "sd": 0.288,
+    "share_pos_side": 0.5
+   },
+   "auc_heldout": 1.0,
+   "bio_hand2": {
+    "blocks": 67,
+    "mean": 2.437,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.67,
+    "sd": 0.719,
+    "share_pos_side": 1.0
+   },
+   "f58_hand3": {
+    "blocks": 6,
+    "mean": 0.771,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.0,
+    "sd": 0.307,
+    "share_pos_side": 1.0
+   },
+   "herbal_hand3": {
+    "blocks": 6,
+    "mean": 1.778,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.38,
+    "sd": 0.151,
+    "share_pos_side": 1.0
+   },
+   "herbal_hand5": {
+    "blocks": 6,
+    "mean": 1.952,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.43,
+    "sd": 0.908,
+    "share_pos_side": 1.0
+   },
+   "midpoint": 0.309,
+   "neg": {
+    "blocks": 103,
+    "mean": -1.409,
+    "pct_in_neg": 0.57,
+    "pct_in_pos": 0.0,
+    "sd": 0.455,
+    "share_pos_side": 0.0
+   },
+   "pharma_hand1": {
+    "blocks": 18,
+    "mean": -0.312,
+    "pct_in_neg": 0.98,
+    "pct_in_pos": 0.0,
+    "sd": 0.319,
+    "share_pos_side": 0.0
+   },
+   "pos": {
+    "blocks": 21,
+    "mean": 2.182,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.57,
+    "sd": 0.785,
+    "share_pos_side": 1.0
+   },
+   "stars_hand3": {
+    "blocks": 87,
+    "mean": 1.711,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.33,
+    "sd": 0.586,
+    "share_pos_side": 1.0
+   }
+  },
+  "split12": {
+   "f115r": 0.0944,
+   "mean": 0.1028,
+   "pages": 21,
+   "rank_from_top": 17,
+   "sd": 0.0113
+  }
+ },
+ "ZL": {
+  "axis_bio_hand2_vs_stars_hand3": {
+   "auc_heldout": 0.984,
+   "f115r_1-12_hand2": {
+    "blocks": 1,
+    "mean": 0.923,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.6,
+    "sd": null,
+    "share_pos_side": 1.0
+   },
+   "f115r_13-_hand3": {
+    "blocks": 3,
+    "mean": 1.16,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.77,
+    "sd": 0.239,
+    "share_pos_side": 1.0
+   },
+   "f58_hand3": {
+    "blocks": 6,
+    "mean": 0.897,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.55,
+    "sd": 0.225,
+    "share_pos_side": 1.0
+   },
+   "herbal_hand1": {
+    "blocks": 103,
+    "mean": 0.968,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.61,
+    "sd": 0.482,
+    "share_pos_side": 0.96
+   },
+   "herbal_hand2": {
+    "blocks": 21,
+    "mean": 0.6,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.33,
+    "sd": 0.37,
+    "share_pos_side": 0.95
+   },
+   "herbal_hand3": {
+    "blocks": 6,
+    "mean": 0.478,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.29,
+    "sd": 0.296,
+    "share_pos_side": 1.0
+   },
+   "herbal_hand5": {
+    "blocks": 6,
+    "mean": 1.112,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.75,
+    "sd": 0.706,
+    "share_pos_side": 0.83
+   },
+   "midpoint": 0.197,
+   "neg": {
+    "blocks": 67,
+    "mean": -0.407,
+    "pct_in_neg": 0.52,
+    "pct_in_pos": 0.0,
+    "sd": 0.221,
+    "share_pos_side": 0.01
+   },
+   "pos": {
+    "blocks": 87,
+    "mean": 0.776,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.46,
+    "sd": 0.545,
+    "share_pos_side": 0.82
+   },
+   "text_hand2_f85-86": {
+    "blocks": 16,
+    "mean": 0.831,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.52,
+    "sd": 0.311,
+    "share_pos_side": 1.0
+   }
+  },
+  "axis_herbal_A_hand1_vs_herbal_B_hand2": {
+   "astro_hand4": {
+    "blocks": 5,
+    "mean": 0.173,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.0,
+    "sd": 0.401,
+    "share_pos_side": 0.6
+   },
+   "auc_heldout": 1.0,
+   "bio_hand2": {
+    "blocks": 67,
+    "mean": 2.502,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.86,
+    "sd": 0.784,
+    "share_pos_side": 1.0
+   },
+   "f58_hand3": {
+    "blocks": 6,
+    "mean": 0.906,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.0,
+    "sd": 0.283,
+    "share_pos_side": 1.0
+   },
+   "herbal_hand3": {
+    "blocks": 6,
+    "mean": 1.885,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.38,
+    "sd": 0.256,
+    "share_pos_side": 1.0
+   },
+   "herbal_hand5": {
+    "blocks": 6,
+    "mean": 2.157,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.67,
+    "sd": 0.804,
+    "share_pos_side": 1.0
+   },
+   "midpoint": 0.25,
+   "neg": {
+    "blocks": 103,
+    "mean": -1.45,
+    "pct_in_neg": 0.56,
+    "pct_in_pos": 0.0,
+    "sd": 0.464,
+    "share_pos_side": 0.0
+   },
+   "pharma_hand1": {
+    "blocks": 18,
+    "mean": -0.197,
+    "pct_in_neg": 0.99,
+    "pct_in_pos": 0.0,
+    "sd": 0.41,
+    "share_pos_side": 0.11
+   },
+   "pos": {
+    "blocks": 21,
+    "mean": 1.971,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.43,
+    "sd": 0.502,
+    "share_pos_side": 1.0
+   },
+   "stars_hand3": {
+    "blocks": 87,
+    "mean": 1.797,
+    "pct_in_neg": 1.0,
+    "pct_in_pos": 0.33,
+    "sd": 0.64,
+    "share_pos_side": 1.0
+   }
+  },
+  "split12": {
+   "f115r": 0.0911,
+   "mean": 0.1039,
+   "pages": 22,
+   "rank_from_top": 21,
+   "sd": 0.0104
+  }
+ },
+ "gibberish_volunteers": {
+  "attributed_to_right_person_of_n": [
+   29,
+   30
+  ],
+  "auc_two_vs_same": 0.981,
+  "n": 30,
+  "same_person": 0.2249,
+  "two_people": 0.5271
+ },
+ "manuscript_100v100": {
+  "hand2_bio_pages": 0.1298,
+  "hand2_bio_v_hand3_stars": 0.1839,
+  "hand3_star_pages": 0.1444,
+  "same_page": 0.1049
+ },
+ "split12_poured_controls": {
+  "ar_avicenna": [
+   11,
+   21
+  ],
+  "ar_quran": [
+   17,
+   22
+  ],
+  "cu_marianus": [
+   17,
+   22
+  ],
+  "de_luther_nt": [
+   21,
+   21
+  ],
+  "en_culpeper_herbal": [
+   10,
+   21
+  ],
+  "fi_kalevala": [
+   10,
+   21
+  ],
+  "he_nt": [
+   18,
+   21
+  ],
+  "it_artusi_recipes": [
+   19,
+   21
+  ],
+  "it_dante": [
+   21,
+   21
+  ],
+  "la_abbrev_pliny": [
+   1,
+   21
+  ],
+  "la_pliny": [
+   5,
+   21
+  ],
+  "la_vulgate_nt": [
+   7,
+   22
+  ],
+  "mi_nt": [
+   4,
+   22
+  ],
+  "naibbe_pliny": [
+   11,
+   22
+  ],
+  "tl_nt": [
+   21,
+   21
+  ],
+  "tr_nt": [
+   6,
+   21
+  ]
+ }
+}

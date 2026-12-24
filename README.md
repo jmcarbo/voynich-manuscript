@@ -37,6 +37,14 @@ with TeX Live to verify and cache [six Yale image regions](visual/plates.py),
 generate the four tables and typeset the second paper. The first paper
 has its own independent build.
 
+## How was it written, and does it mean anything?
+
+[Read the report](investigation/README.md) · [Every claim and review](investigation/rounds)
+
+Three rounds of tests and hostile reviews by AI agents. The text follows one
+practised procedure, applied line by line on folded sheets. **No positive sign
+of a message was found, and the text alone probably cannot settle the question.**
+
 ## Reproduce the study
 
 Use Python 3.14 and Make. The reference environment used CPython 3.14.6

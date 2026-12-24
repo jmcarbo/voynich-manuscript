@@ -1,0 +1,157 @@
+{
+ "NONE altercopy HerbalA pool f=0.3": {
+  "R2": [
+   31.06,
+   30.87,
+   34.43,
+   34.19
+  ],
+  "Rnear": [
+   37.7,
+   36.01,
+   36.96,
+   33.76
+  ],
+  "jump all/near/nearrare": [
+   2.7,
+   3.99,
+   9.12
+  ],
+  "jump exact same leaf/other leaf": [
+   3.11,
+   2.43
+  ]
+ },
+ "NONE altercopy HerbalA pool f=0.5": {
+  "R2": [
+   16.61,
+   18.06,
+   16.07,
+   17.49
+  ],
+  "Rnear": [
+   23.09,
+   24.55,
+   24.3,
+   26.04
+  ],
+  "jump all/near/nearrare": [
+   1.39,
+   1.97,
+   5.62
+  ],
+  "jump exact same leaf/other leaf": [
+   1.44,
+   1.36
+  ]
+ },
+ "NONE altercopy HerbalA pool f=0.7": {
+  "R2": [
+   8.95,
+   6.98,
+   8.5,
+   10.01
+  ],
+  "Rnear": [
+   16.82,
+   15.88,
+   16.85,
+   16.93
+  ],
+  "jump all/near/nearrare": [
+   1.08,
+   1.36,
+   3.57
+  ],
+  "jump exact same leaf/other leaf": [
+   1.05,
+   1.12
+  ]
+ },
+ "NONE altercopy Timm pool f=0.3": {
+  "R2": [
+   29.15,
+   31.72,
+   31.22,
+   31.37
+  ],
+  "Rnear": [
+   31.66,
+   35.15,
+   34.78,
+   34.19
+  ],
+  "jump all/near/nearrare": [
+   2.19,
+   3.77,
+   9.89
+  ],
+  "jump exact same leaf/other leaf": [
+   2.25,
+   2.15
+  ]
+ },
+ "NONE altercopy Timm pool f=0.5": {
+  "R2": [
+   14.05,
+   17.5,
+   17.68,
+   18.28
+  ],
+  "Rnear": [
+   23.45,
+   24.08,
+   25.41,
+   25.55
+  ],
+  "jump all/near/nearrare": [
+   1.32,
+   1.93,
+   5.82
+  ],
+  "jump exact same leaf/other leaf": [
+   1.29,
+   1.37
+  ]
+ },
+ "NONE altercopy Timm pool f=0.7": {
+  "R2": [
+   8.9,
+   6.84,
+   9.07,
+   9.94
+  ],
+  "Rnear": [
+   16.16,
+   15.52,
+   16.75,
+   18.22
+  ],
+  "jump all/near/nearrare": [
+   1.05,
+   1.34,
+   3.66
+  ],
+  "jump exact same leaf/other leaf": [
+   1.07,
+   1.03
+  ]
+ },
+ "ZL": {
+  "R2": 1.73,
+  "R2_ci": [
+   0.58,
+   3.17
+  ],
+  "Rnear": 2.32,
+  "Rnear_ci": [
+   1.71,
+   2.88
+  ],
+  "near_pairs": 3678,
+  "near_same": 95,
+  "pages": 95,
+  "same": 6,
+  "twice": 312
+ }
+}

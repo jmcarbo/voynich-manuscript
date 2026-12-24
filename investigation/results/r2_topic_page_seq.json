@@ -1,0 +1,108 @@
+{
+ "IT all": {
+  "R1": 1.559,
+  "p": 0.209,
+  "seq": 1.113,
+  "shuffled": 1.4
+ },
+ "IT held-out": {
+  "R1": 1.516,
+  "p": 0.353,
+  "seq": 1.052,
+  "shuffled": 1.441
+ },
+ "IT tuning": {
+  "R1": 1.775,
+  "p": 0.055,
+  "seq": 1.337,
+  "shuffled": 1.328
+ },
+ "ZL all": {
+  "R1": 1.663,
+  "p": 0.149,
+  "seq": 1.196,
+  "shuffled": 1.39
+ },
+ "ZL held-out": {
+  "R1": 1.47,
+  "p": 0.473,
+  "seq": 0.978,
+  "shuffled": 1.503
+ },
+ "ZL tuning": {
+  "R1": 1.845,
+  "p": 0.01,
+  "seq": 1.454,
+  "shuffled": 1.269
+ },
+ "edge de_herbarium": {
+  "below_ms": null,
+  "seq": [
+   1.38,
+   1.91,
+   2.89
+  ],
+  "shuffled": [
+   1.0,
+   1.11,
+   1.21
+  ]
+ },
+ "edge en_culpeper": {
+  "below_ms": null,
+  "seq": [
+   1.78,
+   2.77,
+   4.83
+  ],
+  "shuffled": [
+   0.98,
+   1.13,
+   1.29
+  ]
+ },
+ "edge it_artusi": {
+  "below_ms": null,
+  "seq": [
+   2.36,
+   3.37,
+   6.04
+  ],
+  "shuffled": [
+   1.14,
+   1.32,
+   1.46
+  ]
+ },
+ "edge la_macer": {
+  "below_ms": null,
+  "seq": [
+   1.01,
+   1.43,
+   2.12
+  ],
+  "shuffled": [
+   0.96,
+   1.07,
+   1.19
+  ]
+ },
+ "timm": {
+  "R1": 1.785,
+  "p": 0.079,
+  "seq": 1.234,
+  "shuffled": 1.446
+ },
+ "v12": {
+  "R1": 1.849,
+  "p": 0.02,
+  "seq": 1.499,
+  "shuffled": 1.233
+ },
+ "v13": {
+  "R1": 1.048,
+  "p": 0.515,
+  "seq": 0.993,
+  "shuffled": 1.055
+ }
+}

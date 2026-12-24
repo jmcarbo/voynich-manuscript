@@ -1,0 +1,1998 @@
+{
+ "E2 IT manuscript inner=False": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.48,
+   "Stars(hand3)": 0.13,
+   "tokens": 546
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.51,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.01,
+   "tokens": 1624
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.26,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.14,
+   "tokens": 295
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.72,
+   "Stars(hand3)": 0.71,
+   "tokens": 1426
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.65,
+   "Stars(hand3)": 0.32,
+   "tokens": 994
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.91,
+   "Stars(hand3)": 0.46,
+   "tokens": 1213
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.55,
+   "Stars(hand3)": 0.61,
+   "tokens": 1042
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.77,
+   "Stars(hand3)": 0.37,
+   "tokens": 1552
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.36,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.13,
+   "tokens": 382
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 0.95,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.64,
+   "tokens": 384
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.82,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.61,
+   "tokens": 555
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.67,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.45,
+   "tokens": 571
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.82,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.38,
+   "tokens": 415
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.61,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.28,
+   "tokens": 546
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.72,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.41,
+   "tokens": 379
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.72,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.29,
+   "tokens": 200
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.57,
+   "Stars(hand3)": 0.09,
+   "tokens": 1508
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.69,
+   "Herbal(hand2)": 0.45,
+   "Stars(hand3)": 0.0,
+   "tokens": 1295
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.67,
+   "Herbal(hand2)": 0.22,
+   "Stars(hand3)": 0.0,
+   "tokens": 1569
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.73,
+   "Herbal(hand2)": 0.44,
+   "Stars(hand3)": 0.0,
+   "tokens": 1869
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.67,
+   "Herbal(hand2)": 0.55,
+   "Stars(hand3)": 0.0,
+   "tokens": 1752
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.35,
+   "Herbal(hand2)": 0.58,
+   "Stars(hand3)": 0.0,
+   "tokens": 2236
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.54,
+   "Herbal(hand2)": 0.43,
+   "Stars(hand3)": 0.0,
+   "tokens": 444
+  }
+ },
+ "E2 IT manuscript inner=True": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.68,
+   "Stars(hand3)": 0.17,
+   "tokens": 418
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.42,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.06,
+   "tokens": 1033
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.12,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.17,
+   "tokens": 194
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.81,
+   "Stars(hand3)": 0.78,
+   "tokens": 911
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.78,
+   "Stars(hand3)": 0.34,
+   "tokens": 655
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.97,
+   "Stars(hand3)": 0.43,
+   "tokens": 817
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.61,
+   "Stars(hand3)": 0.67,
+   "tokens": 725
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.85,
+   "Stars(hand3)": 0.33,
+   "tokens": 1008
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.41,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.28,
+   "tokens": 210
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 1.09,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.8,
+   "tokens": 241
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.89,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.69,
+   "tokens": 369
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.67,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.55,
+   "tokens": 352
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.94,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.5,
+   "tokens": 284
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.72,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.44,
+   "tokens": 331
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.63,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.36,
+   "tokens": 256
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.74,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.42,
+   "tokens": 118
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.75,
+   "Stars(hand3)": 0.09,
+   "tokens": 865
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.82,
+   "Herbal(hand2)": 0.58,
+   "Stars(hand3)": 0.0,
+   "tokens": 683
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.62,
+   "Herbal(hand2)": 0.21,
+   "Stars(hand3)": 0.0,
+   "tokens": 883
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.84,
+   "Herbal(hand2)": 0.57,
+   "Stars(hand3)": 0.0,
+   "tokens": 943
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.68,
+   "Herbal(hand2)": 0.64,
+   "Stars(hand3)": 0.0,
+   "tokens": 949
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.35,
+   "Herbal(hand2)": 0.72,
+   "Stars(hand3)": 0.0,
+   "tokens": 1480
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.57,
+   "Herbal(hand2)": 0.49,
+   "Stars(hand3)": 0.0,
+   "tokens": 244
+  }
+ },
+ "E2 ZL manuscript inner=False": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.44,
+   "Stars(hand3)": 0.14,
+   "tokens": 560
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.56,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.08,
+   "tokens": 1650
+  },
+  "-4 sheet N1 fRos": {
+   "Bio(hand2)": 0.58,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.03,
+   "tokens": 37
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.21,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.11,
+   "tokens": 293
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.69,
+   "Stars(hand3)": 0.67,
+   "tokens": 1431
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.65,
+   "Stars(hand3)": 0.38,
+   "tokens": 989
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.84,
+   "Stars(hand3)": 0.44,
+   "tokens": 1223
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.56,
+   "Stars(hand3)": 0.58,
+   "tokens": 1038
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.77,
+   "Stars(hand3)": 0.37,
+   "tokens": 1546
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.35,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.13,
+   "tokens": 391
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 0.92,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.64,
+   "tokens": 395
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.82,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.61,
+   "tokens": 565
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.62,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.43,
+   "tokens": 575
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.8,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.33,
+   "tokens": 418
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.55,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.26,
+   "tokens": 532
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.63,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.4,
+   "tokens": 378
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.72,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.32,
+   "tokens": 201
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.56,
+   "Stars(hand3)": 0.08,
+   "tokens": 1517
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.7,
+   "Herbal(hand2)": 0.44,
+   "Stars(hand3)": 0.0,
+   "tokens": 1327
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.67,
+   "Herbal(hand2)": 0.19,
+   "Stars(hand3)": 0.0,
+   "tokens": 1602
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.71,
+   "Herbal(hand2)": 0.44,
+   "Stars(hand3)": 0.0,
+   "tokens": 1898
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.63,
+   "Herbal(hand2)": 0.52,
+   "Stars(hand3)": 0.0,
+   "tokens": 1763
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.33,
+   "Herbal(hand2)": 0.55,
+   "Stars(hand3)": 0.0,
+   "tokens": 2254
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.57,
+   "Herbal(hand2)": 0.5,
+   "Stars(hand3)": 0.0,
+   "tokens": 459
+  }
+ },
+ "E2 ZL manuscript inner=True": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.58,
+   "Stars(hand3)": 0.17,
+   "tokens": 429
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.51,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.19,
+   "tokens": 1079
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.06,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.11,
+   "tokens": 193
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.75,
+   "Stars(hand3)": 0.73,
+   "tokens": 902
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.73,
+   "Stars(hand3)": 0.38,
+   "tokens": 650
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.84,
+   "Stars(hand3)": 0.37,
+   "tokens": 832
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.55,
+   "Stars(hand3)": 0.62,
+   "tokens": 728
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.85,
+   "Stars(hand3)": 0.38,
+   "tokens": 1021
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.32,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.19,
+   "tokens": 239
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 1.04,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.76,
+   "tokens": 252
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.83,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.65,
+   "tokens": 385
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.63,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.54,
+   "tokens": 348
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.93,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.49,
+   "tokens": 286
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.64,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.39,
+   "tokens": 320
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.55,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.39,
+   "tokens": 255
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.81,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.59,
+   "tokens": 119
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.69,
+   "Stars(hand3)": 0.09,
+   "tokens": 882
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.81,
+   "Herbal(hand2)": 0.51,
+   "Stars(hand3)": 0.0,
+   "tokens": 706
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.66,
+   "Herbal(hand2)": 0.17,
+   "Stars(hand3)": 0.0,
+   "tokens": 900
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.82,
+   "Herbal(hand2)": 0.56,
+   "Stars(hand3)": 0.0,
+   "tokens": 973
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.65,
+   "Herbal(hand2)": 0.62,
+   "Stars(hand3)": 0.0,
+   "tokens": 953
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.29,
+   "Herbal(hand2)": 0.64,
+   "Stars(hand3)": 0.0,
+   "tokens": 1526
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.62,
+   "Herbal(hand2)": 0.59,
+   "Stars(hand3)": 0.0,
+   "tokens": 256
+  }
+ },
+ "E2 en_culpeper inner=False": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.09,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.04,
+   "tokens": 497
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.08,
+   "Stars(hand3)": 0.02,
+   "tokens": 1557
+  },
+  "-4 sheet N1 fRos": {
+   "Bio(hand2)": 0.09,
+   "Herbal(hand2)": 0.08,
+   "Stars(hand3)": 0.0,
+   "tokens": 28
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.01,
+   "Herbal(hand2)": 0.2,
+   "Stars(hand3)": 0.0,
+   "tokens": 287
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.03,
+   "Herbal(hand2)": 0.01,
+   "Stars(hand3)": 0.0,
+   "tokens": 1295
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.1,
+   "Stars(hand3)": 0.04,
+   "tokens": 989
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.05,
+   "Stars(hand3)": 0.03,
+   "tokens": 1212
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.15,
+   "Stars(hand3)": 0.06,
+   "tokens": 939
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.08,
+   "Stars(hand3)": 0.05,
+   "tokens": 1440
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.09,
+   "Herbal(hand2)": 0.2,
+   "Stars(hand3)": 0.0,
+   "tokens": 357
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 0.08,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.03,
+   "tokens": 334
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.12,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.05,
+   "tokens": 497
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.09,
+   "Herbal(hand2)": 0.05,
+   "Stars(hand3)": 0.0,
+   "tokens": 540
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.23,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.14,
+   "tokens": 396
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.15,
+   "Stars(hand3)": 0.02,
+   "tokens": 518
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.11,
+   "Stars(hand3)": 0.12,
+   "tokens": 351
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.12,
+   "Herbal(hand2)": 0.03,
+   "Stars(hand3)": 0.0,
+   "tokens": 202
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.08,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.02,
+   "tokens": 1427
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.04,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.04,
+   "tokens": 1351
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.06,
+   "Herbal(hand2)": 0.05,
+   "Stars(hand3)": 0.0,
+   "tokens": 1637
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.07,
+   "Herbal(hand2)": 0.02,
+   "Stars(hand3)": 0.0,
+   "tokens": 1951
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.09,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.07,
+   "tokens": 1741
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.01,
+   "tokens": 2247
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.13,
+   "Stars(hand3)": 0.03,
+   "tokens": 453
+  }
+ },
+ "E2 en_culpeper inner=True": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.1,
+   "Herbal(hand2)": 0.03,
+   "Stars(hand3)": 0.0,
+   "tokens": 370
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.14,
+   "Stars(hand3)": 0.02,
+   "tokens": 980
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.08,
+   "Stars(hand3)": 0.0,
+   "tokens": 185
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.02,
+   "Stars(hand3)": 0.01,
+   "tokens": 787
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.11,
+   "Stars(hand3)": 0.05,
+   "tokens": 645
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.03,
+   "Herbal(hand2)": 0.06,
+   "Stars(hand3)": 0.0,
+   "tokens": 819
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.15,
+   "Stars(hand3)": 0.07,
+   "tokens": 631
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.1,
+   "Stars(hand3)": 0.04,
+   "tokens": 909
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.04,
+   "Herbal(hand2)": 0.05,
+   "Stars(hand3)": 0.0,
+   "tokens": 215
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.04,
+   "Stars(hand3)": 0.01,
+   "tokens": 193
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.16,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.12,
+   "tokens": 324
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.06,
+   "Herbal(hand2)": 0.03,
+   "Stars(hand3)": 0.0,
+   "tokens": 313
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.23,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.18,
+   "tokens": 262
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.25,
+   "Stars(hand3)": 0.09,
+   "tokens": 298
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.19,
+   "Stars(hand3)": 0.16,
+   "tokens": 224
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.16,
+   "Herbal(hand2)": 0.09,
+   "Stars(hand3)": 0.0,
+   "tokens": 120
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.03,
+   "Herbal(hand2)": 0.07,
+   "Stars(hand3)": 0.0,
+   "tokens": 793
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.03,
+   "Herbal(hand2)": 0.02,
+   "Stars(hand3)": 0.0,
+   "tokens": 700
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.05,
+   "Herbal(hand2)": 0.08,
+   "Stars(hand3)": 0.0,
+   "tokens": 885
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.09,
+   "Herbal(hand2)": 0.05,
+   "Stars(hand3)": 0.0,
+   "tokens": 975
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.02,
+   "tokens": 915
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.05,
+   "Stars(hand3)": 0.01,
+   "tokens": 1499
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.16,
+   "Stars(hand3)": 0.03,
+   "tokens": 237
+  }
+ },
+ "E2 la_pliny inner=False": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.93,
+   "Stars(hand3)": 1.55,
+   "tokens": 630
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.38,
+   "Herbal(hand2)": 1.06,
+   "Stars(hand3)": 0.0,
+   "tokens": 1552
+  },
+  "-4 sheet N1 fRos": {
+   "Bio(hand2)": 0.67,
+   "Herbal(hand2)": 1.72,
+   "Stars(hand3)": 0.0,
+   "tokens": 35
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.15,
+   "Stars(hand3)": 1.25,
+   "tokens": 285
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.37,
+   "Stars(hand3)": 0.39,
+   "tokens": 1405
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.58,
+   "Stars(hand3)": 0.35,
+   "tokens": 1006
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.33,
+   "Stars(hand3)": 0.39,
+   "tokens": 1260
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.38,
+   "Stars(hand3)": 0.46,
+   "tokens": 920
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.35,
+   "Stars(hand3)": 0.53,
+   "tokens": 1387
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.54,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.96,
+   "tokens": 364
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 0.73,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 1.19,
+   "tokens": 326
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.51,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.95,
+   "tokens": 532
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.53,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.9,
+   "tokens": 544
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.4,
+   "Stars(hand3)": 1.08,
+   "tokens": 347
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.37,
+   "Herbal(hand2)": 0.94,
+   "Stars(hand3)": 0.0,
+   "tokens": 539
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.48,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 1.29,
+   "tokens": 361
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 1.02,
+   "Stars(hand3)": 1.52,
+   "tokens": 211
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.34,
+   "Herbal(hand2)": 0.79,
+   "Stars(hand3)": 0.0,
+   "tokens": 1409
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.37,
+   "Herbal(hand2)": 0.82,
+   "Stars(hand3)": 0.0,
+   "tokens": 1354
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.41,
+   "Herbal(hand2)": 0.86,
+   "Stars(hand3)": 0.0,
+   "tokens": 1640
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.42,
+   "Herbal(hand2)": 0.94,
+   "Stars(hand3)": 0.0,
+   "tokens": 1959
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.54,
+   "Herbal(hand2)": 1.08,
+   "Stars(hand3)": 0.0,
+   "tokens": 1724
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.48,
+   "Herbal(hand2)": 0.99,
+   "Stars(hand3)": 0.0,
+   "tokens": 2257
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.27,
+   "Herbal(hand2)": 0.78,
+   "Stars(hand3)": 0.0,
+   "tokens": 460
+  }
+ },
+ "E2 la_pliny inner=True": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.92,
+   "Stars(hand3)": 1.52,
+   "tokens": 493
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.37,
+   "Herbal(hand2)": 0.84,
+   "Stars(hand3)": 0.0,
+   "tokens": 984
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.3,
+   "Stars(hand3)": 1.17,
+   "tokens": 183
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.4,
+   "Stars(hand3)": 0.41,
+   "tokens": 892
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.45,
+   "Stars(hand3)": 0.32,
+   "tokens": 662
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.16,
+   "Stars(hand3)": 0.29,
+   "tokens": 865
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.28,
+   "Stars(hand3)": 0.37,
+   "tokens": 607
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.23,
+   "Stars(hand3)": 0.48,
+   "tokens": 857
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.47,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.77,
+   "tokens": 211
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 0.48,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.82,
+   "tokens": 190
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.49,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.83,
+   "tokens": 358
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.55,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.84,
+   "tokens": 319
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.57,
+   "Stars(hand3)": 0.86,
+   "tokens": 217
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.32,
+   "Herbal(hand2)": 0.76,
+   "Stars(hand3)": 0.0,
+   "tokens": 317
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.3,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.99,
+   "tokens": 226
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.84,
+   "Stars(hand3)": 1.39,
+   "tokens": 129
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.33,
+   "Herbal(hand2)": 0.59,
+   "Stars(hand3)": 0.0,
+   "tokens": 778
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.37,
+   "Herbal(hand2)": 0.68,
+   "Stars(hand3)": 0.0,
+   "tokens": 714
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.3,
+   "Herbal(hand2)": 0.6,
+   "Stars(hand3)": 0.0,
+   "tokens": 862
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.45,
+   "Herbal(hand2)": 0.82,
+   "Stars(hand3)": 0.0,
+   "tokens": 984
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.39,
+   "Herbal(hand2)": 0.79,
+   "Stars(hand3)": 0.0,
+   "tokens": 895
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.42,
+   "Herbal(hand2)": 0.75,
+   "Stars(hand3)": 0.0,
+   "tokens": 1506
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.24,
+   "Herbal(hand2)": 0.48,
+   "Stars(hand3)": 0.0,
+   "tokens": 243
+  }
+ },
+ "E2 naibbe_pliny inner=False": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.05,
+   "Herbal(hand2)": 0.1,
+   "Stars(hand3)": 0.0,
+   "tokens": 533
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.06,
+   "Stars(hand3)": 0.04,
+   "tokens": 1577
+  },
+  "-4 sheet N1 fRos": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.01,
+   "Stars(hand3)": 0.01,
+   "tokens": 34
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.07,
+   "Stars(hand3)": 0.02,
+   "tokens": 301
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.01,
+   "Stars(hand3)": 0.01,
+   "tokens": 1318
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.03,
+   "Herbal(hand2)": 0.02,
+   "Stars(hand3)": 0.0,
+   "tokens": 995
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.02,
+   "Stars(hand3)": 0.0,
+   "tokens": 1207
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.04,
+   "Stars(hand3)": 0.03,
+   "tokens": 924
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.01,
+   "Herbal(hand2)": 0.01,
+   "Stars(hand3)": 0.0,
+   "tokens": 1452
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.04,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.04,
+   "tokens": 367
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 0.06,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.05,
+   "tokens": 334
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.05,
+   "tokens": 503
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.01,
+   "Herbal(hand2)": 0.01,
+   "Stars(hand3)": 0.0,
+   "tokens": 550
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.02,
+   "Stars(hand3)": 0.02,
+   "tokens": 388
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.04,
+   "Stars(hand3)": 0.03,
+   "tokens": 512
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.03,
+   "Stars(hand3)": 0.0,
+   "tokens": 377
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.07,
+   "Stars(hand3)": 0.01,
+   "tokens": 203
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.02,
+   "tokens": 1453
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.05,
+   "Stars(hand3)": 0.02,
+   "tokens": 1359
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.02,
+   "Stars(hand3)": 0.0,
+   "tokens": 1618
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.07,
+   "Stars(hand3)": 0.0,
+   "tokens": 1907
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.01,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.02,
+   "tokens": 1716
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.04,
+   "Stars(hand3)": 0.0,
+   "tokens": 2251
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.01,
+   "Stars(hand3)": 0.06,
+   "tokens": 459
+  }
+ },
+ "E2 naibbe_pliny inner=True": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.04,
+   "Herbal(hand2)": 0.12,
+   "Stars(hand3)": 0.0,
+   "tokens": 405
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.03,
+   "Stars(hand3)": 0.03,
+   "tokens": 1002
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.04,
+   "Herbal(hand2)": 0.14,
+   "Stars(hand3)": 0.0,
+   "tokens": 194
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.01,
+   "Stars(hand3)": 0.03,
+   "tokens": 802
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.03,
+   "Herbal(hand2)": 0.06,
+   "Stars(hand3)": 0.0,
+   "tokens": 644
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.09,
+   "Stars(hand3)": 0.02,
+   "tokens": 813
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.05,
+   "Stars(hand3)": 0.01,
+   "tokens": 612
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.04,
+   "Herbal(hand2)": 0.03,
+   "Stars(hand3)": 0.0,
+   "tokens": 928
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.08,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.01,
+   "tokens": 216
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 0.07,
+   "Herbal(hand2)": 0.02,
+   "Stars(hand3)": 0.0,
+   "tokens": 194
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.04,
+   "Stars(hand3)": 0.06,
+   "tokens": 327
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.03,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.04,
+   "tokens": 322
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.08,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.05,
+   "tokens": 255
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.08,
+   "Stars(hand3)": 0.0,
+   "tokens": 294
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.06,
+   "Stars(hand3)": 0.03,
+   "tokens": 245
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.01,
+   "Herbal(hand2)": 0.11,
+   "Stars(hand3)": 0.0,
+   "tokens": 118
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.03,
+   "Stars(hand3)": 0.03,
+   "tokens": 826
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.06,
+   "Stars(hand3)": 0.0,
+   "tokens": 711
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.01,
+   "Herbal(hand2)": 0.01,
+   "Stars(hand3)": 0.0,
+   "tokens": 871
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.06,
+   "Stars(hand3)": 0.01,
+   "tokens": 948
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.01,
+   "tokens": 892
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.04,
+   "Stars(hand3)": 0.0,
+   "tokens": 1504
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.05,
+   "Stars(hand3)": 0.05,
+   "tokens": 245
+  }
+ },
+ "E2 v12 inner=False": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.31,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.16,
+   "tokens": 519
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.04,
+   "tokens": 1636
+  },
+  "-4 sheet N1 fRos": {
+   "Bio(hand2)": 0.3,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.16,
+   "tokens": 38
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.17,
+   "Herbal(hand2)": 0.07,
+   "Stars(hand3)": 0.0,
+   "tokens": 302
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.04,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.01,
+   "tokens": 1410
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.3,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.19,
+   "tokens": 996
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.05,
+   "Stars(hand3)": 0.09,
+   "tokens": 1207
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.05,
+   "Stars(hand3)": 0.13,
+   "tokens": 1037
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.11,
+   "Herbal(hand2)": 0.01,
+   "Stars(hand3)": 0.0,
+   "tokens": 1552
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.01,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.01,
+   "tokens": 392
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.06,
+   "tokens": 377
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.07,
+   "tokens": 525
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.09,
+   "Stars(hand3)": 0.15,
+   "tokens": 579
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.29,
+   "Stars(hand3)": 0.2,
+   "tokens": 414
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.07,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.03,
+   "tokens": 491
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.1,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.1,
+   "tokens": 397
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.01,
+   "Herbal(hand2)": 0.01,
+   "Stars(hand3)": 0.0,
+   "tokens": 201
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.12,
+   "Stars(hand3)": 0.03,
+   "tokens": 1453
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.04,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.13,
+   "tokens": 1369
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.05,
+   "Herbal(hand2)": 0.09,
+   "Stars(hand3)": 0.0,
+   "tokens": 1614
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.05,
+   "Herbal(hand2)": 0.08,
+   "Stars(hand3)": 0.0,
+   "tokens": 1913
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.01,
+   "Stars(hand3)": 0.1,
+   "tokens": 1619
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.01,
+   "Herbal(hand2)": 0.08,
+   "Stars(hand3)": 0.0,
+   "tokens": 2176
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.12,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.27,
+   "tokens": 474
+  }
+ },
+ "E2 v12 inner=True": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.39,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.25,
+   "tokens": 390
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.07,
+   "tokens": 1047
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.12,
+   "Herbal(hand2)": 0.07,
+   "Stars(hand3)": 0.0,
+   "tokens": 197
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.09,
+   "Herbal(hand2)": 0.09,
+   "Stars(hand3)": 0.0,
+   "tokens": 884
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.38,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.31,
+   "tokens": 657
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.06,
+   "Stars(hand3)": 0.08,
+   "tokens": 821
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.07,
+   "Stars(hand3)": 0.11,
+   "tokens": 717
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.16,
+   "Herbal(hand2)": 0.03,
+   "Stars(hand3)": 0.0,
+   "tokens": 1003
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.08,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.22,
+   "tokens": 239
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 0.07,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.16,
+   "tokens": 234
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.09,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.25,
+   "tokens": 350
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.12,
+   "Stars(hand3)": 0.13,
+   "tokens": 352
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.49,
+   "Stars(hand3)": 0.18,
+   "tokens": 276
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.05,
+   "Herbal(hand2)": 0.09,
+   "Stars(hand3)": 0.0,
+   "tokens": 281
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.08,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.18,
+   "tokens": 264
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.01,
+   "tokens": 118
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.17,
+   "Stars(hand3)": 0.02,
+   "tokens": 813
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.04,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.22,
+   "tokens": 737
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.04,
+   "Herbal(hand2)": 0.12,
+   "Stars(hand3)": 0.0,
+   "tokens": 864
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.04,
+   "Herbal(hand2)": 0.13,
+   "Stars(hand3)": 0.0,
+   "tokens": 957
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.07,
+   "Stars(hand3)": 0.11,
+   "tokens": 828
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.19,
+   "Stars(hand3)": 0.01,
+   "tokens": 1451
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.05,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.4,
+   "tokens": 260
+  }
+ },
+ "E2 v13 inner=False": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.09,
+   "Herbal(hand2)": 0.02,
+   "Stars(hand3)": 0.0,
+   "tokens": 548
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.1,
+   "Stars(hand3)": 0.03,
+   "tokens": 1616
+  },
+  "-4 sheet N1 fRos": {
+   "Bio(hand2)": 0.19,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.14,
+   "tokens": 36
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.26,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.14,
+   "tokens": 321
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.04,
+   "Herbal(hand2)": 0.12,
+   "Stars(hand3)": 0.0,
+   "tokens": 1392
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.01,
+   "Herbal(hand2)": 0.02,
+   "Stars(hand3)": 0.0,
+   "tokens": 1014
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.08,
+   "Stars(hand3)": 0.0,
+   "tokens": 1213
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.01,
+   "Herbal(hand2)": 0.01,
+   "Stars(hand3)": 0.0,
+   "tokens": 1000
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.16,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.19,
+   "tokens": 1523
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.05,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.15,
+   "tokens": 383
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.07,
+   "Stars(hand3)": 0.23,
+   "tokens": 366
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.01,
+   "tokens": 531
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.03,
+   "Stars(hand3)": 0.0,
+   "tokens": 592
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.1,
+   "Herbal(hand2)": 0.12,
+   "Stars(hand3)": 0.0,
+   "tokens": 406
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.14,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.29,
+   "tokens": 528
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.18,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.25,
+   "tokens": 405
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.26,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.46,
+   "tokens": 217
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.07,
+   "Herbal(hand2)": 0.06,
+   "Stars(hand3)": 0.0,
+   "tokens": 1460
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.12,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.06,
+   "tokens": 1369
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.09,
+   "Stars(hand3)": 0.07,
+   "tokens": 1624
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.04,
+   "Stars(hand3)": 0.04,
+   "tokens": 1927
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.08,
+   "Stars(hand3)": 0.01,
+   "tokens": 1706
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.07,
+   "Stars(hand3)": 0.02,
+   "tokens": 2280
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.1,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.01,
+   "tokens": 458
+  }
+ },
+ "E2 v13 inner=True": {
+  "-2 sheet M2 f76r": {
+   "Bio(hand2)": 0.09,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.01,
+   "tokens": 418
+  },
+  "-2 sheet N1 f85r1": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.1,
+   "Stars(hand3)": 0.0,
+   "tokens": 1032
+  },
+  "-5 sheet H1 f66r": {
+   "Bio(hand2)": 0.28,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.14,
+   "tokens": 211
+  },
+  "Bio2 sheet M1 f75r": {
+   "Bio(hand2)": 0.11,
+   "Herbal(hand2)": 0.14,
+   "Stars(hand3)": 0.0,
+   "tokens": 872
+  },
+  "Bio2 sheet M2 f76v": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.06,
+   "Stars(hand3)": 0.02,
+   "tokens": 655
+  },
+  "Bio2 sheet M3 f77r": {
+   "Bio(hand2)": 0.03,
+   "Herbal(hand2)": 0.09,
+   "Stars(hand3)": 0.0,
+   "tokens": 823
+  },
+  "Bio2 sheet M4 f78r": {
+   "Bio(hand2)": 0.08,
+   "Herbal(hand2)": 0.04,
+   "Stars(hand3)": 0.0,
+   "tokens": 685
+  },
+  "Bio2 sheet M5 f79r": {
+   "Bio(hand2)": 0.21,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.28,
+   "tokens": 983
+  },
+  "Herbal2 sheet D2 f26r": {
+   "Bio(hand2)": 0.04,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.18,
+   "tokens": 232
+  },
+  "Herbal2 sheet E1 f33r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.14,
+   "Stars(hand3)": 0.31,
+   "tokens": 225
+  },
+  "Herbal2 sheet E2 f34r": {
+   "Bio(hand2)": 0.07,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.1,
+   "tokens": 349
+  },
+  "Herbal2 sheet F3 f43r": {
+   "Bio(hand2)": 0.02,
+   "Herbal(hand2)": 0.07,
+   "Stars(hand3)": 0.0,
+   "tokens": 354
+  },
+  "Herbal2 sheet G2 f50r": {
+   "Bio(hand2)": 0.13,
+   "Herbal(hand2)": 0.22,
+   "Stars(hand3)": 0.0,
+   "tokens": 268
+  },
+  "Herbal3 sheet Q2 f94r": {
+   "Bio(hand2)": 0.2,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.44,
+   "tokens": 310
+  },
+  "Herbal5 sheet F1 f41r": {
+   "Bio(hand2)": 0.23,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.32,
+   "tokens": 273
+  },
+  "Herbal5 sheet H1 f57r": {
+   "Bio(hand2)": 0.3,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.69,
+   "tokens": 126
+  },
+  "Stars3 sheet T1 f103r": {
+   "Bio(hand2)": 0.12,
+   "Herbal(hand2)": 0.03,
+   "Stars(hand3)": 0.0,
+   "tokens": 805
+  },
+  "Stars3 sheet T2 f104r": {
+   "Bio(hand2)": 0.13,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.11,
+   "tokens": 727
+  },
+  "Stars3 sheet T3 f105r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.14,
+   "Stars(hand3)": 0.1,
+   "tokens": 874
+  },
+  "Stars3 sheet T4 f106r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.11,
+   "Stars(hand3)": 0.08,
+   "tokens": 940
+  },
+  "Stars3 sheet T5 f107r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.13,
+   "Stars(hand3)": 0.04,
+   "tokens": 890
+  },
+  "Stars3 sheet T6 f108r": {
+   "Bio(hand2)": 0.0,
+   "Herbal(hand2)": 0.06,
+   "Stars(hand3)": 0.04,
+   "tokens": 1536
+  },
+  "Stars@ sheet T2 f115r": {
+   "Bio(hand2)": 0.13,
+   "Herbal(hand2)": 0.0,
+   "Stars(hand3)": 0.01,
+   "tokens": 244
+  }
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "IT_A_lag1": {
+  "lag1": [
+   0.0167,
+   0.0105,
+   0.0228,
+   5312
+  ],
+  "same_page": 0.0405
+ },
+ "IT_A_lag1_long_words": {
+  "lag1": [
+   0.0075,
+   0.0026,
+   0.0124,
+   5312
+  ],
+  "same_page": 0.0354
+ },
+ "IT_A_qo_after_gap": {
+  "ci": [
+   0.071,
+   0.315
+  ],
+  "expected": 48.7,
+  "gaps": 533,
+  "observed": 9,
+  "pages": 79,
+  "ratio": 0.185
+ },
+ "IT_B_lag1": {
+  "lag1": [
+   0.0093,
+   0.0064,
+   0.0128,
+   14893
+  ],
+  "same_page": 0.0378
+ },
+ "IT_B_lag1_long_words": {
+  "lag1": [
+   0.0038,
+   0.0011,
+   0.0073,
+   14893
+  ],
+  "same_page": 0.0331
+ },
+ "IT_B_qo_after_gap": {
+  "ci": [
+   0.367,
+   0.912
+  ],
+  "expected": 30.3,
+  "gaps": 209,
+  "observed": 17,
+  "pages": 27,
+  "ratio": 0.56
+ },
+ "ZL_A_lag1": {
+  "lag1": [
+   0.0146,
+   0.0079,
+   0.0197,
+   5535
+  ],
+  "same_page": 0.044
+ },
+ "ZL_A_lag1_long_words": {
+  "lag1": [
+   0.0033,
+   -0.0027,
+   0.0085,
+   5535
+  ],
+  "same_page": 0.0359
+ },
+ "ZL_A_qo_after_gap": {
+  "ci": [
+   0.064,
+   0.285
+  ],
+  "expected": 41.7,
+  "gaps": 477,
+  "observed": 7,
+  "pages": 77,
+  "ratio": 0.168
+ },
+ "ZL_B_lag1": {
+  "lag1": [
+   0.0095,
+   0.0056,
+   0.013,
+   15085
+  ],
+  "same_page": 0.0391
+ },
+ "ZL_B_lag1_long_words": {
+  "lag1": [
+   0.0029,
+   -0.001,
+   0.0062,
+   15085
+  ],
+  "same_page": 0.0332
+ },
+ "ZL_B_qo_after_gap": {
+  "ci": [
+   0.32,
+   0.782
+  ],
+  "expected": 31.5,
+  "gaps": 210,
+  "observed": 16,
+  "pages": 26,
+  "ratio": 0.508
+ },
+ "ar_avicenna_ا_after_gap": {
+  "ci": [
+   1.247,
+   1.629
+  ],
+  "expected": 149.0,
+  "gaps": 748,
+  "observed": 214,
+  "pages": 111,
+  "ratio": 1.437
+ },
+ "en_culpeper_herbal_t_after_gap": {
+  "ci": [
+   0.698,
+   0.969
+  ],
+  "expected": 129.8,
+  "gaps": 748,
+  "observed": 107,
+  "pages": 111,
+  "ratio": 0.824
+ },
+ "it_dante_c_after_gap": {
+  "ci": [
+   0.939,
+   1.363
+  ],
+  "expected": 88.3,
+  "gaps": 748,
+  "observed": 101,
+  "pages": 111,
+  "ratio": 1.143
+ },
+ "la_macer_herbal_e_after_gap": {
+  "ci": [
+   0.309,
+   0.802
+  ],
+  "expected": 45.4,
+  "gaps": 616,
+  "observed": 24,
+  "pages": 88,
+  "ratio": 0.529
+ }
+}

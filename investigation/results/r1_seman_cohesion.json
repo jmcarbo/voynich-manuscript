@@ -1,0 +1,451 @@
+{
+ "A IT bio": {
+  "effect": -0.0063,
+  "n": 107,
+  "p": 0.681,
+  "panel_boot": [
+   0.001,
+   0.026
+  ],
+  "panels": 8,
+  "z": -0.5
+ },
+ "A IT pharma": {
+  "effect": 0.0132,
+  "n": 218,
+  "p": 0.008,
+  "panel_boot": [
+   -0.001,
+   0.035
+  ],
+  "panels": 13,
+  "z": 2.9
+ },
+ "A IT zodiac": {
+  "effect": 0.0351,
+  "n": 296,
+  "p": 0.002,
+  "panel_boot": [
+   0.025,
+   0.061
+  ],
+  "panels": 12,
+  "z": 11.5
+ },
+ "A MSG artusi running text": {
+  "effect": 0.003,
+  "n": 296,
+  "p": 0.138,
+  "panel_boot": [
+   -0.011,
+   0.01
+  ],
+  "panels": 12,
+  "z": 1.1
+ },
+ "A MSG naibbe running text": {
+  "effect": -0.0,
+  "n": 296,
+  "p": 0.487,
+  "panel_boot": [
+   -0.012,
+   0.019
+  ],
+  "panels": 12,
+  "z": -0.0
+ },
+ "A MSG proper names in text order": {
+  "effect": 0.0006,
+  "n": 296,
+  "p": 0.363,
+  "panel_boot": [
+   -0.004,
+   0.02
+  ],
+  "panels": 12,
+  "z": 0.4
+ },
+ "A NONE timm running text": {
+  "effect": 0.0245,
+  "n": 296,
+  "p": 0.002,
+  "panel_boot": [
+   0.006,
+   0.045
+  ],
+  "panels": 12,
+  "z": 5.7
+ },
+ "A Voynich herbal A running text": {
+  "effect": 0.0129,
+  "n": 296,
+  "p": 0.002,
+  "panel_boot": [
+   -0.005,
+   0.024
+  ],
+  "panels": 12,
+  "z": 3.3
+ },
+ "A Voynich stars running text": {
+  "effect": 0.016,
+  "n": 296,
+  "p": 0.002,
+  "panel_boot": [
+   0.004,
+   0.06
+  ],
+  "panels": 12,
+  "z": 4.5
+ },
+ "A ZL bio": {
+  "effect": -0.0087,
+  "n": 106,
+  "p": 0.739,
+  "panel_boot": [
+   -0.014,
+   0.034
+  ],
+  "panels": 8,
+  "z": -0.7
+ },
+ "A ZL pharma": {
+  "effect": 0.0158,
+  "n": 216,
+  "p": 0.004,
+  "panel_boot": [
+   0.002,
+   0.041
+  ],
+  "panels": 13,
+  "z": 3.4
+ },
+ "A ZL zodiac": {
+  "effect": 0.0366,
+  "n": 291,
+  "p": 0.002,
+  "panel_boot": [
+   0.026,
+   0.06
+  ],
+  "panels": 12,
+  "z": 11.1
+ },
+ "B IT same-sign pairs": {
+  "Aries f70v1-f71r": 0.1,
+  "Taurus f71v-f72r1": 0.021,
+  "other adjacent": [
+   0.064,
+   0.035,
+   0.056,
+   0.027,
+   -0.032,
+   0.004,
+   0.026,
+   0.024,
+   -0.001
+  ]
+ },
+ "B IT style by panel": {
+  "f70v1": {
+   "al/ar in it": 0.6,
+   "ee/ed/eo": 0.13,
+   "ends y": 0.47,
+   "ok": 0.2,
+   "ot": 0.67
+  },
+  "f70v2": {
+   "al/ar in it": 0.6,
+   "ee/ed/eo": 0.1,
+   "ends y": 0.37,
+   "ok": 0.3,
+   "ot": 0.5
+  },
+  "f71r": {
+   "al/ar in it": 0.73,
+   "ee/ed/eo": 0.4,
+   "ends y": 0.47,
+   "ok": 0.13,
+   "ot": 0.8
+  },
+  "f71v": {
+   "al/ar in it": 0.67,
+   "ee/ed/eo": 0.0,
+   "ends y": 0.4,
+   "ok": 0.2,
+   "ot": 0.33
+  },
+  "f72r1": {
+   "al/ar in it": 0.67,
+   "ee/ed/eo": 0.07,
+   "ends y": 0.47,
+   "ok": 0.13,
+   "ot": 0.4
+  },
+  "f72r2": {
+   "al/ar in it": 0.69,
+   "ee/ed/eo": 0.1,
+   "ends y": 0.45,
+   "ok": 0.55,
+   "ot": 0.28
+  },
+  "f72r3": {
+   "al/ar in it": 0.57,
+   "ee/ed/eo": 0.23,
+   "ends y": 0.27,
+   "ok": 0.03,
+   "ot": 0.07
+  },
+  "f72v1": {
+   "al/ar in it": 0.1,
+   "ee/ed/eo": 0.63,
+   "ends y": 0.63,
+   "ok": 0.3,
+   "ot": 0.1
+  },
+  "f72v2": {
+   "al/ar in it": 0.2,
+   "ee/ed/eo": 0.7,
+   "ends y": 0.47,
+   "ok": 0.23,
+   "ot": 0.03
+  },
+  "f72v3": {
+   "al/ar in it": 0.21,
+   "ee/ed/eo": 0.39,
+   "ends y": 0.68,
+   "ok": 0.32,
+   "ot": 0.21
+  },
+  "f73r": {
+   "al/ar in it": 0.28,
+   "ee/ed/eo": 0.38,
+   "ends y": 0.62,
+   "ok": 0.34,
+   "ot": 0.24
+  },
+  "f73v": {
+   "al/ar in it": 0.13,
+   "ee/ed/eo": 0.6,
+   "ends y": 0.53,
+   "ok": 0.23,
+   "ot": 0.1
+  }
+ },
+ "B IT zodiac": {
+  "by_distance": {
+   "1": 0.029,
+   "2": 0.024,
+   "3": 0.007,
+   "4": -0.01,
+   "5": -0.005,
+   "6": -0.019,
+   "7": -0.023,
+   "8": -0.02,
+   "9": -0.015,
+   "10": -0.022,
+   "11": -0.06
+  },
+  "p": 0.004,
+  "r": -0.48
+ },
+ "B NONE timm": {
+  "by_distance": {
+   "1": 0.009,
+   "2": -0.005,
+   "3": -0.003,
+   "4": -0.006,
+   "5": -0.008,
+   "6": -0.01,
+   "7": -0.01,
+   "8": 0.001,
+   "9": 0.002,
+   "10": -0.001,
+   "11": -0.011
+  },
+  "p": 0.2054,
+  "r": -0.12
+ },
+ "B ZL same-sign pairs": {
+  "Aries f70v1-f71r": 0.095,
+  "Taurus f71v-f72r1": 0.039,
+  "other adjacent": [
+   0.07,
+   0.036,
+   0.066,
+   0.025,
+   -0.027,
+   0.006,
+   0.02,
+   0.025,
+   0.009
+  ]
+ },
+ "B ZL style by panel": {
+  "f70v1": {
+   "al/ar in it": 0.73,
+   "ee/ed/eo": 0.13,
+   "ends y": 0.47,
+   "ok": 0.2,
+   "ot": 0.67
+  },
+  "f70v2": {
+   "al/ar in it": 0.66,
+   "ee/ed/eo": 0.1,
+   "ends y": 0.34,
+   "ok": 0.28,
+   "ot": 0.52
+  },
+  "f71r": {
+   "al/ar in it": 0.73,
+   "ee/ed/eo": 0.4,
+   "ends y": 0.47,
+   "ok": 0.13,
+   "ot": 0.8
+  },
+  "f71v": {
+   "al/ar in it": 0.73,
+   "ee/ed/eo": 0.0,
+   "ends y": 0.4,
+   "ok": 0.13,
+   "ot": 0.4
+  },
+  "f72r1": {
+   "al/ar in it": 0.67,
+   "ee/ed/eo": 0.07,
+   "ends y": 0.53,
+   "ok": 0.13,
+   "ot": 0.4
+  },
+  "f72r2": {
+   "al/ar in it": 0.69,
+   "ee/ed/eo": 0.07,
+   "ends y": 0.45,
+   "ok": 0.55,
+   "ot": 0.28
+  },
+  "f72r3": {
+   "al/ar in it": 0.62,
+   "ee/ed/eo": 0.24,
+   "ends y": 0.28,
+   "ok": 0.03,
+   "ot": 0.03
+  },
+  "f72v1": {
+   "al/ar in it": 0.15,
+   "ee/ed/eo": 0.67,
+   "ends y": 0.59,
+   "ok": 0.3,
+   "ot": 0.11
+  },
+  "f72v2": {
+   "al/ar in it": 0.21,
+   "ee/ed/eo": 0.66,
+   "ends y": 0.52,
+   "ok": 0.21,
+   "ot": 0.07
+  },
+  "f72v3": {
+   "al/ar in it": 0.38,
+   "ee/ed/eo": 0.34,
+   "ends y": 0.66,
+   "ok": 0.34,
+   "ot": 0.21
+  },
+  "f73r": {
+   "al/ar in it": 0.3,
+   "ee/ed/eo": 0.5,
+   "ends y": 0.67,
+   "ok": 0.3,
+   "ot": 0.27
+  },
+  "f73v": {
+   "al/ar in it": 0.14,
+   "ee/ed/eo": 0.66,
+   "ends y": 0.55,
+   "ok": 0.24,
+   "ot": 0.14
+  }
+ },
+ "B ZL zodiac": {
+  "by_distance": {
+   "1": 0.033,
+   "2": 0.027,
+   "3": 0.011,
+   "4": -0.006,
+   "5": -0.009,
+   "6": -0.019,
+   "7": -0.026,
+   "8": -0.03,
+   "9": -0.019,
+   "10": -0.036,
+   "11": -0.063
+  },
+  "p": 0.002,
+  "r": -0.53
+ },
+ "C IT bio exact": {
+  "labels": 1.21,
+  "p_labels_higher": 0.377,
+  "page_words": [
+   1.18,
+   0.1
+  ]
+ },
+ "C IT bio one_edit": {
+  "labels": 1.24,
+  "p_labels_higher": 0.016,
+  "page_words": [
+   1.11,
+   0.04
+  ]
+ },
+ "C IT pharma exact": {
+  "labels": 1.03,
+  "p_labels_higher": 1.0,
+  "page_words": [
+   1.4,
+   0.11
+  ]
+ },
+ "C IT pharma one_edit": {
+  "labels": 1.06,
+  "p_labels_higher": 1.0,
+  "page_words": [
+   1.27,
+   0.07
+  ]
+ },
+ "C ZL bio exact": {
+  "labels": 1.24,
+  "p_labels_higher": 0.115,
+  "page_words": [
+   1.12,
+   0.1
+  ]
+ },
+ "C ZL bio one_edit": {
+  "labels": 1.24,
+  "p_labels_higher": 0.016,
+  "page_words": [
+   1.1,
+   0.04
+  ]
+ },
+ "C ZL pharma exact": {
+  "labels": 0.83,
+  "p_labels_higher": 1.0,
+  "page_words": [
+   1.37,
+   0.13
+  ]
+ },
+ "C ZL pharma one_edit": {
+  "labels": 1.03,
+  "p_labels_higher": 1.0,
+  "page_words": [
+   1.25,
+   0.07
+  ]
+ }
+}

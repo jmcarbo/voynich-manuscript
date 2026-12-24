@@ -1,0 +1,758 @@
+{
+ "IT": {
+  "first word, A1": {
+   "MI excess bits, z": [
+    0.175,
+    15.5
+   ],
+   "expected": 118.5,
+   "pairs": 957,
+   "ratio": 0.44,
+   "same": 52,
+   "z": -7.4
+  },
+  "first word, B2": {
+   "MI excess bits, z": [
+    0.158,
+    12.5
+   ],
+   "expected": 143.4,
+   "pairs": 854,
+   "ratio": 0.61,
+   "same": 87,
+   "z": -5.9
+  },
+  "first word, B3": {
+   "MI excess bits, z": [
+    0.069,
+    3.8
+   ],
+   "expected": 92.2,
+   "pairs": 523,
+   "ratio": 0.79,
+   "same": 73,
+   "z": -2.6
+  },
+  "first word, Bx": {
+   "MI excess bits, z": [
+    0.071,
+    1.0
+   ],
+   "expected": 11.0,
+   "pairs": 80,
+   "ratio": 0.82,
+   "same": 9,
+   "z": -0.7
+  },
+  "first word, distance 1": {
+   "MI excess bits, z": [
+    0.11,
+    20.7
+   ],
+   "expected": 378.4,
+   "pairs": 2516,
+   "ratio": 0.6,
+   "same": 227,
+   "z": -9.4
+  },
+  "first word, distance 2": {
+   "MI excess bits, z": [
+    0.026,
+    4.2
+   ],
+   "expected": 305.5,
+   "pairs": 1854,
+   "ratio": 1.21,
+   "same": 369,
+   "z": 4.2
+  },
+  "first word, distance 3": {
+   "MI excess bits, z": [
+    -0.001,
+    -0.1
+   ],
+   "expected": 224.1,
+   "pairs": 1360,
+   "ratio": 1.05,
+   "same": 236,
+   "z": 1.0
+  },
+  "first word, distance 4": {
+   "MI excess bits, z": [
+    0.008,
+    0.8
+   ],
+   "expected": 168.4,
+   "pairs": 1011,
+   "ratio": 1.12,
+   "same": 188,
+   "z": 1.9
+  },
+  "first word, only lines 4 and later": {
+   "MI excess bits, z": [
+    0.134,
+    17.0
+   ],
+   "expected": 202.3,
+   "pairs": 1361,
+   "ratio": 0.55,
+   "same": 112,
+   "z": -8.2
+  },
+  "first word, sheets half 0": {
+   "MI excess bits, z": [
+    0.113,
+    14.6
+   ],
+   "expected": 190.4,
+   "pairs": 1316,
+   "ratio": 0.57,
+   "same": 109,
+   "z": -7.2
+  },
+  "first word, sheets half 1": {
+   "MI excess bits, z": [
+    0.108,
+    11.7
+   ],
+   "expected": 186.6,
+   "pairs": 1200,
+   "ratio": 0.63,
+   "same": 118,
+   "z": -6.3
+  },
+  "last glyph of last word, distance 1": {
+   "MI excess bits, z": [
+    -0.001,
+    -0.4
+   ],
+   "expected": 642.5,
+   "pairs": 2518,
+   "ratio": 1.0,
+   "same": 640,
+   "z": -0.1
+  },
+  "same class at distance 2: observed, first-order chain, permuted": [
+   369,
+   279.2,
+   305.5
+  ],
+  "second word, distance 1": {
+   "MI excess bits, z": [
+    0.018,
+    3.4
+   ],
+   "expected": 465.1,
+   "pairs": 2466,
+   "ratio": 1.1,
+   "same": 511,
+   "z": 2.9
+  },
+  "table, obs/exp (row = line above)": {
+   "ch": {
+    "ch": "0/6",
+    "d": "13/14",
+    "gal": "14/6",
+    "o": "16/13",
+    "q": "20/22",
+    "s": "8/10",
+    "sh": "2/6",
+    "y": "9/10"
+   },
+   "d": {
+    "ch": "10/17",
+    "d": "47/70",
+    "gal": "58/54",
+    "l": "15/10",
+    "o": "50/62",
+    "q": "122/89",
+    "s": "59/56",
+    "sh": "35/30",
+    "y": "75/82"
+   },
+   "gal": {
+    "ch": "5/7",
+    "d": "42/43",
+    "gal": "20/26",
+    "l": "4/6",
+    "o": "32/25",
+    "q": "18/31",
+    "s": "39/31",
+    "sh": "8/14",
+    "y": "57/44"
+   },
+   "l": {
+    "d": "5/7",
+    "gal": "9/6",
+    "o": "7/5",
+    "q": "6/6",
+    "y": "8/9"
+   },
+   "o": {
+    "ch": "14/15",
+    "d": "49/58",
+    "gal": "36/30",
+    "l": "7/8",
+    "o": "14/46",
+    "q": "125/86",
+    "rest": "2/5",
+    "s": "46/40",
+    "sh": "20/24",
+    "y": "79/81"
+   },
+   "q": {
+    "ch": "48/22",
+    "d": "65/65",
+    "gal": "10/29",
+    "l": "8/8",
+    "o": "71/64",
+    "q": "17/72",
+    "rest": "12/5",
+    "s": "58/55",
+    "sh": "49/26",
+    "y": "73/58"
+   },
+   "rest": {},
+   "s": {
+    "ch": "1/7",
+    "d": "50/50",
+    "gal": "33/31",
+    "l": "7/7",
+    "o": "19/26",
+    "q": "70/54",
+    "s": "60/60",
+    "sh": "11/20",
+    "y": "39/41"
+   },
+   "sh": {
+    "ch": "2/7",
+    "d": "24/20",
+    "gal": "18/11",
+    "o": "27/22",
+    "q": "28/23",
+    "s": "14/16",
+    "sh": "7/12",
+    "y": "24/20"
+   },
+   "y": {
+    "ch": "19/15",
+    "d": "112/82",
+    "gal": "39/42",
+    "l": "10/12",
+    "o": "88/62",
+    "q": "32/57",
+    "s": "26/40",
+    "sh": "24/24",
+    "y": "59/80"
+   }
+  }
+ },
+ "ZL": {
+  "first word, A1": {
+   "MI excess bits, z": [
+    0.177,
+    15.7
+   ],
+   "expected": 120.6,
+   "pairs": 967,
+   "ratio": 0.46,
+   "same": 55,
+   "z": -7.3
+  },
+  "first word, B2": {
+   "MI excess bits, z": [
+    0.147,
+    11.8
+   ],
+   "expected": 145.4,
+   "pairs": 851,
+   "ratio": 0.58,
+   "same": 85,
+   "z": -6.4
+  },
+  "first word, B3": {
+   "MI excess bits, z": [
+    0.081,
+    5.0
+   ],
+   "expected": 90.7,
+   "pairs": 519,
+   "ratio": 0.78,
+   "same": 71,
+   "z": -2.7
+  },
+  "first word, Bx": {
+   "MI excess bits, z": [
+    0.115,
+    1.7
+   ],
+   "expected": 11.8,
+   "pairs": 83,
+   "ratio": 0.76,
+   "same": 9,
+   "z": -1.0
+  },
+  "first word, distance 1": {
+   "MI excess bits, z": [
+    0.105,
+    19.8
+   ],
+   "expected": 381.4,
+   "pairs": 2525,
+   "ratio": 0.6,
+   "same": 227,
+   "z": -10.4
+  },
+  "first word, distance 2": {
+   "MI excess bits, z": [
+    0.023,
+    3.6
+   ],
+   "expected": 309.7,
+   "pairs": 1869,
+   "ratio": 1.22,
+   "same": 379,
+   "z": 4.8
+  },
+  "first word, distance 3": {
+   "MI excess bits, z": [
+    0.008,
+    1.0
+   ],
+   "expected": 226.2,
+   "pairs": 1378,
+   "ratio": 1.07,
+   "same": 241,
+   "z": 1.2
+  },
+  "first word, distance 4": {
+   "MI excess bits, z": [
+    0.01,
+    1.0
+   ],
+   "expected": 173.4,
+   "pairs": 1036,
+   "ratio": 1.08,
+   "same": 188,
+   "z": 1.4
+  },
+  "first word, only lines 4 and later": {
+   "MI excess bits, z": [
+    0.123,
+    15.8
+   ],
+   "expected": 206.3,
+   "pairs": 1375,
+   "ratio": 0.56,
+   "same": 115,
+   "z": -7.9
+  },
+  "first word, sheets half 0": {
+   "MI excess bits, z": [
+    0.109,
+    14.0
+   ],
+   "expected": 191.8,
+   "pairs": 1310,
+   "ratio": 0.57,
+   "same": 110,
+   "z": -7.7
+  },
+  "first word, sheets half 1": {
+   "MI excess bits, z": [
+    0.093,
+    10.3
+   ],
+   "expected": 189.4,
+   "pairs": 1215,
+   "ratio": 0.62,
+   "same": 117,
+   "z": -6.6
+  },
+  "last glyph of last word, distance 1": {
+   "MI excess bits, z": [
+    -0.002,
+    -0.4
+   ],
+   "expected": 636.3,
+   "pairs": 2499,
+   "ratio": 1.0,
+   "same": 636,
+   "z": -0.0
+  },
+  "same class at distance 2: observed, first-order chain, permuted": [
+   379,
+   281.1,
+   309.7
+  ],
+  "second word, distance 1": {
+   "MI excess bits, z": [
+    0.013,
+    2.4
+   ],
+   "expected": 460.2,
+   "pairs": 2494,
+   "ratio": 1.08,
+   "same": 499,
+   "z": 2.4
+  },
+  "table, obs/exp (row = line above)": {
+   "ch": {
+    "ch": "0/6",
+    "d": "14/14",
+    "gal": "14/6",
+    "o": "15/14",
+    "q": "20/21",
+    "s": "9/10",
+    "sh": "2/5",
+    "y": "10/10"
+   },
+   "d": {
+    "ch": "10/17",
+    "d": "48/71",
+    "gal": "59/56",
+    "l": "15/10",
+    "o": "50/61",
+    "q": "119/87",
+    "s": "58/57",
+    "sh": "36/32",
+    "y": "76/84"
+   },
+   "gal": {
+    "ch": "6/8",
+    "d": "45/45",
+    "gal": "23/29",
+    "l": "4/6",
+    "o": "34/26",
+    "q": "17/29",
+    "s": "39/33",
+    "sh": "8/13",
+    "y": "60/46"
+   },
+   "l": {
+    "d": "5/8",
+    "gal": "8/7",
+    "o": "7/6",
+    "q": "6/7",
+    "y": "9/9"
+   },
+   "o": {
+    "ch": "14/15",
+    "d": "47/59",
+    "gal": "38/31",
+    "l": "7/8",
+    "o": "13/48",
+    "q": "121/83",
+    "s": "47/42",
+    "sh": "21/25",
+    "y": "80/82"
+   },
+   "q": {
+    "ch": "47/22",
+    "d": "64/63",
+    "gal": "10/29",
+    "l": "9/8",
+    "o": "67/60",
+    "q": "16/70",
+    "s": "59/54",
+    "sh": "48/25",
+    "y": "70/57"
+   },
+   "rest": {},
+   "s": {
+    "ch": "1/8",
+    "d": "52/49",
+    "gal": "37/34",
+    "l": "8/6",
+    "o": "18/27",
+    "q": "70/52",
+    "s": "60/62",
+    "sh": "11/20",
+    "y": "42/40"
+   },
+   "sh": {
+    "ch": "2/7",
+    "d": "26/21",
+    "gal": "18/11",
+    "o": "28/22",
+    "q": "28/23",
+    "s": "15/17",
+    "sh": "7/12",
+    "y": "23/20"
+   },
+   "y": {
+    "ch": "20/15",
+    "d": "114/83",
+    "gal": "41/44",
+    "l": "10/12",
+    "o": "91/64",
+    "q": "33/57",
+    "s": "29/42",
+    "sh": "24/25",
+    "y": "59/80"
+   }
+  }
+ },
+ "controls, first word, distance 1": {
+  "ar_avicenna": {
+   "MI excess bits, z": [
+    0.008,
+    2.2
+   ],
+   "expected": 484.2,
+   "pairs": 2637,
+   "ratio": 1.01,
+   "same": 487,
+   "z": 0.2
+  },
+  "ar_quran": {
+   "MI excess bits, z": [
+    0.005,
+    1.4
+   ],
+   "expected": 388.0,
+   "pairs": 2637,
+   "ratio": 1.05,
+   "same": 406,
+   "z": 1.2
+  },
+  "cak_annals": {
+   "MI excess bits, z": [
+    0.003,
+    0.5
+   ],
+   "expected": 252.5,
+   "pairs": 1585,
+   "ratio": 0.93,
+   "same": 235,
+   "z": -1.6
+  },
+  "cu_marianus": {
+   "MI excess bits, z": [
+    -0.005,
+    -1.7
+   ],
+   "expected": 530.5,
+   "pairs": 2637,
+   "ratio": 1.02,
+   "same": 540,
+   "z": 0.6
+  },
+  "de_luther_nt": {
+   "MI excess bits, z": [
+    -0.003,
+    -0.8
+   ],
+   "expected": 412.9,
+   "pairs": 2637,
+   "ratio": 1.0,
+   "same": 414,
+   "z": 0.1
+  },
+  "en_culpeper_herbal": {
+   "MI excess bits, z": [
+    0.002,
+    0.7
+   ],
+   "expected": 476.5,
+   "pairs": 2637,
+   "ratio": 1.0,
+   "same": 476,
+   "z": -0.0
+  },
+  "fi_kalevala": {
+   "MI excess bits, z": [
+    0.0,
+    0.0
+   ],
+   "expected": 346.8,
+   "pairs": 2637,
+   "ratio": 0.99,
+   "same": 342,
+   "z": -0.3
+  },
+  "he_nt": {
+   "MI excess bits, z": [
+    -0.002,
+    -0.5
+   ],
+   "expected": 356.7,
+   "pairs": 2637,
+   "ratio": 0.99,
+   "same": 354,
+   "z": -0.2
+  },
+  "it_artusi_recipes": {
+   "MI excess bits, z": [
+    0.005,
+    1.4
+   ],
+   "expected": 472.9,
+   "pairs": 2637,
+   "ratio": 1.04,
+   "same": 490,
+   "z": 1.1
+  },
+  "it_dante": {
+   "MI excess bits, z": [
+    0.005,
+    1.6
+   ],
+   "expected": 402.7,
+   "pairs": 2637,
+   "ratio": 1.02,
+   "same": 412,
+   "z": 0.7
+  },
+  "it_pittura": {
+   "MI excess bits, z": [
+    -0.004,
+    -0.7
+   ],
+   "expected": 243.7,
+   "pairs": 1668,
+   "ratio": 0.92,
+   "same": 224,
+   "z": -1.6
+  },
+  "la_abbrev_pliny": {
+   "MI excess bits, z": [
+    0.001,
+    0.3
+   ],
+   "expected": 459.1,
+   "pairs": 2637,
+   "ratio": 1.03,
+   "same": 472,
+   "z": 0.8
+  },
+  "la_apicius_recipes": {
+   "MI excess bits, z": [
+    0.003,
+    0.7
+   ],
+   "expected": 449.4,
+   "pairs": 2538,
+   "ratio": 1.05,
+   "same": 472,
+   "z": 1.6
+  },
+  "la_pliny": {
+   "MI excess bits, z": [
+    0.002,
+    0.6
+   ],
+   "expected": 450.5,
+   "pairs": 2637,
+   "ratio": 1.11,
+   "same": 499,
+   "z": 3.2
+  },
+  "la_vulgate_nt": {
+   "MI excess bits, z": [
+    0.005,
+    1.7
+   ],
+   "expected": 407.5,
+   "pairs": 2637,
+   "ratio": 1.02,
+   "same": 416,
+   "z": 0.5
+  },
+  "mi_nt": {
+   "MI excess bits, z": [
+    -0.001,
+    -0.3
+   ],
+   "expected": 339.4,
+   "pairs": 2637,
+   "ratio": 1.03,
+   "same": 348,
+   "z": 0.6
+  },
+  "naibbe_pliny": {
+   "MI excess bits, z": [
+    0.001,
+    0.3
+   ],
+   "expected": 377.6,
+   "pairs": 2637,
+   "ratio": 1.13,
+   "same": 427,
+   "z": 3.2
+  },
+  "timm": {
+   "MI excess bits, z": [
+    -0.001,
+    -0.1
+   ],
+   "expected": 233.6,
+   "pairs": 1140,
+   "ratio": 1.07,
+   "same": 251,
+   "z": 1.9
+  },
+  "tl_nt": {
+   "MI excess bits, z": [
+    0.008,
+    2.5
+   ],
+   "expected": 325.6,
+   "pairs": 2637,
+   "ratio": 0.9,
+   "same": 294,
+   "z": -2.3
+  },
+  "tr_nt": {
+   "MI excess bits, z": [
+    0.005,
+    1.3
+   ],
+   "expected": 393.7,
+   "pairs": 2637,
+   "ratio": 1.03,
+   "same": 407,
+   "z": 0.9
+  },
+  "v12": {
+   "MI excess bits, z": [
+    0.096,
+    24.8
+   ],
+   "expected": 341.9,
+   "pairs": 2637,
+   "ratio": 0.53,
+   "same": 181,
+   "z": -12.1
+  },
+  "v13": {
+   "MI excess bits, z": [
+    0.073,
+    17.3
+   ],
+   "expected": 453.0,
+   "pairs": 2637,
+   "ratio": 1.34,
+   "same": 605,
+   "z": 9.6
+  },
+  "zh_pinyin_matthew": {
+   "MI excess bits, z": [
+    -0.005,
+    -1.3
+   ],
+   "expected": 402.0,
+   "pairs": 2413,
+   "ratio": 1.07,
+   "same": 432,
+   "z": 2.2
+  }
+ },
+ "natural texts: n, z range, ratio range": [
+  19,
+  -2.3,
+  3.2,
+  0.9,
+  1.11
+ ]
+}

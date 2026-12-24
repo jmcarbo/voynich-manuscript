@@ -1,0 +1,170 @@
+{
+ "form-context B": {
+  "IT": {
+   "full": 0.23,
+   "halves": 0.18,
+   "halves_sd": 0.027
+  },
+  "ZL": {
+   "full": 0.21,
+   "halves": 0.17,
+   "halves_sd": 0.028
+  },
+  "highest controls": [
+   [
+    0.2,
+    "la_apicius_recipes#2"
+   ],
+   [
+    0.18,
+    "v13"
+   ],
+   [
+    0.17,
+    "v12"
+   ],
+   [
+    0.09,
+    "it_artusi_recipes#1"
+   ]
+  ],
+  "v12": 0.16,
+  "v13": 0.19
+ },
+ "form-context H": {
+  "IT": {
+   "full": 0.1,
+   "halves": 0.06,
+   "halves_sd": 0.019
+  },
+  "ZL": {
+   "full": 0.09,
+   "halves": 0.06,
+   "halves_sd": 0.017
+  },
+  "highest controls": [
+   [
+    0.2,
+    "la_apicius_recipes#2"
+   ],
+   [
+    0.09,
+    "timm_paper"
+   ],
+   [
+    0.08,
+    "v13"
+   ],
+   [
+    0.07,
+    "tl_nt#1"
+   ]
+  ],
+  "v12": 0.05,
+  "v13": 0.08
+ },
+ "form-context S": {
+  "IT": {
+   "full": 0.33,
+   "halves": 0.21,
+   "halves_sd": 0.019
+  },
+  "ZL": {
+   "full": 0.32,
+   "halves": 0.2,
+   "halves_sd": 0.027
+  },
+  "highest controls": [
+   [
+    0.23,
+    "v13"
+   ],
+   [
+    0.15,
+    "v12"
+   ],
+   [
+    0.11,
+    "timm_paper"
+   ],
+   [
+    0.08,
+    "timm_s7"
+   ]
+  ],
+  "v12": 0.15,
+  "v13": 0.23
+ },
+ "transcription noise": {
+  "de_herbarium R2 at noise 0, x1, x2": [
+   8.55,
+   7.71,
+   6.77
+  ],
+  "en_culpeper_herbal R2 at noise 0, x1, x2": [
+   6.14,
+   5.65,
+   5.76
+  ],
+  "it_artusi_recipes R2 at noise 0, x1, x2": [
+   7.61,
+   7.01,
+   7.25
+  ],
+  "it_dante R2 at noise 0, x1, x2": [
+   5.37,
+   5.12,
+   4.6
+  ],
+  "la_macer_herbal R2 at noise 0, x1, x2": [
+   3.57,
+   3.38,
+   3.12
+  ],
+  "token disagreement ZL v IT, Herbal A": 0.061,
+  "tokens compared": 5346,
+  "twice-words of ZL also twice in IT": 0.65
+ },
+ "zodiac IT al/ar": {
+  "R2_linear": 0.68,
+  "best_step_R2": 0.94,
+  "slope_first_part": 0.0,
+  "slope_second": -0.009,
+  "step_before": "f72v3"
+ },
+ "zodiac IT ee/ed/eo": {
+  "R2_linear": 0.57,
+  "best_step_R2": 0.73,
+  "slope_first_part": 0.0,
+  "slope_second": 0.009,
+  "step_before": "f72v3"
+ },
+ "zodiac IT gradient": {
+  "across": 0.0,
+  "all": -0.48,
+  "mean_across": -0.024,
+  "mean_same_side": 0.03,
+  "within_first7_or_last5": -0.18
+ },
+ "zodiac ZL al/ar": {
+  "R2_linear": 0.76,
+  "best_step_R2": 0.91,
+  "slope_first_part": -0.009,
+  "slope_second": -0.039,
+  "step_before": "f72v3"
+ },
+ "zodiac ZL ee/ed/eo": {
+  "R2_linear": 0.64,
+  "best_step_R2": 0.8,
+  "slope_first_part": 0.016,
+  "slope_second": -0.017,
+  "step_before": "f72v2"
+ },
+ "zodiac ZL gradient": {
+  "across": -0.14,
+  "all": -0.53,
+  "mean_across": -0.026,
+  "mean_same_side": 0.032,
+  "within_first7_or_last5": -0.22
+ }
+}

@@ -1,0 +1,452 @@
+{
+ "IT Bio/2": {
+  "all": {
+   "null_mean": 1.01,
+   "null_sd": 0.11,
+   "p": 0.016,
+   "true": 1.48,
+   "z": 4.2
+  },
+  "near": {
+   "null_mean": 1.01,
+   "null_sd": 0.05,
+   "p": 0.016,
+   "true": 1.17,
+   "z": 3.1
+  },
+  "nearrare": {
+   "null_mean": 1.04,
+   "null_sd": 0.2,
+   "p": 0.016,
+   "true": 1.66,
+   "z": 3.1
+  },
+  "rare": {
+   "null_mean": 1.18,
+   "null_sd": 0.46,
+   "p": 0.065,
+   "true": 2.19,
+   "z": 2.2
+  }
+ },
+ "IT HerbalA/1": {
+  "all": {
+   "null_mean": 0.98,
+   "null_sd": 0.05,
+   "p": 0.032,
+   "true": 1.12,
+   "z": 2.8
+  },
+  "near": {
+   "null_mean": 0.99,
+   "null_sd": 0.03,
+   "p": 0.016,
+   "true": 1.22,
+   "z": 7.9
+  },
+  "nearrare": {
+   "null_mean": 1.0,
+   "null_sd": 0.07,
+   "p": 0.016,
+   "true": 1.33,
+   "z": 4.5
+  },
+  "rare": {
+   "null_mean": 1.05,
+   "null_sd": 0.21,
+   "p": 0.032,
+   "true": 1.55,
+   "z": 2.4
+  }
+ },
+ "IT HerbalB/2": {
+  "all": {
+   "null_mean": 1.0,
+   "null_sd": 0.09,
+   "p": 0.148,
+   "true": 1.13,
+   "z": 1.5
+  },
+  "near": {
+   "null_mean": 1.0,
+   "null_sd": 0.05,
+   "p": 0.164,
+   "true": 1.06,
+   "z": 1.3
+  },
+  "nearrare": {
+   "null_mean": 1.01,
+   "null_sd": 0.14,
+   "p": 0.049,
+   "true": 1.28,
+   "z": 1.9
+  },
+  "rare": {
+   "null_mean": 1.05,
+   "null_sd": 0.2,
+   "p": 0.607,
+   "true": 1.01,
+   "z": -0.2
+  }
+ },
+ "IT Stars/3 para": {
+  "all": {
+   "null_mean": 1.16,
+   "null_sd": 0.08,
+   "p": 0.016,
+   "true": 1.36,
+   "z": 2.5
+  },
+  "near": {
+   "null_mean": 1.08,
+   "null_sd": 0.05,
+   "p": 0.016,
+   "true": 1.21,
+   "z": 2.4
+  },
+  "nearrare": {
+   "null_mean": 0.9,
+   "null_sd": 0.08,
+   "p": 0.571,
+   "true": 0.88,
+   "z": -0.2
+  },
+  "rare": {
+   "null_mean": 0.93,
+   "null_sd": 0.18,
+   "p": 0.127,
+   "true": 1.16,
+   "z": 1.2
+  }
+ },
+ "MSG apicius recipes, 95 x page size": {
+  "all": {
+   "null_mean": 1.01,
+   "null_sd": 0.1,
+   "p": 0.016,
+   "true": 3.43,
+   "z": 24.8
+  },
+  "near": {
+   "null_mean": 1.01,
+   "null_sd": 0.12,
+   "p": 0.016,
+   "true": 1.43,
+   "z": 3.5
+  },
+  "nearrare": {
+   "null_mean": 1.03,
+   "null_sd": 0.22,
+   "p": 0.869,
+   "true": 0.82,
+   "z": -1.0
+  },
+  "rare": {
+   "null_mean": 1.04,
+   "null_sd": 0.16,
+   "p": 0.016,
+   "true": 1.74,
+   "z": 4.3
+  }
+ },
+ "MSG artusi recipes, 95 x page size": {
+  "all": {
+   "null_mean": 1.01,
+   "null_sd": 0.04,
+   "p": 0.016,
+   "true": 1.13,
+   "z": 3.2
+  },
+  "near": {
+   "null_mean": 1.0,
+   "null_sd": 0.03,
+   "p": 0.721,
+   "true": 0.99,
+   "z": -0.5
+  },
+  "nearrare": {
+   "null_mean": 1.01,
+   "null_sd": 0.16,
+   "p": 0.148,
+   "true": 1.21,
+   "z": 1.2
+  },
+  "rare": {
+   "null_mean": 1.01,
+   "null_sd": 0.16,
+   "p": 0.016,
+   "true": 1.98,
+   "z": 6.1
+  }
+ },
+ "MSG macer/plant page": {
+  "all": {
+   "null_mean": 1.01,
+   "null_sd": 0.08,
+   "p": 0.172,
+   "true": 1.1,
+   "z": 1.1
+  },
+  "near": {
+   "null_mean": 1.0,
+   "null_sd": 0.1,
+   "p": 0.125,
+   "true": 1.14,
+   "z": 1.4
+  },
+  "nearrare": {
+   "null_mean": 0.98,
+   "null_sd": 0.19,
+   "p": 0.031,
+   "true": 1.42,
+   "z": 2.3
+  },
+  "rare": {
+   "null_mean": 1.02,
+   "null_sd": 0.18,
+   "p": 0.5,
+   "true": 1.01,
+   "z": -0.0
+  }
+ },
+ "MSG naibbe_pliny HerbalA pages": {
+  "all": {
+   "null_mean": 1.01,
+   "null_sd": 0.05,
+   "p": 0.469,
+   "true": 1.02,
+   "z": 0.2
+  },
+  "near": {
+   "null_mean": 1.0,
+   "null_sd": 0.02,
+   "p": 0.312,
+   "true": 1.02,
+   "z": 0.7
+  },
+  "nearrare": {
+   "null_mean": 1.01,
+   "null_sd": 0.11,
+   "p": 0.781,
+   "true": 0.94,
+   "z": -0.6
+  },
+  "rare": {
+   "null_mean": 1.05,
+   "null_sd": 0.3,
+   "p": 0.344,
+   "true": 1.12,
+   "z": 0.2
+  }
+ },
+ "NONE timm HerbalA pages": {
+  "all": {
+   "null_mean": 0.99,
+   "null_sd": 0.04,
+   "p": 0.047,
+   "true": 1.08,
+   "z": 2.0
+  },
+  "near": {
+   "null_mean": 1.01,
+   "null_sd": 0.03,
+   "p": 0.062,
+   "true": 1.06,
+   "z": 2.0
+  },
+  "nearrare": {
+   "null_mean": 0.98,
+   "null_sd": 0.09,
+   "p": 0.016,
+   "true": 1.29,
+   "z": 3.4
+  },
+  "rare": {
+   "null_mean": 0.98,
+   "null_sd": 0.1,
+   "p": 0.016,
+   "true": 1.48,
+   "z": 5.1
+  }
+ },
+ "NONE v12 HerbalA pages": {
+  "all": {
+   "null_mean": 1.03,
+   "null_sd": 0.07,
+   "p": 0.111,
+   "true": 1.14,
+   "z": 1.5
+  },
+  "near": {
+   "null_mean": 1.01,
+   "null_sd": 0.03,
+   "p": 0.095,
+   "true": 1.06,
+   "z": 1.7
+  },
+  "nearrare": {
+   "null_mean": 1.02,
+   "null_sd": 0.09,
+   "p": 0.063,
+   "true": 1.18,
+   "z": 1.8
+  },
+  "rare": {
+   "null_mean": 1.06,
+   "null_sd": 0.23,
+   "p": 0.016,
+   "true": 2.28,
+   "z": 5.4
+  }
+ },
+ "NONE v13 HerbalA pages": {
+  "all": {
+   "null_mean": 0.98,
+   "null_sd": 0.05,
+   "p": 0.082,
+   "true": 1.05,
+   "z": 1.5
+  },
+  "near": {
+   "null_mean": 1.0,
+   "null_sd": 0.03,
+   "p": 0.541,
+   "true": 1.0,
+   "z": -0.0
+  },
+  "nearrare": {
+   "null_mean": 1.0,
+   "null_sd": 0.08,
+   "p": 0.164,
+   "true": 1.08,
+   "z": 1.0
+  },
+  "rare": {
+   "null_mean": 1.02,
+   "null_sd": 0.18,
+   "p": 0.016,
+   "true": 2.4,
+   "z": 7.6
+  }
+ },
+ "ZL Bio/2": {
+  "all": {
+   "null_mean": 1.0,
+   "null_sd": 0.1,
+   "p": 0.016,
+   "true": 1.34,
+   "z": 3.2
+  },
+  "near": {
+   "null_mean": 1.0,
+   "null_sd": 0.06,
+   "p": 0.016,
+   "true": 1.13,
+   "z": 2.2
+  },
+  "nearrare": {
+   "null_mean": 1.04,
+   "null_sd": 0.19,
+   "p": 0.048,
+   "true": 1.54,
+   "z": 2.6
+  },
+  "rare": {
+   "null_mean": 1.08,
+   "null_sd": 0.4,
+   "p": 0.016,
+   "true": 2.66,
+   "z": 3.9
+  }
+ },
+ "ZL HerbalA/1": {
+  "all": {
+   "null_mean": 0.99,
+   "null_sd": 0.05,
+   "p": 0.016,
+   "true": 1.14,
+   "z": 2.9
+  },
+  "near": {
+   "null_mean": 0.99,
+   "null_sd": 0.03,
+   "p": 0.016,
+   "true": 1.18,
+   "z": 7.5
+  },
+  "nearrare": {
+   "null_mean": 1.01,
+   "null_sd": 0.08,
+   "p": 0.016,
+   "true": 1.4,
+   "z": 4.6
+  },
+  "rare": {
+   "null_mean": 1.04,
+   "null_sd": 0.21,
+   "p": 0.159,
+   "true": 1.25,
+   "z": 1.0
+  }
+ },
+ "ZL HerbalB/2": {
+  "all": {
+   "null_mean": 1.0,
+   "null_sd": 0.08,
+   "p": 0.194,
+   "true": 1.08,
+   "z": 1.1
+  },
+  "near": {
+   "null_mean": 1.0,
+   "null_sd": 0.04,
+   "p": 0.065,
+   "true": 1.07,
+   "z": 1.6
+  },
+  "nearrare": {
+   "null_mean": 1.01,
+   "null_sd": 0.12,
+   "p": 0.048,
+   "true": 1.23,
+   "z": 1.9
+  },
+  "rare": {
+   "null_mean": 1.06,
+   "null_sd": 0.22,
+   "p": 0.403,
+   "true": 1.11,
+   "z": 0.2
+  }
+ },
+ "ZL Stars/3 para": {
+  "all": {
+   "null_mean": 1.22,
+   "null_sd": 0.1,
+   "p": 0.062,
+   "true": 1.39,
+   "z": 1.8
+  },
+  "near": {
+   "null_mean": 1.1,
+   "null_sd": 0.06,
+   "p": 0.015,
+   "true": 1.24,
+   "z": 2.3
+  },
+  "nearrare": {
+   "null_mean": 0.86,
+   "null_sd": 0.09,
+   "p": 0.754,
+   "true": 0.81,
+   "z": -0.6
+  },
+  "rare": {
+   "null_mean": 0.93,
+   "null_sd": 0.18,
+   "p": 0.062,
+   "true": 1.3,
+   "z": 2.1
+  }
+ }
+}

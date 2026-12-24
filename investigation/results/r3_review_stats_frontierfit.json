@@ -1,0 +1,160 @@
+{
+ "en_culpeper_herbal|16x8|nulls0.3": {
+  "F1": 103.8,
+  "fails": {
+   "F1": 12,
+   "L1": 12,
+   "S2": 12,
+   "S2rev": 1,
+   "ST": 12
+  },
+  "misfit_median": 2.55,
+  "pass_of_12": 0,
+  "rate_bits": 4.54,
+  "step_F1L1": 0.0,
+  "step_TSTEN": 0.5,
+  "tune_misfit": 2.23
+ },
+ "en_culpeper_herbal|16x8|nulls0.5": {
+  "F1": 54.7,
+  "fails": {
+   "L1": 6,
+   "S2": 4,
+   "ST": 9
+  },
+  "misfit_median": 1.08,
+  "pass_of_12": 1,
+  "rate_bits": 3.23,
+  "step_F1L1": 0.25,
+  "step_TSTEN": 0.25,
+  "tune_misfit": 0.9
+ },
+ "en_culpeper_herbal|16x8|nulls0.7": {
+  "F1": 55.0,
+  "fails": {
+   "L1": 9
+  },
+  "misfit_median": 1.41,
+  "pass_of_12": 3,
+  "rate_bits": 1.94,
+  "step_F1L1": 0.75,
+  "step_TSTEN": 0.0,
+  "tune_misfit": 0.85
+ },
+ "en_culpeper_herbal|16x8|nulls0.85": {
+  "F1": 33.8,
+  "fails": {},
+  "misfit_median": 0.81,
+  "pass_of_12": 12,
+  "rate_bits": 0.97,
+  "step_F1L1": 0.5,
+  "step_TSTEN": 0.5,
+  "tune_misfit": 0.81
+ },
+ "it_dante|16x8|nulls0.3": {
+  "F1": 85.7,
+  "fails": {
+   "F1": 12,
+   "L1": 11,
+   "S2": 12,
+   "ST": 12
+  },
+  "misfit_median": 2.23,
+  "pass_of_12": 0,
+  "rate_bits": 4.51,
+  "step_F1L1": 0.0,
+  "step_TSTEN": 0.25,
+  "tune_misfit": 1.36
+ },
+ "it_dante|16x8|nulls0.5": {
+  "F1": 38.2,
+  "fails": {
+   "L1": 3,
+   "S2": 10
+  },
+  "misfit_median": 1.23,
+  "pass_of_12": 1,
+  "rate_bits": 3.22,
+  "step_F1L1": 0.25,
+  "step_TSTEN": 0.0,
+  "tune_misfit": 0.97
+ },
+ "it_dante|16x8|nulls0.7": {
+  "F1": 35.9,
+  "fails": {
+   "S2": 1
+  },
+  "misfit_median": 0.83,
+  "pass_of_12": 11,
+  "rate_bits": 1.93,
+  "step_F1L1": 0.5,
+  "step_TSTEN": 0.0,
+  "tune_misfit": 0.84
+ },
+ "it_dante|16x8|nulls0.85": {
+  "F1": 47.9,
+  "fails": {
+   "L1": 1
+  },
+  "misfit_median": 0.84,
+  "pass_of_12": 11,
+  "rate_bits": 0.97,
+  "step_F1L1": 0.75,
+  "step_TSTEN": 0.75,
+  "tune_misfit": 0.8
+ },
+ "la_pliny|16x8|nulls0.3": {
+  "F1": 105.0,
+  "fails": {
+   "F1": 12,
+   "L1": 12,
+   "S2": 11,
+   "ST": 12
+  },
+  "misfit_median": 2.83,
+  "pass_of_12": 0,
+  "rate_bits": 4.5,
+  "step_F1L1": 0.0,
+  "step_TSTEN": 0.75,
+  "tune_misfit": 1.58
+ },
+ "la_pliny|16x8|nulls0.5": {
+  "F1": 58.2,
+  "fails": {
+   "L1": 11,
+   "S2": 2,
+   "ST": 12
+  },
+  "misfit_median": 1.46,
+  "pass_of_12": 0,
+  "rate_bits": 3.22,
+  "step_F1L1": 0.5,
+  "step_TSTEN": 0.75,
+  "tune_misfit": 1.02
+ },
+ "la_pliny|16x8|nulls0.7": {
+  "F1": 34.9,
+  "fails": {
+   "L1": 1,
+   "S2": 1
+  },
+  "misfit_median": 0.85,
+  "pass_of_12": 10,
+  "rate_bits": 1.92,
+  "step_F1L1": 0.5,
+  "step_TSTEN": 0.0,
+  "tune_misfit": 0.86
+ },
+ "la_pliny|16x8|nulls0.85": {
+  "F1": 51.4,
+  "fails": {
+   "L1": 2
+  },
+  "misfit_median": 0.79,
+  "pass_of_12": 10,
+  "rate_bits": 0.97,
+  "step_F1L1": 0.75,
+  "step_TSTEN": 0.5,
+  "tune_misfit": 0.79
+ }
+}

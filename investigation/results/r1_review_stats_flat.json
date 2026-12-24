@@ -1,0 +1,242 @@
+{
+ "ar_avicenna": {
+  "gap_quantiles": [
+   2.32,
+   2.48,
+   2.73,
+   3.41
+  ],
+  "phi_mid": 2.090666666666667,
+  "phi_top": 0.3373333333333333,
+  "share_le_1p06": 0.0
+ },
+ "ar_quran": {
+  "gap_quantiles": [
+   1.98,
+   2.13,
+   2.59,
+   3.11
+  ],
+  "phi_mid": 1.1506666666666667,
+  "phi_top": 0.18300000000000002,
+  "share_le_1p06": 0.0
+ },
+ "cak_annals": {
+  "gap_quantiles": [
+   2.91,
+   2.98,
+   3.11,
+   3.28
+  ],
+  "phi_mid": 2.076,
+  "phi_top": 0.24266666666666667,
+  "share_le_1p06": 0.0
+ },
+ "cu_marianus": {
+  "gap_quantiles": [
+   2.4,
+   2.94,
+   3.41,
+   3.8
+  ],
+  "phi_mid": 1.5896666666666668,
+  "phi_top": 0.18866666666666665,
+  "share_le_1p06": 0.0
+ },
+ "de_herbarium": {
+  "gap_quantiles": [
+   4.67,
+   4.87,
+   5.28,
+   5.63
+  ],
+  "phi_mid": 1.917,
+  "phi_top": 0.049999999999999996,
+  "share_le_1p06": 0.0
+ },
+ "de_luther_nt": {
+  "gap_quantiles": [
+   1.78,
+   2.06,
+   2.93,
+   3.31
+  ],
+  "phi_mid": 1.2756666666666667,
+  "phi_top": 0.19366666666666665,
+  "share_le_1p06": 0.0
+ },
+ "en_culpeper_herbal": {
+  "gap_quantiles": [
+   2.22,
+   2.79,
+   3.5,
+   4.31
+  ],
+  "phi_mid": 0.9473333333333334,
+  "phi_top": 0.102,
+  "share_le_1p06": 0.0
+ },
+ "fi_kalevala": {
+  "gap_quantiles": [
+   2.24,
+   2.44,
+   2.83,
+   3.61
+  ],
+  "phi_mid": 4.1466666666666665,
+  "phi_top": 0.574,
+  "share_le_1p06": 0.0
+ },
+ "he_nt": {
+  "gap_quantiles": [
+   2.15,
+   2.54,
+   3.2,
+   3.75
+  ],
+  "phi_mid": 1.7,
+  "phi_top": 0.16766666666666666,
+  "share_le_1p06": 0.0
+ },
+ "it_artusi_recipes": {
+  "gap_quantiles": [
+   2.47,
+   2.99,
+   3.89,
+   4.34
+  ],
+  "phi_mid": 0.738,
+  "phi_top": 0.055,
+  "share_le_1p06": 0.0
+ },
+ "it_dante": {
+  "gap_quantiles": [
+   2.08,
+   2.57,
+   3.5,
+   5.21
+  ],
+  "phi_mid": 0.35333333333333333,
+  "phi_top": 0.035333333333333335,
+  "share_le_1p06": 0.0
+ },
+ "it_pittura": {
+  "gap_quantiles": [
+   3.15,
+   3.27,
+   3.49,
+   3.88
+  ],
+  "phi_mid": 1.3033333333333335,
+  "phi_top": 0.11866666666666668,
+  "share_le_1p06": 0.0
+ },
+ "la_abbrev_pliny": {
+  "gap_quantiles": [
+   2.6,
+   2.79,
+   3.57,
+   4.7
+  ],
+  "phi_mid": 1.0556666666666665,
+  "phi_top": 0.09799999999999999,
+  "share_le_1p06": 0.0
+ },
+ "la_apicius_recipes": {
+  "gap_quantiles": [
+   2.61,
+   2.88,
+   3.54,
+   3.89
+  ],
+  "phi_mid": 2.042666666666667,
+  "phi_top": 0.21,
+  "share_le_1p06": 0.0
+ },
+ "la_macer_herbal": {
+  "gap_quantiles": [
+   1.67,
+   2.24,
+   2.81,
+   4.53
+  ],
+  "phi_mid": 0.3053333333333333,
+  "phi_top": 0.05333333333333334,
+  "share_le_1p06": 0.0
+ },
+ "la_pliny": {
+  "gap_quantiles": [
+   2.02,
+   2.27,
+   2.76,
+   3.89
+  ],
+  "phi_mid": 0.8966666666666666,
+  "phi_top": 0.125,
+  "share_le_1p06": 0.0
+ },
+ "la_vulgate_nt": {
+  "gap_quantiles": [
+   2.17,
+   2.25,
+   3.09,
+   3.56
+  ],
+  "phi_mid": 1.4283333333333335,
+  "phi_top": 0.17633333333333334,
+  "share_le_1p06": 0.0
+ },
+ "mi_nt": {
+  "gap_quantiles": [
+   2.9,
+   3.23,
+   3.92,
+   4.27
+  ],
+  "phi_mid": 1.3816666666666668,
+  "phi_top": 0.09433333333333332,
+  "share_le_1p06": 0.0
+ },
+ "summary": {
+  "draws": 525,
+  "in_range_draws": 156,
+  "in_range_min": 1.7833333333333332,
+  "in_range_share": 0.0,
+  "share_le_manuscript": 0.0019047619047619048,
+  "texts": 21,
+  "texts_with_any": 1
+ },
+ "tl_nt": {
+  "gap_quantiles": [
+   3.71,
+   3.99,
+   4.43,
+   4.87
+  ],
+  "phi_mid": 1.844,
+  "phi_top": 0.08066666666666665,
+  "share_le_1p06": 0.0
+ },
+ "tr_nt": {
+  "gap_quantiles": [
+   0.56,
+   2.26,
+   3.04,
+   3.24
+  ],
+  "phi_mid": 1.651,
+  "phi_top": 0.212,
+  "share_le_1p06": 0.04
+ },
+ "zh_pinyin_matthew": {
+  "gap_quantiles": [
+   2.41,
+   2.66,
+   3.01,
+   3.34
+  ],
+  "phi_mid": 1.2593333333333334,
+  "phi_top": 0.1496666666666667,
+  "share_le_1p06": 0.0
+ }
+}

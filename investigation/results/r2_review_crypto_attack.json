@@ -1,0 +1,8 @@
+{
+ "n": 24,
+ "uniform_bits": 4.585,
+ "plaintext_unigram_bits": 4.043,
+ "positive_dsum": 4.542,
+ "negative_nomsg": 4.578,
+ "manuscript_B": 4.574
+}

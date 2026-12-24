@@ -1,0 +1,886 @@
+{
+ "break LLR page": {
+  "IT": {
+   "full": [
+    -3.992,
+    18.0,
+    17.01
+   ],
+   "share of masked controls as low": 0.03,
+   "share of restart controls as high": 0.21,
+   "share of straight controls as low": 0.005,
+   "value": -3.992,
+   "verdict": "STOPS"
+  },
+  "ZL": {
+   "full": [
+    -5.035,
+    16.0,
+    15.97
+   ],
+   "share of masked controls as low": 0.02,
+   "share of restart controls as high": 0.287,
+   "share of straight controls as low": 0.0,
+   "value": -5.035,
+   "verdict": "STOPS"
+  },
+  "masked straight": {
+   "2.5/50/97.5%": [
+    -3.85,
+    4.23,
+    11.52
+   ],
+   "called CROSSES": 0.82,
+   "called STOPS": 0.13
+  },
+  "restart 2.5/50/97.5%": [
+   -15.17,
+   -7.48,
+   0.43
+  ],
+  "right verdict": {
+   "a": 0.86,
+   "b": 0.9,
+   "c": 0.91,
+   "n-a": 0.96,
+   "n-b": 0.92,
+   "n-c": 0.91
+  },
+  "straight 2.5/50/97.5%": [
+   -0.86,
+   6.68,
+   16.38
+  ],
+  "wrong verdict": {
+   "a": 0.02,
+   "b": 0.01,
+   "c": 0.01,
+   "n-a": 0.03,
+   "n-b": 0.03,
+   "n-c": 0.05
+  }
+ },
+ "break LLR pair": {
+  "IT": {
+   "full": [
+    -2.598,
+    17.0,
+    16.36
+   ],
+   "share of masked controls as low": 0.06,
+   "share of restart controls as high": 0.265,
+   "share of straight controls as low": 0.01,
+   "value": -2.598,
+   "verdict": "STOPS"
+  },
+  "ZL": {
+   "full": [
+    -4.683,
+    15.0,
+    16.56
+   ],
+   "share of masked controls as low": 0.04,
+   "share of restart controls as high": 0.537,
+   "share of straight controls as low": 0.0,
+   "value": -4.683,
+   "verdict": "STOPS"
+  },
+  "masked straight": {
+   "2.5/50/97.5%": [
+    -5.33,
+    2.29,
+    8.05
+   ],
+   "called CROSSES": 0.62,
+   "called STOPS": 0.09
+  },
+  "restart 2.5/50/97.5%": [
+   -10.64,
+   -4.36,
+   1.11
+  ],
+  "right verdict": {
+   "a": 0.82,
+   "b": 0.88,
+   "c": 0.86,
+   "n-a": 0.84,
+   "n-b": 0.82,
+   "n-c": 0.83
+  },
+  "straight 2.5/50/97.5%": [
+   -1.3,
+   4.39,
+   12.08
+  ],
+  "wrong verdict": {
+   "a": 0.01,
+   "b": 0.01,
+   "c": 0.01,
+   "n-a": 0.04,
+   "n-b": 0.04,
+   "n-c": 0.04
+  }
+ },
+ "break LLR rest": {
+  "IT": {
+   "full": [
+    -5.351,
+    18.0,
+    17.73
+   ],
+   "share of masked controls as low": 0.01,
+   "share of restart controls as high": 0.237,
+   "share of straight controls as low": 0.0,
+   "value": -5.351,
+   "verdict": "STOPS"
+  },
+  "ZL": {
+   "full": [
+    -8.085,
+    16.0,
+    17.99
+   ],
+   "share of masked controls as low": 0.01,
+   "share of restart controls as high": 0.45,
+   "share of straight controls as low": 0.0,
+   "value": -8.085,
+   "verdict": "STOPS"
+  },
+  "masked straight": {
+   "2.5/50/97.5%": [
+    -3.99,
+    5.58,
+    13.38
+   ],
+   "called CROSSES": 0.83,
+   "called STOPS": 0.16
+  },
+  "restart 2.5/50/97.5%": [
+   -16.52,
+   -8.45,
+   -0.74
+  ],
+  "right verdict": {
+   "a": 0.92,
+   "b": 0.94,
+   "c": 0.97,
+   "n-a": 0.98,
+   "n-b": 0.95,
+   "n-c": 0.94
+  },
+  "straight 2.5/50/97.5%": [
+   0.2,
+   7.77,
+   18.96
+  ],
+  "wrong verdict": {
+   "a": 0.01,
+   "b": 0.0,
+   "c": 0.0,
+   "n-a": 0.02,
+   "n-b": 0.02,
+   "n-c": 0.03
+  }
+ },
+ "break lamG": {
+  "IT": {
+   "full": [
+    0.077,
+    0.29,
+    0.044,
+    0.097
+   ],
+   "share of masked controls as low": 0.0,
+   "share of restart controls as high": 0.048,
+   "share of straight controls as low": 0.0,
+   "value": 0.077,
+   "verdict": "STOPS"
+  },
+  "ZL": {
+   "full": [
+    0.056,
+    0.221,
+    0.044,
+    0.099
+   ],
+   "share of masked controls as low": 0.0,
+   "share of restart controls as high": 0.105,
+   "share of straight controls as low": 0.0,
+   "value": 0.056,
+   "verdict": "STOPS"
+  },
+  "masked straight": {
+   "2.5/50/97.5%": [
+    0.42,
+    0.57,
+    0.69
+   ],
+   "called CROSSES": 0.0,
+   "called STOPS": 0.0
+  },
+  "restart 2.5/50/97.5%": [
+   -0.08,
+   0.01,
+   0.1
+  ],
+  "right verdict": {
+   "a": 0.97,
+   "b": 0.95,
+   "c": 0.97,
+   "n-a": 0.93,
+   "n-b": 0.95,
+   "n-c": 0.94
+  },
+  "straight 2.5/50/97.5%": [
+   0.83,
+   0.94,
+   1.05
+  ],
+  "wrong verdict": {
+   "a": 0.0,
+   "b": 0.0,
+   "c": 0.0,
+   "n-a": 0.0,
+   "n-b": 0.0,
+   "n-c": 0.0
+  }
+ },
+ "break lamR": {
+  "IT": {
+   "full": [
+    0.077,
+    0.29,
+    0.044,
+    0.097
+   ],
+   "share of masked controls as low": 0.0,
+   "share of restart controls as high": 0.05,
+   "share of straight controls as low": 0.0,
+   "value": 0.29,
+   "verdict": "STOPS"
+  },
+  "ZL": {
+   "full": [
+    0.056,
+    0.221,
+    0.044,
+    0.099
+   ],
+   "share of masked controls as low": 0.0,
+   "share of restart controls as high": 0.135,
+   "share of straight controls as low": 0.0,
+   "value": 0.221,
+   "verdict": "STOPS"
+  },
+  "masked straight": {
+   "2.5/50/97.5%": [
+    0.44,
+    0.56,
+    0.71
+   ],
+   "called CROSSES": 0.01,
+   "called STOPS": 0.0
+  },
+  "restart 2.5/50/97.5%": [
+   -0.03,
+   0.13,
+   0.32
+  ],
+  "right verdict": {
+   "a": 0.95,
+   "b": 0.97,
+   "c": 0.96,
+   "n-a": 0.95,
+   "n-b": 0.93,
+   "n-c": 0.94
+  },
+  "straight 2.5/50/97.5%": [
+   0.73,
+   0.9,
+   1.07
+  ],
+  "wrong verdict": {
+   "a": 0.0,
+   "b": 0.0,
+   "c": 0.0,
+   "n-a": 0.0,
+   "n-b": 0.0,
+   "n-c": 0.0
+  }
+ },
+ "gap LLR page": {
+  "IT": {
+   "full": [
+    -0.179,
+    2.0,
+    1.64
+   ],
+   "share of restart controls as high": 0.295,
+   "share of straight controls as low": 0.212,
+   "value": -0.179,
+   "verdict": "UNDECIDED"
+  },
+  "ZL": {
+   "full": [
+    -0.399,
+    1.0,
+    1.04
+   ],
+   "share of restart controls as high": 0.385,
+   "share of straight controls as low": 0.152,
+   "value": -0.399,
+   "verdict": "UNDECIDED"
+  },
+  "restart 2.5/50/97.5%": [
+   -3.3,
+   -0.73,
+   1.63
+  ],
+  "right verdict": {
+   "a": 0.36,
+   "b": 0.35,
+   "c": 0.27,
+   "n-a": 0.26,
+   "n-b": 0.3,
+   "n-c": 0.17
+  },
+  "straight 2.5/50/97.5%": [
+   -1.52,
+   1.04,
+   4.32
+  ],
+  "wrong verdict": {
+   "a": 0.04,
+   "b": 0.02,
+   "c": 0.04,
+   "n-a": 0.01,
+   "n-b": 0.03,
+   "n-c": 0.01
+  }
+ },
+ "gap LLR pair": {
+  "IT": {
+   "full": [
+    0.401,
+    2.0,
+    1.18
+   ],
+   "share of restart controls as high": 0.215,
+   "share of straight controls as low": 0.335,
+   "value": 0.401,
+   "verdict": "UNDECIDED"
+  },
+  "ZL": {
+   "full": [
+    0.299,
+    1.0,
+    0.47
+   ],
+   "share of restart controls as high": 0.25,
+   "share of straight controls as low": 0.307,
+   "value": 0.299,
+   "verdict": "UNDECIDED"
+  },
+  "restart 2.5/50/97.5%": [
+   -2.54,
+   -0.35,
+   1.22
+  ],
+  "right verdict": {
+   "a": 0.45,
+   "b": 0.42,
+   "c": 0.19,
+   "n-a": 0.4,
+   "n-b": 0.36,
+   "n-c": 0.09
+  },
+  "straight 2.5/50/97.5%": [
+   -1.26,
+   1.02,
+   3.4
+  ],
+  "wrong verdict": {
+   "a": 0.03,
+   "b": 0.02,
+   "c": 0.04,
+   "n-a": 0.02,
+   "n-b": 0.03,
+   "n-c": 0.01
+  }
+ },
+ "gap LLR rest": {
+  "IT": {
+   "full": [
+    -0.205,
+    2.0,
+    1.62
+   ],
+   "share of restart controls as high": 0.295,
+   "share of straight controls as low": 0.168,
+   "value": -0.205,
+   "verdict": "UNDECIDED"
+  },
+  "ZL": {
+   "full": [
+    -0.719,
+    1.0,
+    1.27
+   ],
+   "share of restart controls as high": 0.395,
+   "share of straight controls as low": 0.092,
+   "value": -0.719,
+   "verdict": "UNDECIDED"
+  },
+  "restart 2.5/50/97.5%": [
+   -3.82,
+   -1.04,
+   1.77
+  ],
+  "right verdict": {
+   "a": 0.44,
+   "b": 0.46,
+   "c": 0.29,
+   "n-a": 0.41,
+   "n-b": 0.41,
+   "n-c": 0.23
+  },
+  "straight 2.5/50/97.5%": [
+   -1.77,
+   1.52,
+   5.6
+  ],
+  "wrong verdict": {
+   "a": 0.02,
+   "b": 0.03,
+   "c": 0.03,
+   "n-a": 0.01,
+   "n-b": 0.04,
+   "n-c": 0.02
+  }
+ },
+ "gap lamG": {
+  "IT": {
+   "full": [
+    0.295,
+    0.562,
+    0.097,
+    0.203
+   ],
+   "share of restart controls as high": 0.005,
+   "share of straight controls as low": 0.0,
+   "value": 0.295,
+   "verdict": "NEITHER"
+  },
+  "ZL": {
+   "full": [
+    0.287,
+    0.569,
+    0.097,
+    0.218
+   ],
+   "share of restart controls as high": 0.005,
+   "share of straight controls as low": 0.0,
+   "value": 0.287,
+   "verdict": "NEITHER"
+  },
+  "restart 2.5/50/97.5%": [
+   -0.17,
+   0.0,
+   0.15
+  ],
+  "right verdict": {
+   "a": 0.94,
+   "b": 0.93,
+   "c": 0.94,
+   "n-a": 0.96,
+   "n-b": 0.99,
+   "n-c": 0.96
+  },
+  "straight 2.5/50/97.5%": [
+   0.76,
+   0.97,
+   1.18
+  ],
+  "wrong verdict": {
+   "a": 0.0,
+   "b": 0.0,
+   "c": 0.0,
+   "n-a": 0.0,
+   "n-b": 0.0,
+   "n-c": 0.0
+  }
+ },
+ "gap lamR": {
+  "IT": {
+   "full": [
+    0.295,
+    0.562,
+    0.097,
+    0.203
+   ],
+   "share of restart controls as high": 0.01,
+   "share of straight controls as low": 0.015,
+   "value": 0.562,
+   "verdict": "NEITHER"
+  },
+  "ZL": {
+   "full": [
+    0.287,
+    0.569,
+    0.097,
+    0.218
+   ],
+   "share of restart controls as high": 0.01,
+   "share of straight controls as low": 0.015,
+   "value": 0.569,
+   "verdict": "NEITHER"
+  },
+  "restart 2.5/50/97.5%": [
+   -0.18,
+   0.12,
+   0.47
+  ],
+  "right verdict": {
+   "a": 0.97,
+   "b": 0.95,
+   "c": 0.96,
+   "n-a": 0.95,
+   "n-b": 0.93,
+   "n-c": 0.94
+  },
+  "straight 2.5/50/97.5%": [
+   0.63,
+   0.94,
+   1.36
+  ],
+  "wrong verdict": {
+   "a": 0.0,
+   "b": 0.01,
+   "c": 0.0,
+   "n-a": 0.0,
+   "n-b": 0.01,
+   "n-c": 0.02
+  }
+ },
+ "para LLR page": {
+  "IT": {
+   "full": [
+    -0.385,
+    1.0,
+    1.08
+   ],
+   "share of masked controls as low": 0.27,
+   "share of restart controls as high": 0.562,
+   "share of straight controls as low": 0.34,
+   "value": -0.385,
+   "verdict": "UNDECIDED"
+  },
+  "ZL": {
+   "full": [
+    -0.252,
+    2.0,
+    1.68
+   ],
+   "share of masked controls as low": 0.33,
+   "share of restart controls as high": 0.515,
+   "share of straight controls as low": 0.385,
+   "value": -0.252,
+   "verdict": "UNDECIDED"
+  },
+  "masked straight": {
+   "2.5/50/97.5%": [
+    -1.41,
+    0.12,
+    1.58
+   ],
+   "called CROSSES": 0.1,
+   "called STOPS": 0.0
+  },
+  "restart 2.5/50/97.5%": [
+   -1.32,
+   -0.23,
+   1.14
+  ],
+  "right verdict": {
+   "a": 0.09,
+   "b": 0.0,
+   "c": 0.0,
+   "n-a": 0.03,
+   "n-b": 0.0,
+   "n-c": 0.0
+  },
+  "straight 2.5/50/97.5%": [
+   -1.69,
+   0.0,
+   1.47
+  ],
+  "wrong verdict": {
+   "a": 0.0,
+   "b": 0.04,
+   "c": 0.04,
+   "n-a": 0.0,
+   "n-b": 0.0,
+   "n-c": 0.0
+  }
+ },
+ "para LLR pair": {
+  "IT": {
+   "full": [
+    0.361,
+    2.0,
+    1.21
+   ],
+   "share of masked controls as low": 0.56,
+   "share of restart controls as high": 0.203,
+   "share of straight controls as low": 0.63,
+   "value": 0.361,
+   "verdict": "UNDECIDED"
+  },
+  "ZL": {
+   "full": [
+    0.769,
+    3.0,
+    1.62
+   ],
+   "share of masked controls as low": 0.78,
+   "share of restart controls as high": 0.077,
+   "share of straight controls as low": 0.8,
+   "value": 0.769,
+   "verdict": "UNDECIDED"
+  },
+  "masked straight": {
+   "2.5/50/97.5%": [
+    -1.48,
+    0.14,
+    1.71
+   ],
+   "called CROSSES": 0.11,
+   "called STOPS": 0.02
+  },
+  "restart 2.5/50/97.5%": [
+   -1.4,
+   -0.23,
+   1.2
+  ],
+  "right verdict": {
+   "a": 0.12,
+   "b": 0.03,
+   "c": 0.02,
+   "n-a": 0.04,
+   "n-b": 0.03,
+   "n-c": 0.03
+  },
+  "straight 2.5/50/97.5%": [
+   -1.22,
+   0.14,
+   1.81
+  ],
+  "wrong verdict": {
+   "a": 0.0,
+   "b": 0.03,
+   "c": 0.03,
+   "n-a": 0.0,
+   "n-b": 0.02,
+   "n-c": 0.02
+  }
+ },
+ "para LLR rest": {
+  "IT": {
+   "full": [
+    0.046,
+    2.0,
+    1.36
+   ],
+   "share of masked controls as low": 0.38,
+   "share of restart controls as high": 0.295,
+   "share of straight controls as low": 0.415,
+   "value": 0.046,
+   "verdict": "UNDECIDED"
+  },
+  "ZL": {
+   "full": [
+    0.399,
+    3.0,
+    1.78
+   ],
+   "share of masked controls as low": 0.51,
+   "share of restart controls as high": 0.198,
+   "share of straight controls as low": 0.57,
+   "value": 0.399,
+   "verdict": "UNDECIDED"
+  },
+  "masked straight": {
+   "2.5/50/97.5%": [
+    -1.77,
+    0.26,
+    2.52
+   ],
+   "called CROSSES": 0.29,
+   "called STOPS": 0.0
+  },
+  "restart 2.5/50/97.5%": [
+   -1.98,
+   -0.48,
+   1.21
+  ],
+  "right verdict": {
+   "a": 0.26,
+   "b": 0.0,
+   "c": 0.0,
+   "n-a": 0.18,
+   "n-b": 0.0,
+   "n-c": 0.0
+  },
+  "straight 2.5/50/97.5%": [
+   -2.03,
+   0.23,
+   2.99
+  ],
+  "wrong verdict": {
+   "a": 0.0,
+   "b": 0.04,
+   "c": 0.04,
+   "n-a": 0.0,
+   "n-b": 0.01,
+   "n-c": 0.01
+  }
+ },
+ "para lamG": {
+  "IT": {
+   "full": [
+    0.136,
+    0.39,
+    0.197,
+    0.385
+   ],
+   "share of masked controls as low": 0.0,
+   "share of restart controls as high": 0.228,
+   "share of straight controls as low": 0.0,
+   "value": 0.136,
+   "verdict": "STOPS"
+  },
+  "ZL": {
+   "full": [
+    -0.253,
+    -0.121,
+    0.234,
+    0.449
+   ],
+   "share of masked controls as low": 0.0,
+   "share of restart controls as high": 0.932,
+   "share of straight controls as low": 0.0,
+   "value": -0.253,
+   "verdict": "STOPS"
+  },
+  "masked straight": {
+   "2.5/50/97.5%": [
+    0.63,
+    0.91,
+    1.29
+   ],
+   "called CROSSES": 0.98,
+   "called STOPS": 0.0
+  },
+  "restart 2.5/50/97.5%": [
+   -0.37,
+   0.0,
+   0.35
+  ],
+  "right verdict": {
+   "a": 0.98,
+   "b": 0.99,
+   "c": 0.98,
+   "n-a": 0.92,
+   "n-b": 0.91,
+   "n-c": 0.92
+  },
+  "straight 2.5/50/97.5%": [
+   0.54,
+   0.92,
+   1.32
+  ],
+  "wrong verdict": {
+   "a": 0.0,
+   "b": 0.0,
+   "c": 0.0,
+   "n-a": 0.01,
+   "n-b": 0.02,
+   "n-c": 0.03
+  }
+ },
+ "para lamR": {
+  "IT": {
+   "full": [
+    0.136,
+    0.39,
+    0.197,
+    0.385
+   ],
+   "share of masked controls as low": 0.0,
+   "share of restart controls as high": 0.128,
+   "share of straight controls as low": 0.015,
+   "value": 0.39,
+   "verdict": "STOPS"
+  },
+  "ZL": {
+   "full": [
+    -0.253,
+    -0.121,
+    0.234,
+    0.449
+   ],
+   "share of masked controls as low": 0.0,
+   "share of restart controls as high": 0.853,
+   "share of straight controls as low": 0.0,
+   "value": -0.121,
+   "verdict": "STOPS"
+  },
+  "masked straight": {
+   "2.5/50/97.5%": [
+    0.47,
+    0.91,
+    1.51
+   ],
+   "called CROSSES": 0.83,
+   "called STOPS": 0.01
+  },
+  "restart 2.5/50/97.5%": [
+   -0.44,
+   0.1,
+   0.6
+  ],
+  "right verdict": {
+   "a": 0.83,
+   "b": 0.94,
+   "c": 0.94,
+   "n-a": 0.9,
+   "n-b": 0.88,
+   "n-c": 0.87
+  },
+  "straight 2.5/50/97.5%": [
+   0.46,
+   0.94,
+   1.46
+  ],
+  "wrong verdict": {
+   "a": 0.03,
+   "b": 0.02,
+   "c": 0.04,
+   "n-a": 0.02,
+   "n-b": 0.02,
+   "n-c": 0.02
+  }
+ },
+ "within lines": {
+  "IT": {
+   "within page": 2.45,
+   "within pair": 2.18,
+   "within rest": 2.3
+  },
+  "ZL": {
+   "within page": 2.54,
+   "within pair": 2.26,
+   "within rest": 2.41
+  }
+ }
+}
