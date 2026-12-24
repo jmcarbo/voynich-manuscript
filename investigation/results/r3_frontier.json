@@ -1,0 +1,3875 @@
+{
+ "IT_held": {
+  "EN": 43.07778064548467,
+  "F1": 39.3,
+  "HAP": 0.22888196783830167,
+  "L1": 12.7,
+  "PAIR": 1.2407812626631007,
+  "S2": 0.48520168959249727,
+  "S2rev": -0.03710449817936731,
+  "ST": 123.90197611884585,
+  "T": 213.9
+ },
+ "IT_judge": {
+  "EN": 0.0,
+  "F1": 0.39,
+  "HAP": 0.04,
+  "L1": 0.09,
+  "PAIR": 0.03,
+  "S2": 0.24,
+  "S2rev": 0.07,
+  "ST": 0.07,
+  "T": 0.25
+ },
+ "bands": {
+  "EN": {
+   "ctrl_mean": 58.7231,
+   "ctrl_sd": 3.9343,
+   "rel": 32.2161,
+   "strict": 16.6917
+  },
+  "F1": {
+   "ctrl_mean": 50.0333,
+   "ctrl_sd": 6.3915,
+   "rel": 27.15,
+   "strict": 27.1166
+  },
+  "HAP": {
+   "ctrl_mean": 0.094,
+   "ctrl_sd": 0.002,
+   "rel": 0.175,
+   "strict": 0.0471
+  },
+  "L1": {
+   "ctrl_mean": 15.6167,
+   "ctrl_sd": 2.5756,
+   "rel": 15.144,
+   "strict": 10.9273
+  },
+  "PAIR": {
+   "ctrl_mean": 1.0175,
+   "ctrl_sd": 0.0581,
+   "rel": 0.505,
+   "strict": 0.2665
+  },
+  "S2": {
+   "ctrl_mean": 0.4529,
+   "ctrl_sd": 0.0799,
+   "rel": 0.4899,
+   "strict": 0.3392
+  },
+  "S2rev": {
+   "ctrl_mean": -0.1774,
+   "ctrl_sd": 0.0985,
+   "rel": 0.6005,
+   "strict": 0.4181
+  },
+  "ST": {
+   "ctrl_mean": 100.2574,
+   "ctrl_sd": 5.2495,
+   "rel": 54.3547,
+   "strict": 27.0582
+  },
+  "T": {
+   "ctrl_mean": 242.0333,
+   "ctrl_sd": 6.4146,
+   "rel": 61.2964,
+   "strict": 48.6631
+  }
+ },
+ "control_judges": [
+  [
+   0.75,
+   [
+    "ST",
+    "HAP"
+   ]
+  ],
+  [
+   0.72,
+   [
+    "EN",
+    "HAP"
+   ]
+  ],
+  [
+   0.72,
+   [
+    "HAP"
+   ]
+  ],
+  [
+   0.72,
+   [
+    "ST",
+    "EN",
+    "PAIR",
+    "HAP"
+   ]
+  ],
+  [
+   0.73,
+   [
+    "ST",
+    "PAIR",
+    "HAP"
+   ]
+  ],
+  [
+   0.74,
+   [
+    "ST",
+    "HAP"
+   ]
+  ]
+ ],
+ "control_without_first_to_first": {
+  "fails": [
+   "F1"
+  ],
+  "held": {
+   "EN": 52.4454,
+   "F1": -13.3,
+   "HAP": 0.0814,
+   "L1": 3.2,
+   "PAIR": 1.0895,
+   "S2": 0.2621,
+   "S2rev": 0.11,
+   "ST": 96.273,
+   "T": 237.1
+  }
+ },
+ "free_choice_bits_per_token": {
+  "edge_field_xent": 5.322,
+  "edge_unigram_xent": 5.618,
+  "token_glyph_ngram_xent": {
+   "2": 12.175,
+   "3": 11.22,
+   "4": 11.521,
+   "5": 12.229,
+   "6": 13.149
+  }
+ },
+ "frontier": [
+  {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": 0.53,
+    "z_swap": 0.13
+   },
+   "construction": "4x2:single",
+   "fails": [],
+   "family": "reading order, one key",
+   "lang": "la",
+   "misfit": 0.77,
+   "pass": true,
+   "rate_bits": 2.96,
+   "strict_fails": [
+    "ST",
+    "HAP"
+   ],
+   "words": 0.067
+  },
+  {
+   "construction": "4x2:single+hybrid",
+   "fails": [
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "la",
+   "misfit": 10.15,
+   "pass": false,
+   "rate_bits": 2.96,
+   "words": 1.0
+  },
+  {
+   "construction": "4x2:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 0.74,
+   "pass": true,
+   "rate_bits": 2.08,
+   "strict_fails": [
+    "HAP"
+   ],
+   "words": 0.067
+  },
+  {
+   "construction": "4x2:sheetkeys",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "la",
+   "misfit": 0.76,
+   "pass": true,
+   "rate_bits": 2.99,
+   "strict_fails": [
+    "HAP"
+   ],
+   "words": 0.067
+  },
+  {
+   "construction": "4x2:transposed",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "la",
+   "misfit": 0.75,
+   "pass": true,
+   "rate_bits": 2.96,
+   "strict_fails": [
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.067
+  },
+  {
+   "construction": "4x2:single_noB",
+   "fails": [
+    "S2"
+   ],
+   "family": "reading order, one key",
+   "lang": "la",
+   "misfit": 1.41,
+   "pass": false,
+   "rate_bits": 2.96,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.067
+  },
+  {
+   "HO": {
+    "compatible": false,
+    "disfavoured": true,
+    "z_held": 2.34,
+    "z_swap": 2.95
+   },
+   "construction": "4x4:single",
+   "fails": [
+    "L1"
+   ],
+   "family": "reading order, one key",
+   "lang": "la",
+   "misfit": 1.29,
+   "pass": false,
+   "rate_bits": 3.93,
+   "strict_fails": [
+    "L1",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.193
+  },
+  {
+   "construction": "4x4:single+hybrid",
+   "fails": [
+    "L1",
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "la",
+   "misfit": 7.14,
+   "pass": false,
+   "rate_bits": 3.93,
+   "words": 1.0
+  },
+  {
+   "construction": "4x4:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 0.81,
+   "pass": true,
+   "rate_bits": 2.77,
+   "strict_fails": [
+    "EN",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.193
+  },
+  {
+   "construction": "4x4:sheetkeys",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "la",
+   "misfit": 0.78,
+   "pass": true,
+   "rate_bits": 3.98,
+   "strict_fails": [
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.193
+  },
+  {
+   "construction": "4x4:transposed",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "la",
+   "misfit": 0.78,
+   "pass": true,
+   "rate_bits": 3.93,
+   "strict_fails": [
+    "HAP"
+   ],
+   "words": 0.193
+  },
+  {
+   "construction": "8x2:single",
+   "fails": [
+    "S2"
+   ],
+   "family": "reading order, one key",
+   "lang": "la",
+   "misfit": 1.05,
+   "pass": false,
+   "rate_bits": 3.89,
+   "strict_fails": [
+    "T",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.189
+  },
+  {
+   "construction": "8x2:single+hybrid",
+   "fails": [
+    "S2",
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "la",
+   "misfit": 6.42,
+   "pass": false,
+   "rate_bits": 3.89,
+   "words": 1.0
+  },
+  {
+   "construction": "8x2:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 0.77,
+   "pass": true,
+   "rate_bits": 2.74,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.189
+  },
+  {
+   "construction": "8x2:sheetkeys",
+   "fails": [
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "la",
+   "misfit": 1.99,
+   "pass": false,
+   "rate_bits": 3.98,
+   "strict_fails": [
+    "T",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.189
+  },
+  {
+   "construction": "8x2:transposed",
+   "fails": [
+    "F1",
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "la",
+   "misfit": 1.25,
+   "pass": false,
+   "rate_bits": 3.89,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.189
+  },
+  {
+   "HO": {
+    "compatible": false,
+    "disfavoured": true,
+    "z_held": 9.59,
+    "z_swap": 10.27
+   },
+   "construction": "8x4:single",
+   "fails": [
+    "F1",
+    "L1",
+    "S2"
+   ],
+   "family": "reading order, one key",
+   "lang": "la",
+   "misfit": 1.82,
+   "pass": false,
+   "rate_bits": 4.84,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.454
+  },
+  {
+   "construction": "8x4:single+hybrid",
+   "fails": [
+    "F1",
+    "L1",
+    "S2",
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "la",
+   "misfit": 4.77,
+   "pass": false,
+   "rate_bits": 4.84,
+   "words": 1.0
+  },
+  {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": 1.87,
+    "z_swap": 1.47
+   },
+   "construction": "8x4:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 0.87,
+   "pass": true,
+   "rate_bits": 3.41,
+   "strict_fails": [
+    "L1",
+    "S2",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.454
+  },
+  {
+   "construction": "8x4:sheetkeys",
+   "fails": [
+    "S2",
+    "ST"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "la",
+   "misfit": 2.37,
+   "pass": false,
+   "rate_bits": 4.97,
+   "strict_fails": [
+    "T",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.454
+  },
+  {
+   "construction": "8x4:transposed",
+   "fails": [
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "la",
+   "misfit": 1.18,
+   "pass": false,
+   "rate_bits": 4.84,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.454
+  },
+  {
+   "construction": "8x4:single_noB",
+   "fails": [
+    "F1",
+    "L1",
+    "S2"
+   ],
+   "family": "reading order, one key",
+   "lang": "la",
+   "misfit": 1.24,
+   "pass": false,
+   "rate_bits": 4.84,
+   "strict_fails": [
+    "T",
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.454
+  },
+  {
+   "construction": "8x8:single",
+   "fails": [
+    "F1",
+    "L1"
+   ],
+   "family": "reading order, one key",
+   "lang": "la",
+   "misfit": 6.2,
+   "pass": false,
+   "rate_bits": 5.69,
+   "strict_fails": [
+    "T",
+    "F1",
+    "L1",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.647
+  },
+  {
+   "construction": "8x8:single+hybrid",
+   "fails": [
+    "F1",
+    "L1",
+    "PAIR",
+    "HAP"
+   ],
+   "family": "hybrid",
+   "lang": "la",
+   "misfit": 6.2,
+   "pass": false,
+   "rate_bits": 5.69,
+   "words": 1.0
+  },
+  {
+   "construction": "8x8:nulls0.3",
+   "fails": [
+    "L1"
+   ],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 1.84,
+   "pass": false,
+   "rate_bits": 4.0,
+   "strict_fails": [
+    "L1",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.647
+  },
+  {
+   "construction": "8x8:sheetkeys",
+   "fails": [
+    "L1",
+    "S2",
+    "ST"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "la",
+   "misfit": 1.69,
+   "pass": false,
+   "rate_bits": 5.96,
+   "strict_fails": [
+    "L1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.647
+  },
+  {
+   "construction": "8x8:transposed",
+   "fails": [
+    "F1",
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "la",
+   "misfit": 1.4,
+   "pass": false,
+   "rate_bits": 5.69,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.647
+  },
+  {
+   "HO": {
+    "compatible": false,
+    "disfavoured": true,
+    "z_held": 32.89,
+    "z_swap": 35.97
+   },
+   "construction": "16x8:single",
+   "fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "family": "reading order, one key",
+   "lang": "la",
+   "misfit": 8.0,
+   "pass": false,
+   "rate_bits": 6.41,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.802
+  },
+  {
+   "construction": "16x8:single+hybrid",
+   "fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "family": "hybrid",
+   "lang": "la",
+   "misfit": 8.0,
+   "pass": false,
+   "rate_bits": 6.41,
+   "words": 1.0
+  },
+  {
+   "construction": "16x8:nulls0.3",
+   "fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST"
+   ],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 3.28,
+   "pass": false,
+   "rate_bits": 4.5,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.802
+  },
+  {
+   "construction": "16x8:sheetkeys",
+   "fails": [
+    "T",
+    "F1",
+    "L1",
+    "ST"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "la",
+   "misfit": 3.29,
+   "pass": false,
+   "rate_bits": 6.93,
+   "strict_fails": [
+    "T",
+    "F1",
+    "L1",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.802
+  },
+  {
+   "construction": "16x8:transposed",
+   "fails": [
+    "F1",
+    "L1",
+    "ST",
+    "HAP"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "la",
+   "misfit": 1.76,
+   "pass": false,
+   "rate_bits": 6.41,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.802
+  },
+  {
+   "construction": "8x4:nulls0.5",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 0.78,
+   "pass": true,
+   "rate_bits": 2.44,
+   "strict_fails": [
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.454
+  },
+  {
+   "construction": "8x4:nulls0.7",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 0.79,
+   "pass": true,
+   "rate_bits": 1.46,
+   "strict_fails": [
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.454
+  },
+  {
+   "construction": "8x4:nulls0.85",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 0.75,
+   "pass": true,
+   "rate_bits": 0.73,
+   "strict_fails": [
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.454
+  },
+  {
+   "construction": "8x8:nulls0.5",
+   "fails": [
+    "F1"
+   ],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 1.42,
+   "pass": false,
+   "rate_bits": 2.86,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.647
+  },
+  {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": -0.85,
+    "z_swap": -1.17
+   },
+   "construction": "8x8:nulls0.7",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 0.81,
+   "pass": true,
+   "rate_bits": 1.71,
+   "strict_fails": [
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.647
+  },
+  {
+   "construction": "8x8:nulls0.85",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 0.92,
+   "pass": true,
+   "rate_bits": 0.86,
+   "strict_fails": [
+    "ST",
+    "HAP"
+   ],
+   "words": 0.647
+  },
+  {
+   "construction": "16x8:nulls0.5",
+   "fails": [
+    "S2"
+   ],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 1.53,
+   "pass": false,
+   "rate_bits": 3.22,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.802
+  },
+  {
+   "construction": "16x8:nulls0.7",
+   "fails": [
+    "F1",
+    "S2"
+   ],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 1.04,
+   "pass": false,
+   "rate_bits": 1.92,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.802
+  },
+  {
+   "construction": "16x8:nulls0.85",
+   "fails": [
+    "F1"
+   ],
+   "family": "with nulls",
+   "lang": "la",
+   "misfit": 1.09,
+   "pass": false,
+   "rate_bits": 0.97,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "EN",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.802
+  },
+  {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": 0.76,
+    "z_swap": -0.76
+   },
+   "construction": "4x2:single",
+   "fails": [],
+   "family": "reading order, one key",
+   "lang": "it",
+   "misfit": 0.75,
+   "pass": true,
+   "rate_bits": 2.99,
+   "strict_fails": [
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.089
+  },
+  {
+   "construction": "4x2:single+hybrid",
+   "fails": [
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "it",
+   "misfit": 5.53,
+   "pass": false,
+   "rate_bits": 2.99,
+   "words": 1.0
+  },
+  {
+   "construction": "4x2:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 0.77,
+   "pass": true,
+   "rate_bits": 2.09,
+   "strict_fails": [
+    "ST",
+    "HAP"
+   ],
+   "words": 0.089
+  },
+  {
+   "construction": "4x2:sheetkeys",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "it",
+   "misfit": 0.77,
+   "pass": true,
+   "rate_bits": 2.99,
+   "strict_fails": [
+    "S2",
+    "HAP"
+   ],
+   "words": 0.089
+  },
+  {
+   "construction": "4x2:transposed",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "it",
+   "misfit": 0.76,
+   "pass": true,
+   "rate_bits": 2.99,
+   "strict_fails": [
+    "ST",
+    "EN",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.089
+  },
+  {
+   "HO": {
+    "compatible": false,
+    "disfavoured": false,
+    "z_held": 1.3,
+    "z_swap": 2.07
+   },
+   "construction": "4x4:single",
+   "fails": [],
+   "family": "reading order, one key",
+   "lang": "it",
+   "misfit": 0.78,
+   "pass": false,
+   "rate_bits": 3.98,
+   "strict_fails": [
+    "ST",
+    "HAP"
+   ],
+   "words": 0.229
+  },
+  {
+   "construction": "4x4:single+hybrid",
+   "fails": [
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "it",
+   "misfit": 4.78,
+   "pass": false,
+   "rate_bits": 3.98,
+   "words": 1.0
+  },
+  {
+   "construction": "4x4:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 0.73,
+   "pass": true,
+   "rate_bits": 2.78,
+   "strict_fails": [
+    "HAP"
+   ],
+   "words": 0.229
+  },
+  {
+   "construction": "4x4:sheetkeys",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "it",
+   "misfit": 0.77,
+   "pass": true,
+   "rate_bits": 3.98,
+   "strict_fails": [
+    "ST",
+    "HAP"
+   ],
+   "words": 0.229
+  },
+  {
+   "construction": "4x4:transposed",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "it",
+   "misfit": 0.78,
+   "pass": true,
+   "rate_bits": 3.98,
+   "strict_fails": [
+    "EN",
+    "HAP"
+   ],
+   "words": 0.229
+  },
+  {
+   "construction": "8x2:single",
+   "fails": [
+    "S2"
+   ],
+   "family": "reading order, one key",
+   "lang": "it",
+   "misfit": 1.63,
+   "pass": false,
+   "rate_bits": 3.9,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.239
+  },
+  {
+   "construction": "8x2:single+hybrid",
+   "fails": [
+    "S2",
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "it",
+   "misfit": 4.28,
+   "pass": false,
+   "rate_bits": 3.9,
+   "words": 1.0
+  },
+  {
+   "construction": "8x2:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 0.77,
+   "pass": true,
+   "rate_bits": 2.73,
+   "strict_fails": [
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.239
+  },
+  {
+   "construction": "8x2:sheetkeys",
+   "fails": [
+    "T",
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "it",
+   "misfit": 1.25,
+   "pass": false,
+   "rate_bits": 3.99,
+   "strict_fails": [
+    "T",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.239
+  },
+  {
+   "construction": "8x2:transposed",
+   "fails": [
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "it",
+   "misfit": 1.46,
+   "pass": false,
+   "rate_bits": 3.9,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.239
+  },
+  {
+   "construction": "8x4:single",
+   "fails": [
+    "L1",
+    "S2"
+   ],
+   "family": "reading order, one key",
+   "lang": "it",
+   "misfit": 1.57,
+   "pass": false,
+   "rate_bits": 4.88,
+   "strict_fails": [
+    "L1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.465
+  },
+  {
+   "construction": "8x4:single+hybrid",
+   "fails": [
+    "L1",
+    "S2",
+    "PAIR",
+    "HAP"
+   ],
+   "family": "hybrid",
+   "lang": "it",
+   "misfit": 3.22,
+   "pass": false,
+   "rate_bits": 4.88,
+   "words": 1.0
+  },
+  {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": 0.41,
+    "z_swap": 1.02
+   },
+   "construction": "8x4:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 0.77,
+   "pass": true,
+   "rate_bits": 3.41,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.465
+  },
+  {
+   "construction": "8x4:sheetkeys",
+   "fails": [
+    "T",
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "it",
+   "misfit": 1.51,
+   "pass": false,
+   "rate_bits": 4.98,
+   "strict_fails": [
+    "T",
+    "S2",
+    "S2rev",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.465
+  },
+  {
+   "construction": "8x4:transposed",
+   "fails": [
+    "F1",
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "it",
+   "misfit": 1.63,
+   "pass": false,
+   "rate_bits": 4.88,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.465
+  },
+  {
+   "construction": "8x8:single",
+   "fails": [
+    "F1",
+    "L1",
+    "S2"
+   ],
+   "family": "reading order, one key",
+   "lang": "it",
+   "misfit": 5.41,
+   "pass": false,
+   "rate_bits": 5.75,
+   "strict_fails": [
+    "T",
+    "F1",
+    "L1",
+    "S2",
+    "S2rev",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.676
+  },
+  {
+   "construction": "8x8:single+hybrid",
+   "fails": [
+    "F1",
+    "L1",
+    "S2",
+    "PAIR",
+    "HAP"
+   ],
+   "family": "hybrid",
+   "lang": "it",
+   "misfit": 5.41,
+   "pass": false,
+   "rate_bits": 5.75,
+   "words": 1.0
+  },
+  {
+   "construction": "8x8:nulls0.3",
+   "fails": [
+    "L1",
+    "S2"
+   ],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 1.42,
+   "pass": false,
+   "rate_bits": 4.02,
+   "strict_fails": [
+    "L1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.676
+  },
+  {
+   "construction": "8x8:sheetkeys",
+   "fails": [
+    "F1",
+    "S2",
+    "ST"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "it",
+   "misfit": 2.32,
+   "pass": false,
+   "rate_bits": 5.96,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.676
+  },
+  {
+   "construction": "8x8:transposed",
+   "fails": [
+    "F1",
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "it",
+   "misfit": 1.82,
+   "pass": false,
+   "rate_bits": 5.75,
+   "strict_fails": [
+    "T",
+    "F1",
+    "S2",
+    "S2rev",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.676
+  },
+  {
+   "construction": "16x8:single",
+   "fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "family": "reading order, one key",
+   "lang": "it",
+   "misfit": 6.84,
+   "pass": false,
+   "rate_bits": 6.45,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.866
+  },
+  {
+   "construction": "16x8:single+hybrid",
+   "fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "family": "hybrid",
+   "lang": "it",
+   "misfit": 6.84,
+   "pass": false,
+   "rate_bits": 6.45,
+   "words": 1.0
+  },
+  {
+   "construction": "16x8:nulls0.3",
+   "fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST"
+   ],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 2.36,
+   "pass": false,
+   "rate_bits": 4.51,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.866
+  },
+  {
+   "construction": "16x8:sheetkeys",
+   "fails": [
+    "T",
+    "ST"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "it",
+   "misfit": 2.05,
+   "pass": false,
+   "rate_bits": 6.94,
+   "strict_fails": [
+    "T",
+    "L1",
+    "ST",
+    "EN",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.866
+  },
+  {
+   "construction": "16x8:transposed",
+   "fails": [
+    "F1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "it",
+   "misfit": 2.08,
+   "pass": false,
+   "rate_bits": 6.45,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.866
+  },
+  {
+   "construction": "8x4:nulls0.5",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 0.78,
+   "pass": true,
+   "rate_bits": 2.44,
+   "strict_fails": [
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.465
+  },
+  {
+   "construction": "8x4:nulls0.7",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 0.77,
+   "pass": true,
+   "rate_bits": 1.46,
+   "strict_fails": [
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.465
+  },
+  {
+   "construction": "8x4:nulls0.85",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 0.74,
+   "pass": true,
+   "rate_bits": 0.73,
+   "strict_fails": [
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.465
+  },
+  {
+   "construction": "8x8:nulls0.5",
+   "fails": [
+    "F1",
+    "S2"
+   ],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 1.33,
+   "pass": false,
+   "rate_bits": 2.87,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.676
+  },
+  {
+   "construction": "8x8:nulls0.7",
+   "fails": [
+    "F1",
+    "S2"
+   ],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 1.41,
+   "pass": false,
+   "rate_bits": 1.72,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.676
+  },
+  {
+   "construction": "8x8:nulls0.85",
+   "fails": [
+    "F1"
+   ],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 1.15,
+   "pass": false,
+   "rate_bits": 0.87,
+   "strict_fails": [
+    "F1",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.676
+  },
+  {
+   "construction": "16x8:nulls0.5",
+   "fails": [
+    "L1",
+    "S2"
+   ],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 2.55,
+   "pass": false,
+   "rate_bits": 3.22,
+   "strict_fails": [
+    "L1",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.866
+  },
+  {
+   "construction": "16x8:nulls0.7",
+   "fails": [
+    "F1",
+    "S2"
+   ],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 1.66,
+   "pass": false,
+   "rate_bits": 1.93,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.866
+  },
+  {
+   "construction": "16x8:nulls0.85",
+   "fails": [
+    "F1"
+   ],
+   "family": "with nulls",
+   "lang": "it",
+   "misfit": 1.48,
+   "pass": false,
+   "rate_bits": 0.97,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.866
+  },
+  {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": 0.85,
+    "z_swap": 1.72
+   },
+   "construction": "4x2:single",
+   "fails": [],
+   "family": "reading order, one key",
+   "lang": "de",
+   "misfit": 0.78,
+   "pass": true,
+   "rate_bits": 2.95,
+   "strict_fails": [
+    "L1",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.102
+  },
+  {
+   "construction": "4x2:single+hybrid",
+   "fails": [
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "de",
+   "misfit": 8.59,
+   "pass": false,
+   "rate_bits": 2.95,
+   "words": 1.0
+  },
+  {
+   "construction": "4x2:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 0.76,
+   "pass": true,
+   "rate_bits": 2.06,
+   "strict_fails": [
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.102
+  },
+  {
+   "construction": "4x2:sheetkeys",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "de",
+   "misfit": 0.78,
+   "pass": true,
+   "rate_bits": 2.99,
+   "strict_fails": [
+    "S2",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.102
+  },
+  {
+   "construction": "4x2:transposed",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "de",
+   "misfit": 0.76,
+   "pass": true,
+   "rate_bits": 2.95,
+   "strict_fails": [
+    "HAP"
+   ],
+   "words": 0.102
+  },
+  {
+   "construction": "4x4:single",
+   "fails": [
+    "L1"
+   ],
+   "family": "reading order, one key",
+   "lang": "de",
+   "misfit": 2.11,
+   "pass": false,
+   "rate_bits": 3.9,
+   "strict_fails": [
+    "L1",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.228
+  },
+  {
+   "construction": "4x4:single+hybrid",
+   "fails": [
+    "L1",
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "de",
+   "misfit": 5.91,
+   "pass": false,
+   "rate_bits": 3.9,
+   "words": 1.0
+  },
+  {
+   "construction": "4x4:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 0.77,
+   "pass": true,
+   "rate_bits": 2.73,
+   "strict_fails": [
+    "L1",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.228
+  },
+  {
+   "construction": "4x4:sheetkeys",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "de",
+   "misfit": 0.8,
+   "pass": true,
+   "rate_bits": 3.98,
+   "strict_fails": [
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.228
+  },
+  {
+   "construction": "4x4:transposed",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "de",
+   "misfit": 0.79,
+   "pass": true,
+   "rate_bits": 3.9,
+   "strict_fails": [
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.228
+  },
+  {
+   "construction": "8x2:single",
+   "fails": [
+    "F1"
+   ],
+   "family": "reading order, one key",
+   "lang": "de",
+   "misfit": 1.04,
+   "pass": false,
+   "rate_bits": 3.86,
+   "strict_fails": [
+    "T",
+    "F1",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.228
+  },
+  {
+   "construction": "8x2:single+hybrid",
+   "fails": [
+    "F1",
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "de",
+   "misfit": 5.17,
+   "pass": false,
+   "rate_bits": 3.86,
+   "words": 1.0
+  },
+  {
+   "construction": "8x2:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 0.79,
+   "pass": true,
+   "rate_bits": 2.69,
+   "strict_fails": [
+    "ST",
+    "HAP"
+   ],
+   "words": 0.228
+  },
+  {
+   "construction": "8x2:sheetkeys",
+   "fails": [
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "de",
+   "misfit": 1.61,
+   "pass": false,
+   "rate_bits": 3.99,
+   "strict_fails": [
+    "T",
+    "S2",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.228
+  },
+  {
+   "construction": "8x2:transposed",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "de",
+   "misfit": 0.99,
+   "pass": true,
+   "rate_bits": 3.86,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.228
+  },
+  {
+   "construction": "8x4:single",
+   "fails": [
+    "F1",
+    "L1",
+    "ST"
+   ],
+   "family": "reading order, one key",
+   "lang": "de",
+   "misfit": 2.83,
+   "pass": false,
+   "rate_bits": 4.79,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.376
+  },
+  {
+   "construction": "8x4:single+hybrid",
+   "fails": [
+    "F1",
+    "L1",
+    "ST",
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "de",
+   "misfit": 3.56,
+   "pass": false,
+   "rate_bits": 4.79,
+   "words": 1.0
+  },
+  {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": 1.43,
+    "z_swap": 1.24
+   },
+   "construction": "8x4:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 0.9,
+   "pass": true,
+   "rate_bits": 3.35,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.376
+  },
+  {
+   "construction": "8x4:sheetkeys",
+   "fails": [
+    "T",
+    "S2",
+    "ST"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "de",
+   "misfit": 1.66,
+   "pass": false,
+   "rate_bits": 4.98,
+   "strict_fails": [
+    "T",
+    "L1",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.376
+  },
+  {
+   "construction": "8x4:transposed",
+   "fails": [
+    "F1",
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "de",
+   "misfit": 1.17,
+   "pass": false,
+   "rate_bits": 4.79,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.376
+  },
+  {
+   "construction": "8x8:single",
+   "fails": [
+    "F1",
+    "L1",
+    "ST"
+   ],
+   "family": "reading order, one key",
+   "lang": "de",
+   "misfit": 9.15,
+   "pass": false,
+   "rate_bits": 5.63,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.522
+  },
+  {
+   "construction": "8x8:single+hybrid",
+   "fails": [
+    "F1",
+    "L1",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "family": "hybrid",
+   "lang": "de",
+   "misfit": 9.15,
+   "pass": false,
+   "rate_bits": 5.63,
+   "words": 1.0
+  },
+  {
+   "construction": "8x8:nulls0.3",
+   "fails": [
+    "L1"
+   ],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 1.72,
+   "pass": false,
+   "rate_bits": 3.94,
+   "strict_fails": [
+    "L1",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.522
+  },
+  {
+   "construction": "8x8:sheetkeys",
+   "fails": [
+    "L1",
+    "S2",
+    "ST"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "de",
+   "misfit": 1.74,
+   "pass": false,
+   "rate_bits": 5.95,
+   "strict_fails": [
+    "L1",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.522
+  },
+  {
+   "construction": "8x8:transposed",
+   "fails": [
+    "T",
+    "F1",
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "de",
+   "misfit": 1.83,
+   "pass": false,
+   "rate_bits": 5.63,
+   "strict_fails": [
+    "T",
+    "F1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.522
+  },
+  {
+   "construction": "16x8:single",
+   "fails": [
+    "T",
+    "F1",
+    "L1",
+    "ST"
+   ],
+   "family": "reading order, one key",
+   "lang": "de",
+   "misfit": 12.08,
+   "pass": false,
+   "rate_bits": 6.39,
+   "strict_fails": [
+    "T",
+    "F1",
+    "L1",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.677
+  },
+  {
+   "construction": "16x8:single+hybrid",
+   "fails": [
+    "T",
+    "F1",
+    "L1",
+    "ST",
+    "HAP"
+   ],
+   "family": "hybrid",
+   "lang": "de",
+   "misfit": 12.08,
+   "pass": false,
+   "rate_bits": 6.39,
+   "words": 1.0
+  },
+  {
+   "construction": "16x8:nulls0.3",
+   "fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST"
+   ],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 3.41,
+   "pass": false,
+   "rate_bits": 4.47,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.677
+  },
+  {
+   "construction": "16x8:sheetkeys",
+   "fails": [
+    "T",
+    "F1",
+    "L1",
+    "ST"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "de",
+   "misfit": 4.36,
+   "pass": false,
+   "rate_bits": 6.93,
+   "strict_fails": [
+    "T",
+    "F1",
+    "L1",
+    "ST",
+    "EN",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.677
+  },
+  {
+   "construction": "16x8:transposed",
+   "fails": [
+    "F1",
+    "ST"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "de",
+   "misfit": 1.81,
+   "pass": false,
+   "rate_bits": 6.39,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "EN",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.677
+  },
+  {
+   "construction": "8x4:nulls0.5",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 0.78,
+   "pass": true,
+   "rate_bits": 2.39,
+   "strict_fails": [
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.376
+  },
+  {
+   "construction": "8x4:nulls0.7",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 0.77,
+   "pass": true,
+   "rate_bits": 1.43,
+   "strict_fails": [
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.376
+  },
+  {
+   "construction": "8x4:nulls0.85",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 0.75,
+   "pass": true,
+   "rate_bits": 0.71,
+   "strict_fails": [
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.376
+  },
+  {
+   "construction": "8x8:nulls0.5",
+   "fails": [
+    "S2"
+   ],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 1.04,
+   "pass": false,
+   "rate_bits": 2.8,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.522
+  },
+  {
+   "construction": "8x8:nulls0.7",
+   "fails": [
+    "F1"
+   ],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 1.3,
+   "pass": false,
+   "rate_bits": 1.68,
+   "strict_fails": [
+    "F1",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.522
+  },
+  {
+   "construction": "8x8:nulls0.85",
+   "fails": [
+    "F1"
+   ],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 1.17,
+   "pass": false,
+   "rate_bits": 0.84,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "EN",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.522
+  },
+  {
+   "construction": "16x8:nulls0.5",
+   "fails": [
+    "L1"
+   ],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 1.35,
+   "pass": false,
+   "rate_bits": 3.19,
+   "strict_fails": [
+    "L1",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.677
+  },
+  {
+   "construction": "16x8:nulls0.7",
+   "fails": [
+    "S2"
+   ],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 1.19,
+   "pass": false,
+   "rate_bits": 1.91,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "EN",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.677
+  },
+  {
+   "construction": "16x8:nulls0.85",
+   "fails": [
+    "F1"
+   ],
+   "family": "with nulls",
+   "lang": "de",
+   "misfit": 1.51,
+   "pass": false,
+   "rate_bits": 0.95,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.677
+  },
+  {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": 1.13,
+    "z_swap": 0.64
+   },
+   "construction": "4x2:single",
+   "fails": [],
+   "family": "reading order, one key",
+   "lang": "en",
+   "misfit": 0.76,
+   "pass": true,
+   "rate_bits": 2.98,
+   "strict_fails": [
+    "HAP"
+   ],
+   "words": 0.169
+  },
+  {
+   "construction": "4x2:single+hybrid",
+   "fails": [
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "en",
+   "misfit": 7.31,
+   "pass": false,
+   "rate_bits": 2.98,
+   "words": 1.0
+  },
+  {
+   "construction": "4x2:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 0.76,
+   "pass": true,
+   "rate_bits": 2.08,
+   "strict_fails": [
+    "ST",
+    "HAP"
+   ],
+   "words": 0.169
+  },
+  {
+   "construction": "4x2:sheetkeys",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "en",
+   "misfit": 0.83,
+   "pass": true,
+   "rate_bits": 3.0,
+   "strict_fails": [
+    "S2",
+    "HAP"
+   ],
+   "words": 0.169
+  },
+  {
+   "construction": "4x2:transposed",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "en",
+   "misfit": 0.81,
+   "pass": true,
+   "rate_bits": 2.98,
+   "strict_fails": [
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.169
+  },
+  {
+   "construction": "4x4:single",
+   "fails": [
+    "L1"
+   ],
+   "family": "reading order, one key",
+   "lang": "en",
+   "misfit": 1.62,
+   "pass": false,
+   "rate_bits": 3.95,
+   "strict_fails": [
+    "L1",
+    "HAP"
+   ],
+   "words": 0.392
+  },
+  {
+   "construction": "4x4:single+hybrid",
+   "fails": [
+    "L1",
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "en",
+   "misfit": 6.52,
+   "pass": false,
+   "rate_bits": 3.95,
+   "words": 1.0
+  },
+  {
+   "construction": "4x4:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 0.76,
+   "pass": true,
+   "rate_bits": 2.76,
+   "strict_fails": [
+    "ST",
+    "HAP"
+   ],
+   "words": 0.392
+  },
+  {
+   "construction": "4x4:sheetkeys",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "en",
+   "misfit": 0.88,
+   "pass": true,
+   "rate_bits": 3.99,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.392
+  },
+  {
+   "construction": "4x4:transposed",
+   "fails": [],
+   "family": "sheet keys or page transposition",
+   "lang": "en",
+   "misfit": 0.76,
+   "pass": true,
+   "rate_bits": 3.95,
+   "strict_fails": [
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.392
+  },
+  {
+   "construction": "8x2:single",
+   "fails": [],
+   "family": "reading order, one key",
+   "lang": "en",
+   "misfit": 0.79,
+   "pass": true,
+   "rate_bits": 3.9,
+   "strict_fails": [
+    "ST",
+    "HAP"
+   ],
+   "words": 0.365
+  },
+  {
+   "construction": "8x2:single+hybrid",
+   "fails": [
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "en",
+   "misfit": 5.96,
+   "pass": false,
+   "rate_bits": 3.9,
+   "words": 1.0
+  },
+  {
+   "construction": "8x2:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 0.78,
+   "pass": true,
+   "rate_bits": 2.73,
+   "strict_fails": [
+    "ST",
+    "HAP"
+   ],
+   "words": 0.365
+  },
+  {
+   "construction": "8x2:sheetkeys",
+   "fails": [
+    "T",
+    "F1",
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "en",
+   "misfit": 1.45,
+   "pass": false,
+   "rate_bits": 3.99,
+   "strict_fails": [
+    "T",
+    "F1",
+    "S2",
+    "S2rev",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.365
+  },
+  {
+   "construction": "8x2:transposed",
+   "fails": [
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "en",
+   "misfit": 1.3,
+   "pass": false,
+   "rate_bits": 3.9,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.365
+  },
+  {
+   "construction": "8x4:single",
+   "fails": [
+    "F1",
+    "L1"
+   ],
+   "family": "reading order, one key",
+   "lang": "en",
+   "misfit": 2.53,
+   "pass": false,
+   "rate_bits": 4.86,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.616
+  },
+  {
+   "construction": "8x4:single+hybrid",
+   "fails": [
+    "F1",
+    "L1",
+    "PAIR"
+   ],
+   "family": "hybrid",
+   "lang": "en",
+   "misfit": 4.15,
+   "pass": false,
+   "rate_bits": 4.86,
+   "words": 1.0
+  },
+  {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": 0.53,
+    "z_swap": 1.06
+   },
+   "construction": "8x4:nulls0.3",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 0.92,
+   "pass": true,
+   "rate_bits": 3.4,
+   "strict_fails": [
+    "T",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.616
+  },
+  {
+   "construction": "8x4:sheetkeys",
+   "fails": [
+    "F1",
+    "S2",
+    "ST"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "en",
+   "misfit": 1.35,
+   "pass": false,
+   "rate_bits": 4.98,
+   "strict_fails": [
+    "T",
+    "F1",
+    "S2",
+    "S2rev",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.616
+  },
+  {
+   "construction": "8x4:transposed",
+   "fails": [
+    "F1",
+    "S2"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "en",
+   "misfit": 1.28,
+   "pass": false,
+   "rate_bits": 4.86,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.616
+  },
+  {
+   "construction": "8x8:single",
+   "fails": [
+    "F1",
+    "L1"
+   ],
+   "family": "reading order, one key",
+   "lang": "en",
+   "misfit": 9.5,
+   "pass": false,
+   "rate_bits": 5.72,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.741
+  },
+  {
+   "construction": "8x8:single+hybrid",
+   "fails": [
+    "F1",
+    "L1",
+    "PAIR",
+    "HAP"
+   ],
+   "family": "hybrid",
+   "lang": "en",
+   "misfit": 9.5,
+   "pass": false,
+   "rate_bits": 5.72,
+   "words": 1.0
+  },
+  {
+   "construction": "8x8:nulls0.3",
+   "fails": [
+    "L1"
+   ],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 2.23,
+   "pass": false,
+   "rate_bits": 4.0,
+   "strict_fails": [
+    "L1",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.741
+  },
+  {
+   "construction": "8x8:sheetkeys",
+   "fails": [
+    "L1",
+    "S2",
+    "ST"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "en",
+   "misfit": 1.98,
+   "pass": false,
+   "rate_bits": 5.96,
+   "strict_fails": [
+    "L1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.741
+  },
+  {
+   "construction": "8x8:transposed",
+   "fails": [
+    "F1"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "en",
+   "misfit": 1.92,
+   "pass": false,
+   "rate_bits": 5.72,
+   "strict_fails": [
+    "T",
+    "F1",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.741
+  },
+  {
+   "construction": "16x8:single",
+   "fails": [
+    "T",
+    "F1",
+    "L1",
+    "S2",
+    "S2rev",
+    "ST"
+   ],
+   "family": "reading order, one key",
+   "lang": "en",
+   "misfit": 9.87,
+   "pass": false,
+   "rate_bits": 6.49,
+   "strict_fails": [
+    "T",
+    "F1",
+    "L1",
+    "S2",
+    "S2rev",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.849
+  },
+  {
+   "construction": "16x8:single+hybrid",
+   "fails": [
+    "T",
+    "F1",
+    "L1",
+    "S2",
+    "S2rev",
+    "ST",
+    "HAP"
+   ],
+   "family": "hybrid",
+   "lang": "en",
+   "misfit": 9.87,
+   "pass": false,
+   "rate_bits": 6.49,
+   "words": 1.0
+  },
+  {
+   "construction": "16x8:nulls0.3",
+   "fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST"
+   ],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 2.5,
+   "pass": false,
+   "rate_bits": 4.54,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "S2",
+    "S2rev",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.849
+  },
+  {
+   "construction": "16x8:sheetkeys",
+   "fails": [
+    "T",
+    "F1",
+    "L1",
+    "S2",
+    "ST"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "en",
+   "misfit": 2.52,
+   "pass": false,
+   "rate_bits": 6.94,
+   "strict_fails": [
+    "T",
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.849
+  },
+  {
+   "construction": "16x8:transposed",
+   "fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST"
+   ],
+   "family": "sheet keys or page transposition",
+   "lang": "en",
+   "misfit": 2.38,
+   "pass": false,
+   "rate_bits": 6.49,
+   "strict_fails": [
+    "F1",
+    "L1",
+    "S2",
+    "ST",
+    "HAP"
+   ],
+   "words": 0.849
+  },
+  {
+   "construction": "8x4:nulls0.5",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 0.77,
+   "pass": true,
+   "rate_bits": 2.42,
+   "strict_fails": [
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.616
+  },
+  {
+   "construction": "8x4:nulls0.7",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 0.87,
+   "pass": true,
+   "rate_bits": 1.45,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.616
+  },
+  {
+   "construction": "8x4:nulls0.85",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 0.74,
+   "pass": true,
+   "rate_bits": 0.73,
+   "strict_fails": [
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.616
+  },
+  {
+   "construction": "8x8:nulls0.5",
+   "fails": [
+    "F1"
+   ],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 1.4,
+   "pass": false,
+   "rate_bits": 2.85,
+   "strict_fails": [
+    "F1",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.741
+  },
+  {
+   "construction": "8x8:nulls0.7",
+   "fails": [
+    "F1"
+   ],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 1.35,
+   "pass": false,
+   "rate_bits": 1.71,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.741
+  },
+  {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": -1.1,
+    "z_swap": -1.51
+   },
+   "construction": "8x8:nulls0.85",
+   "fails": [],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 0.97,
+   "pass": true,
+   "rate_bits": 0.86,
+   "strict_fails": [
+    "T",
+    "S2",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.741
+  },
+  {
+   "construction": "16x8:nulls0.5",
+   "fails": [
+    "S2"
+   ],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 1.27,
+   "pass": false,
+   "rate_bits": 3.23,
+   "strict_fails": [
+    "S2",
+    "ST",
+    "EN",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.849
+  },
+  {
+   "construction": "16x8:nulls0.7",
+   "fails": [
+    "F1",
+    "S2"
+   ],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 1.17,
+   "pass": false,
+   "rate_bits": 1.94,
+   "strict_fails": [
+    "F1",
+    "S2",
+    "ST",
+    "PAIR",
+    "HAP"
+   ],
+   "words": 0.849
+  },
+  {
+   "construction": "16x8:nulls0.85",
+   "fails": [
+    "F1"
+   ],
+   "family": "with nulls",
+   "lang": "en",
+   "misfit": 1.24,
+   "pass": false,
+   "rate_bits": 0.97,
+   "strict_fails": [
+    "F1",
+    "ST",
+    "EN",
+    "HAP"
+   ],
+   "words": 0.849
+  }
+ ],
+ "higher_order": {
+  "IT": {
+   "compatible": true,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": 14.3,
+    "o45": 29.8,
+    "z_vs_ZL": 0.71,
+    "z_vs_calib": 2.48
+   },
+   "swap": {
+    "minus_ZL": 23.5,
+    "o45": 41.7,
+    "z_vs_ZL": 1.33,
+    "z_vs_calib": 3.7
+   }
+  },
+  "ZL": {
+   "compatible": true,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": 0.0,
+    "o45": 15.5,
+    "z_vs_ZL": 0.0,
+    "z_vs_calib": 1.35
+   },
+   "swap": {
+    "minus_ZL": 0.0,
+    "o45": 18.2,
+    "z_vs_ZL": 0.0,
+    "z_vs_calib": 1.74
+   }
+  },
+  "control": {
+   "compatible": true,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": -7.3,
+    "o45": 8.2,
+    "z_vs_ZL": -0.47,
+    "z_vs_calib": 0.77
+   },
+   "swap": {
+    "minus_ZL": -19.4,
+    "o45": -1.2,
+    "z_vs_ZL": -1.19,
+    "z_vs_calib": 0.13
+   }
+  },
+  "de_herbarium:4x2_single": {
+   "compatible": true,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": 18.8,
+    "o45": 34.3,
+    "z_vs_ZL": 0.85,
+    "z_vs_calib": 2.84
+   },
+   "swap": {
+    "minus_ZL": 28.1,
+    "o45": 46.3,
+    "z_vs_ZL": 1.72,
+    "z_vs_calib": 4.08
+   }
+  },
+  "de_herbarium:8x4_nulls0.3": {
+   "compatible": true,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": 25.3,
+    "o45": 40.8,
+    "z_vs_ZL": 1.43,
+    "z_vs_calib": 3.36
+   },
+   "swap": {
+    "minus_ZL": 23.3,
+    "o45": 41.5,
+    "z_vs_ZL": 1.24,
+    "z_vs_calib": 3.68
+   }
+  },
+  "en_culpeper_herbal:4x2_single": {
+   "compatible": true,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": 22.6,
+    "o45": 38.1,
+    "z_vs_ZL": 1.13,
+    "z_vs_calib": 3.14
+   },
+   "swap": {
+    "minus_ZL": 10.3,
+    "o45": 28.5,
+    "z_vs_ZL": 0.64,
+    "z_vs_calib": 2.6
+   }
+  },
+  "en_culpeper_herbal:8x4_nulls0.3": {
+   "compatible": true,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": 7.9,
+    "o45": 23.4,
+    "z_vs_ZL": 0.53,
+    "z_vs_calib": 1.98
+   },
+   "swap": {
+    "minus_ZL": 16.9,
+    "o45": 35.1,
+    "z_vs_ZL": 1.06,
+    "z_vs_calib": 3.15
+   }
+  },
+  "en_culpeper_herbal:8x8_nulls0.85": {
+   "compatible": true,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": -21.0,
+    "o45": -5.5,
+    "z_vs_ZL": -1.1,
+    "z_vs_calib": -0.32
+   },
+   "swap": {
+    "minus_ZL": -23.4,
+    "o45": -5.2,
+    "z_vs_ZL": -1.51,
+    "z_vs_calib": -0.21
+   }
+  },
+  "held": {
+   "calib_mean": -1.5,
+   "calib_sd": 12.6,
+   "n_calib": 12
+  },
+  "it_dante:4x2_single": {
+   "compatible": true,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": 16.9,
+    "o45": 32.4,
+    "z_vs_ZL": 0.76,
+    "z_vs_calib": 2.69
+   },
+   "swap": {
+    "minus_ZL": -10.9,
+    "o45": 7.3,
+    "z_vs_ZL": -0.76,
+    "z_vs_calib": 0.83
+   }
+  },
+  "it_dante:4x4_single": {
+   "compatible": false,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": 20.1,
+    "o45": 35.6,
+    "z_vs_ZL": 1.3,
+    "z_vs_calib": 2.94
+   },
+   "swap": {
+    "minus_ZL": 34.8,
+    "o45": 53.0,
+    "z_vs_ZL": 2.07,
+    "z_vs_calib": 4.64
+   }
+  },
+  "it_dante:8x4_nulls0.3": {
+   "compatible": true,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": 7.2,
+    "o45": 22.7,
+    "z_vs_ZL": 0.41,
+    "z_vs_calib": 1.92
+   },
+   "swap": {
+    "minus_ZL": 15.2,
+    "o45": 33.4,
+    "z_vs_ZL": 1.02,
+    "z_vs_calib": 3.01
+   }
+  },
+  "la_pliny:16x8_single": {
+   "compatible": false,
+   "disfavoured": true,
+   "held": {
+    "minus_ZL": 535.3,
+    "o45": 550.8,
+    "z_vs_ZL": 32.89,
+    "z_vs_calib": 43.83
+   },
+   "swap": {
+    "minus_ZL": 550.6,
+    "o45": 568.8,
+    "z_vs_ZL": 35.97,
+    "z_vs_calib": 47.62
+   }
+  },
+  "la_pliny:4x2_single": {
+   "compatible": true,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": 11.5,
+    "o45": 27.0,
+    "z_vs_ZL": 0.53,
+    "z_vs_calib": 2.26
+   },
+   "swap": {
+    "minus_ZL": 2.4,
+    "o45": 20.6,
+    "z_vs_ZL": 0.13,
+    "z_vs_calib": 1.94
+   }
+  },
+  "la_pliny:4x4_single": {
+   "compatible": false,
+   "disfavoured": true,
+   "held": {
+    "minus_ZL": 51.2,
+    "o45": 66.7,
+    "z_vs_ZL": 2.34,
+    "z_vs_calib": 5.41
+   },
+   "swap": {
+    "minus_ZL": 55.6,
+    "o45": 73.8,
+    "z_vs_ZL": 2.95,
+    "z_vs_calib": 6.38
+   }
+  },
+  "la_pliny:8x4_nulls0.3": {
+   "compatible": true,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": 27.6,
+    "o45": 43.1,
+    "z_vs_ZL": 1.87,
+    "z_vs_calib": 3.54
+   },
+   "swap": {
+    "minus_ZL": 22.9,
+    "o45": 41.1,
+    "z_vs_ZL": 1.47,
+    "z_vs_calib": 3.65
+   }
+  },
+  "la_pliny:8x4_single": {
+   "compatible": false,
+   "disfavoured": true,
+   "held": {
+    "minus_ZL": 152.5,
+    "o45": 168.0,
+    "z_vs_ZL": 9.59,
+    "z_vs_calib": 13.45
+   },
+   "swap": {
+    "minus_ZL": 165.8,
+    "o45": 184.0,
+    "z_vs_ZL": 10.27,
+    "z_vs_calib": 15.56
+   }
+  },
+  "la_pliny:8x8_nulls0.7": {
+   "compatible": true,
+   "disfavoured": false,
+   "held": {
+    "minus_ZL": -14.7,
+    "o45": 0.8,
+    "z_vs_ZL": -0.85,
+    "z_vs_calib": 0.18
+   },
+   "swap": {
+    "minus_ZL": -20.9,
+    "o45": -2.7,
+    "z_vs_ZL": -1.17,
+    "z_vs_calib": 0.0
+   }
+  },
+  "swap": {
+   "calib_mean": -2.7,
+   "calib_sd": 12.0,
+   "n_calib": 12
+  }
+ },
+ "hybrid_rho": {
+  "it_dante|4x2|0.25": {
+   "HAP": 0.302,
+   "PAIR": 3.79,
+   "TTR": 0.454,
+   "coined": 0.478,
+   "fails": [
+    "PAIR"
+   ],
+   "misfit": 5.02
+  },
+  "it_dante|4x2|0.5": {
+   "HAP": 0.477,
+   "PAIR": 3.529,
+   "TTR": 0.61,
+   "coined": 0.652,
+   "fails": [
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 4.5
+  },
+  "it_dante|4x2|0.75": {
+   "HAP": 0.649,
+   "PAIR": 3.571,
+   "TTR": 0.752,
+   "coined": 0.827,
+   "fails": [
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 4.58
+  },
+  "it_dante|4x2|1.0": {
+   "HAP": 0.777,
+   "PAIR": 4.211,
+   "TTR": 0.841,
+   "coined": 1.0,
+   "fails": [
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 5.85
+  },
+  "it_dante|4x4|0.25": {
+   "HAP": 0.277,
+   "PAIR": 3.742,
+   "TTR": 0.402,
+   "coined": 0.385,
+   "fails": [
+    "PAIR"
+   ],
+   "misfit": 4.92
+  },
+  "it_dante|4x4|0.5": {
+   "HAP": 0.482,
+   "PAIR": 4.925,
+   "TTR": 0.589,
+   "coined": 0.588,
+   "fails": [
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 7.27
+  },
+  "it_dante|4x4|0.75": {
+   "HAP": 0.691,
+   "PAIR": 2.5,
+   "TTR": 0.77,
+   "coined": 0.795,
+   "fails": [
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 2.68
+  },
+  "it_dante|4x4|1.0": {
+   "HAP": 0.857,
+   "PAIR": 2.424,
+   "TTR": 0.894,
+   "coined": 1.0,
+   "fails": [
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 3.63
+  },
+  "it_dante|8x2|0.25": {
+   "HAP": 0.284,
+   "PAIR": 3.587,
+   "TTR": 0.42,
+   "coined": 0.403,
+   "fails": [
+    "S2",
+    "PAIR"
+   ],
+   "misfit": 4.62
+  },
+  "it_dante|8x2|0.5": {
+   "HAP": 0.481,
+   "PAIR": 4.038,
+   "TTR": 0.598,
+   "coined": 0.596,
+   "fails": [
+    "S2",
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 5.51
+  },
+  "it_dante|8x2|0.75": {
+   "HAP": 0.686,
+   "PAIR": 4.643,
+   "TTR": 0.772,
+   "coined": 0.803,
+   "fails": [
+    "S2",
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 6.71
+  },
+  "it_dante|8x2|1.0": {
+   "HAP": 0.842,
+   "PAIR": 3.125,
+   "TTR": 0.883,
+   "coined": 1.0,
+   "fails": [
+    "S2",
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 3.7
+  },
+  "la_pliny|4x2|0.25": {
+   "HAP": 0.325,
+   "PAIR": 6.154,
+   "TTR": 0.479,
+   "coined": 0.503,
+   "fails": [
+    "PAIR"
+   ],
+   "misfit": 9.7
+  },
+  "la_pliny|4x2|0.5": {
+   "HAP": 0.485,
+   "PAIR": 7.273,
+   "TTR": 0.618,
+   "coined": 0.662,
+   "fails": [
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 11.91
+  },
+  "la_pliny|4x2|0.75": {
+   "HAP": 0.656,
+   "PAIR": 10.303,
+   "TTR": 0.758,
+   "coined": 0.838,
+   "fails": [
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 17.91
+  },
+  "la_pliny|4x2|1.0": {
+   "HAP": 0.772,
+   "PAIR": 5.938,
+   "TTR": 0.839,
+   "coined": 1.0,
+   "fails": [
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 9.27
+  },
+  "la_pliny|4x4|0.25": {
+   "HAP": 0.295,
+   "PAIR": 4.963,
+   "TTR": 0.423,
+   "coined": 0.409,
+   "fails": [
+    "L1",
+    "PAIR"
+   ],
+   "misfit": 7.34
+  },
+  "la_pliny|4x4|0.5": {
+   "HAP": 0.489,
+   "PAIR": 5.663,
+   "TTR": 0.599,
+   "coined": 0.601,
+   "fails": [
+    "L1",
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 8.73
+  },
+  "la_pliny|4x4|0.75": {
+   "HAP": 0.689,
+   "PAIR": 6.087,
+   "TTR": 0.769,
+   "coined": 0.806,
+   "fails": [
+    "L1",
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 9.57
+  },
+  "la_pliny|4x4|1.0": {
+   "HAP": 0.841,
+   "PAIR": 10.476,
+   "TTR": 0.882,
+   "coined": 1.0,
+   "fails": [
+    "L1",
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 18.26
+  },
+  "la_pliny|8x2|0.25": {
+   "HAP": 0.294,
+   "PAIR": 4.912,
+   "TTR": 0.436,
+   "coined": 0.431,
+   "fails": [
+    "S2",
+    "PAIR"
+   ],
+   "misfit": 7.24
+  },
+  "la_pliny|8x2|0.5": {
+   "HAP": 0.488,
+   "PAIR": 5.303,
+   "TTR": 0.608,
+   "coined": 0.623,
+   "fails": [
+    "S2",
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 8.01
+  },
+  "la_pliny|8x2|0.75": {
+   "HAP": 0.67,
+   "PAIR": 6.049,
+   "TTR": 0.761,
+   "coined": 0.81,
+   "fails": [
+    "S2",
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 9.49
+  },
+  "la_pliny|8x2|1.0": {
+   "HAP": 0.813,
+   "PAIR": 10.0,
+   "TTR": 0.863,
+   "coined": 1.0,
+   "fails": [
+    "S2",
+    "PAIR",
+    "HAP"
+   ],
+   "misfit": 17.31
+  }
+ },
+ "manuscript_held": {
+  "EN": 43.19867315441806,
+  "F1": 50.0,
+  "F1s": 40.3,
+  "HAP": 0.22193052078881495,
+  "L1": 11.4,
+  "O1": 4.8,
+  "PAIR": 1.25609564259871,
+  "S2": 0.6035733603810967,
+  "S2rev": 0.005129486299201831,
+  "ST": 127.5538016525542,
+  "T": 229.4,
+  "TTR": 0.31900604432505036
+ },
+ "most_readable_passing": {
+  "de": {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": 1.43,
+    "z_swap": 1.24
+   },
+   "HO_tested": true,
+   "construction": "8x4:nulls0.3",
+   "misfit": 0.9,
+   "rate_bits": 3.35,
+   "words": 0.376,
+   "z_vs_control": {
+    "EN": 0.0,
+    "F1": -1.6,
+    "HAP": -4.1,
+    "L1": -0.3,
+    "PAIR": 0.6,
+    "S2": -2.6,
+    "S2rev": -0.3,
+    "ST": -2.5,
+    "T": 1.1
+   }
+  },
+  "en": {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": -1.1,
+    "z_swap": -1.51
+   },
+   "HO_tested": true,
+   "construction": "8x8:nulls0.85",
+   "misfit": 0.97,
+   "rate_bits": 0.86,
+   "words": 0.741,
+   "z_vs_control": {
+    "EN": 0.8,
+    "F1": -2.9,
+    "HAP": -3.8,
+    "L1": -2.4,
+    "PAIR": 0.5,
+    "S2": -2.4,
+    "S2rev": -1.2,
+    "ST": -1.2,
+    "T": 4.3
+   }
+  },
+  "it": {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": 0.41,
+    "z_swap": 1.02
+   },
+   "HO_tested": true,
+   "construction": "8x4:nulls0.3",
+   "misfit": 0.77,
+   "rate_bits": 3.41,
+   "words": 0.465,
+   "z_vs_control": {
+    "EN": -0.3,
+    "F1": -1.4,
+    "HAP": -2.4,
+    "L1": -2.5,
+    "PAIR": -0.1,
+    "S2": -1.9,
+    "S2rev": -1.1,
+    "ST": -0.9,
+    "T": 2.6
+   }
+  },
+  "la": {
+   "HO": {
+    "compatible": true,
+    "disfavoured": false,
+    "z_held": -0.85,
+    "z_swap": -1.17
+   },
+   "HO_tested": true,
+   "construction": "8x8:nulls0.7",
+   "misfit": 0.81,
+   "rate_bits": 1.71,
+   "words": 0.647,
+   "z_vs_control": {
+    "EN": 0.5,
+    "F1": -2.3,
+    "HAP": -4.8,
+    "L1": -1.6,
+    "PAIR": -0.3,
+    "S2": -1.2,
+    "S2rev": 0.9,
+    "ST": -0.3,
+    "T": 1.4
+   }
+  }
+ },
+ "readability": {
+  "de": {
+   "16x8": {
+    "class_bits_per_token": 7.0,
+    "letter_acc": 0.901,
+    "words": 0.677,
+    "words_seg": 0.533
+   },
+   "4x2": {
+    "class_bits_per_token": 3.0,
+    "letter_acc": 0.36,
+    "words": 0.102,
+    "words_seg": 0.088
+   },
+   "4x4": {
+    "class_bits_per_token": 4.0,
+    "letter_acc": 0.508,
+    "words": 0.228,
+    "words_seg": 0.187
+   },
+   "8x2": {
+    "class_bits_per_token": 4.0,
+    "letter_acc": 0.533,
+    "words": 0.228,
+    "words_seg": 0.193
+   },
+   "8x4": {
+    "class_bits_per_token": 5.0,
+    "letter_acc": 0.635,
+    "words": 0.376,
+    "words_seg": 0.315
+   },
+   "8x8": {
+    "class_bits_per_token": 6.0,
+    "letter_acc": 0.78,
+    "words": 0.522,
+    "words_seg": 0.441
+   },
+   "bits_per_symbol": 4.364,
+   "bits_per_word": 26.02,
+   "letters_per_word": 5.04,
+   "plain": "de_herbarium",
+   "train": [
+    "de_luther_nt",
+    "/tmp/claude-0/s/041493947802/scratchpad/raw/de_faust.txt"
+   ],
+   "train_chars": 700000
+  },
+  "en": {
+   "16x8": {
+    "class_bits_per_token": 7.0,
+    "letter_acc": 0.948,
+    "words": 0.849,
+    "words_seg": 0.781
+   },
+   "4x2": {
+    "class_bits_per_token": 3.0,
+    "letter_acc": 0.342,
+    "words": 0.169,
+    "words_seg": 0.137
+   },
+   "4x4": {
+    "class_bits_per_token": 4.0,
+    "letter_acc": 0.551,
+    "words": 0.392,
+    "words_seg": 0.351
+   },
+   "8x2": {
+    "class_bits_per_token": 4.0,
+    "letter_acc": 0.56,
+    "words": 0.365,
+    "words_seg": 0.291
+   },
+   "8x4": {
+    "class_bits_per_token": 5.0,
+    "letter_acc": 0.755,
+    "words": 0.616,
+    "words_seg": 0.553
+   },
+   "8x8": {
+    "class_bits_per_token": 6.0,
+    "letter_acc": 0.867,
+    "words": 0.741,
+    "words_seg": 0.679
+   },
+   "bits_per_symbol": 2.976,
+   "bits_per_word": 16.31,
+   "letters_per_word": 4.56,
+   "plain": "en_culpeper_herbal",
+   "train": [
+    "/tmp/claude-0/s/041493947802/scratchpad/raw/meaningful/texts/Historical - English - Literary - NT (KJV).txt",
+    "/tmp/claude-0/s/041493947802/scratchpad/raw/meaningful/texts/Historical - English - Technical - Secreta Alberti.txt"
+   ],
+   "train_chars": 700000
+  },
+  "it": {
+   "16x8": {
+    "class_bits_per_token": 7.0,
+    "letter_acc": 0.959,
+    "words": 0.866,
+    "words_seg": 0.668
+   },
+   "4x2": {
+    "class_bits_per_token": 3.0,
+    "letter_acc": 0.272,
+    "words": 0.089,
+    "words_seg": 0.031
+   },
+   "4x4": {
+    "class_bits_per_token": 4.0,
+    "letter_acc": 0.452,
+    "words": 0.229,
+    "words_seg": 0.133
+   },
+   "8x2": {
+    "class_bits_per_token": 4.0,
+    "letter_acc": 0.507,
+    "words": 0.239,
+    "words_seg": 0.146
+   },
+   "8x4": {
+    "class_bits_per_token": 5.0,
+    "letter_acc": 0.724,
+    "words": 0.465,
+    "words_seg": 0.327
+   },
+   "8x8": {
+    "class_bits_per_token": 6.0,
+    "letter_acc": 0.863,
+    "words": 0.676,
+    "words_seg": 0.496
+   },
+   "bits_per_symbol": 3.302,
+   "bits_per_word": 17.46,
+   "letters_per_word": 4.15,
+   "plain": "it_dante",
+   "train": [
+    "it_pittura",
+    "it_artusi_recipes",
+    "/tmp/claude-0/s/041493947802/scratchpad/raw/meaningful/texts/Historical - Italian - Literary - NT - Diodati.txt"
+   ],
+   "train_chars": 700000
+  },
+  "la": {
+   "16x8": {
+    "class_bits_per_token": 7.0,
+    "letter_acc": 0.952,
+    "words": 0.802,
+    "words_seg": 0.698
+   },
+   "4x2": {
+    "class_bits_per_token": 3.0,
+    "letter_acc": 0.298,
+    "words": 0.067,
+    "words_seg": 0.038
+   },
+   "4x4": {
+    "class_bits_per_token": 4.0,
+    "letter_acc": 0.475,
+    "words": 0.193,
+    "words_seg": 0.156
+   },
+   "8x2": {
+    "class_bits_per_token": 4.0,
+    "letter_acc": 0.529,
+    "words": 0.189,
+    "words_seg": 0.141
+   },
+   "8x4": {
+    "class_bits_per_token": 5.0,
+    "letter_acc": 0.744,
+    "words": 0.454,
+    "words_seg": 0.361
+   },
+   "8x8": {
+    "class_bits_per_token": 6.0,
+    "letter_acc": 0.889,
+    "words": 0.647,
+    "words_seg": 0.563
+   },
+   "bits_per_symbol": 3.139,
+   "bits_per_word": 21.37,
+   "letters_per_word": 5.92,
+   "plain": "la_pliny",
+   "train": [
+    "la_vulgate_nt",
+    "la_apicius_recipes",
+    "la_macer_herbal"
+   ],
+   "train_chars": 700000
+  }
+ },
+ "rule2_raw_reading_order_obs_exp": {
+  "ch->ch": [
+   330,
+   291.6
+  ],
+  "ch->q": [
+   309,
+   356.4
+  ],
+  "ch->sh": [
+   103,
+   164.0
+  ],
+  "q->ch": [
+   370,
+   331.9
+  ],
+  "q->q": [
+   367,
+   360.9
+  ],
+  "q->sh": [
+   234,
+   208.8
+  ],
+  "sh->ch": [
+   108,
+   172.9
+  ],
+  "sh->q": [
+   418,
+   263.4
+  ],
+  "sh->sh": [
+   120,
+   100.6
+  ]
+ },
+ "tests": {
+  "constructions_scored": 158,
+  "ngram_texts": 19,
+  "statistics_each": 9
+ }
+}

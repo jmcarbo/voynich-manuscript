@@ -1,0 +1,96 @@
+{
+ "Dh@1.0": [
+  {
+   "J_same_key_on_manuscript": -0.0215,
+   "J_same_key_on_no_message": [
+    -0.0227,
+    -0.0222,
+    -0.0192
+   ],
+   "J_true_key": [
+    0.5088,
+    4.523,
+    4.014
+   ],
+   "decode_acc": 1.0,
+   "tokens": 18932
+  },
+  {
+   "J_same_key_on_manuscript": -0.0328,
+   "J_same_key_on_no_message": [
+    -0.032,
+    -0.0326,
+    -0.0268
+   ],
+   "J_true_key": [
+    0.6373,
+    4.7,
+    4.062
+   ],
+   "decode_acc": 1.0,
+   "tokens": 18932
+  }
+ ],
+ "Eh@1.0": [
+  {
+   "J_same_key_on_manuscript": -0.193,
+   "J_same_key_on_no_message": [
+    -0.1611,
+    -0.1416,
+    -0.1468
+   ],
+   "J_true_key": [
+    -0.0822,
+    6.538,
+    6.62
+   ],
+   "decode_acc": 1.0,
+   "tokens": 18932
+  },
+  {
+   "J_same_key_on_manuscript": -0.1877,
+   "J_same_key_on_no_message": [
+    -0.1292,
+    -0.1463,
+    -0.1529
+   ],
+   "J_true_key": [
+    -0.0598,
+    6.554,
+    6.614
+   ],
+   "decode_acc": 1.0,
+   "tokens": 18932
+  },
+  {
+   "J_same_key_on_manuscript": -0.1893,
+   "J_same_key_on_no_message": [
+    -0.152,
+    -0.1302,
+    -0.1446
+   ],
+   "J_true_key": [
+    -0.0771,
+    6.554,
+    6.631
+   ],
+   "decode_acc": 1.0,
+   "tokens": 18932
+  },
+  {
+   "J_same_key_on_manuscript": -0.1875,
+   "J_same_key_on_no_message": [
+    -0.1532,
+    -0.1264,
+    -0.1461
+   ],
+   "J_true_key": [
+    -0.0631,
+    6.556,
+    6.619
+   ],
+   "decode_acc": 1.0,
+   "tokens": 18932
+  }
+ ]
+}

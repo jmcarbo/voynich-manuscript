@@ -31,8 +31,9 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from investigation.common import save, voynich
+from investigation.common import SCRATCH
 
-IMG = Path("/tmp/claude-0/s/041493947802/scratchpad/img")
+IMG = SCRATCH / "img"
 FORCED = ["f1r", "f72r", "f72v", "f87r", "f90r", "f93r", "f96r", "f115r"]
 CANVAS = {"f72r": ["71v and 72r"], "f72v": ["72v (part)"], "f90r": ["90r"], "fRos": ["85v and 86r (foldout)"]}
 

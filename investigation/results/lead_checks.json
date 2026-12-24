@@ -1,0 +1,105 @@
+{
+ "IT": {
+  "across line breaks": {
+   "expected": 18.3,
+   "observed": 19,
+   "odds": 1.05
+  },
+  "joined over a line break": {
+   "attested": 56,
+   "breaks": 3338,
+   "random pairing": 55.4
+  },
+  "line starts": {
+   "expected": 425.3,
+   "observed": 218,
+   "ratio": 0.51
+  },
+  "line starts, two down": {
+   "expected": 314.4,
+   "observed": 370,
+   "ratio": 1.18
+  },
+  "minimal pairs, same page": 2.06,
+  "q then sh": [
+   493,
+   470.6
+  ],
+  "sh then q": [
+   896,
+   456.9
+  ],
+  "within lines": {
+   "expected": 558.5,
+   "observed": 896,
+   "odds": 2.34
+  }
+ },
+ "ZL": {
+  "across line breaks": {
+   "expected": 19.2,
+   "observed": 17,
+   "odds": 0.86
+  },
+  "joined over a line break": {
+   "attested": 72,
+   "breaks": 3379,
+   "random pairing": 72.1
+  },
+  "line starts": {
+   "expected": 429.3,
+   "observed": 227,
+   "ratio": 0.53
+  },
+  "line starts, two down": {
+   "expected": 317.6,
+   "observed": 375,
+   "ratio": 1.18
+  },
+  "minimal pairs, same page": 2.22,
+  "q then sh": [
+   485,
+   461.1
+  ],
+  "sh then q": [
+   896,
+   447.6
+  ],
+  "within lines": {
+   "expected": 547.3,
+   "observed": 896,
+   "odds": 2.43
+  }
+ },
+ "generators, line starts": {
+  "naibbe_pliny": 1.12,
+  "timm": 1.07,
+  "v12": 0.48,
+  "v13": 1.47
+ },
+ "natural texts, line starts": {
+  "ar_avicenna": 1.02,
+  "ar_quran": 1.01,
+  "cak_annals": 0.92,
+  "cu_marianus": 1.13,
+  "de_herbarium": 0.73,
+  "de_luther_nt": 1.03,
+  "en_culpeper_herbal": 0.96,
+  "fi_kalevala": 0.94,
+  "he_nt": 1.04,
+  "it_artusi_recipes": 1.07,
+  "it_dante": 1.03,
+  "it_pittura": 0.99,
+  "la_abbrev_pliny": 1.11,
+  "la_apicius_recipes": 1.12,
+  "la_macer_herbal": 1.14,
+  "la_pliny": 1.24,
+  "la_vulgate_nt": 0.98,
+  "mi_nt": 1.02,
+  "nah_nican": 1.24,
+  "nl_cruydeboeck": 1.03,
+  "tl_nt": 0.87,
+  "tr_nt": 1.06,
+  "zh_pinyin_matthew": 1.14
+ }
+}

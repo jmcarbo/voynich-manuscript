@@ -1,0 +1,980 @@
+{
+ "reports": [
+  {
+   "key": "breaks",
+   "summary": "Rule 2 stops at line breaks. Within lines, an sh- word is followed by q- with odds ratio 2.41 [2.22, 2.62] (ZL, against all other words except q-). Across line breaks inside a paragraph the ratio is 0.86 [0.49, 1.44]: 16 cases against 18.0 expected. IT gives 1.01 [0.59, 1.67]. In enciphered Latin poured into the same lines, the test gave the right verdict 92-97% of the time and the wrong one at most 3%.\n\nSkipping line-edge words does not bring the rule back. At drawing gaps and paragraph breaks q- is too rare to test Rule 2 alone. Pooling all start-class rules, gaps come out partly carried.\n\nThe rule works at glyph level, not through stored phrases: it survives removing the ten biggest sh- word types and the ten commonest q- words. It holds along the line but looks weaker after a line's first word.\n\nThree further avoidances are confirmed on separate sheets: sh then ch, sh then l, and q then a gallows. After neighbour rules and place in line are allowed for, nothing is left at distances 2-5, so there is no sign of a writing cycle.\n\nAn unplanned find is that line starts depend on the line above. Successive lines start alike 227 times against 381 expected; 19 ordinary texts give 0.90-1.11 of expectation. Generator v12 already contained this rule, but rounds 1-2 never reported it.\n\nThis counts against neighbour rules that live in a cipher stream running over line ends. It does not count against a message whose writer applies the habits line by line.",
+   "answer": "Rule 2 does not cross line breaks; for drawing gaps and paragraph breaks it cannot be decided on its own, though the pooled neighbour rules are only partly carried over gaps. This points to a line-by-line writing habit instead of dependence inside a continuous cipher stream, and it does not decide whether there is a message.",
+   "claims": [
+    {
+     "id": "breaks-1-line",
+     "claim": "Rule 2 (sh- word then q- word) is absent across line breaks inside a paragraph, and so is Rule 1. Both work inside the line and restart at the next one.",
+     "bears_on": "both",
+     "evidence": "Odds ratio for a following q-, given hand block and last glyph, sh- against all other classes except q-. ZL within lines 2.41 [2.22, 2.62] (894 of 2830 sh- words); across breaks 0.86 [0.49, 1.44] (16 of 114, 18.0 expected). IT 2.30 [2.11, 2.54] and 1.01 [0.59, 1.67]. sh- against ch-: 2.26 within, 0.84 [0.44, 1.56] across (IT 2.18 and 1.06). With the same word remainder: 2.08 within, 0.98 [0.42, 2.26] across. Pooled strength at breaks (1 = carried in full, 0 = restarted): Rule 1 0.06 (se 0.04) ZL, 0.08 IT; full first-to-first table 0.22 (se 0.10) ZL, 0.29 IT, the upper end of what restarting controls give. Escapes: last-but-one word to first word 1.00 [0.67, 1.46]; last to second 1.18 [0.64, 2.01]; last-but-one to second 0.86 [0.55, 1.30]. Caveats: round 2 had already glimpsed the break result; hand 3 alone has only about 1 expected case.",
+     "controls": "Pliny enciphered one letter per token with homophones, 100 texts per type, in the manuscript's own lines, pages and margins, tuned to the same within-line sizes: (a) straight through, (b) restarting at lines, (c) restarting at lines and gaps, plus versions without a message. Right verdict: a 92%, b 94%, c 97%; wrong at most 3%. The ZL likelihood score of -8.1 is below all 200 straight texts (median +7.8) and typical of restarting ones (median -8.5). Straight texts with 36% of line-first words overwritten, the least that explains line-start habits, score this low 1% of the time, and never match the pooled strengths.",
+     "discriminates": "Against neighbour dependence that belongs to an enciphered or generated stream poured across line ends. Neutral between no message and a message enciphered with habits applied line by line, since control b carries a full message and passes.",
+     "confidence": 0.93,
+     "reproduce": "python -m investigation.r3_breaks_cross power; python -m investigation.r3_breaks_cross look; python -m investigation.r3_breaks_verdict final; python -m investigation.r3_breaks_raw; python -m investigation.r3_breaks_anatomy"
+    },
+    {
+     "id": "breaks-2-gaps",
+     "claim": "Rule 2 on its own cannot be tested at drawing gaps or paragraph breaks. Taken together, the neighbour rules are weakened at gaps but not wiped out, so a drawing is a softer interruption than a line end.",
+     "bears_on": "how",
+     "evidence": "Gaps: 1 of 35 sh- words followed by q- in ZL (1.3 expected), 2 of 40 in IT (1.6 expected), because only 3-4% of words after a gap start with q-. Paragraph breaks: 3 of 36 (1.8 expected) in ZL, 2 of 35 in IT. Pooled strength at gaps: Rule 1 0.29 (se 0.10) in ZL, 0.30 in IT; first-to-first table 0.57 (se 0.22) and 0.56. Both miss the 95% range of straight controls (0.76-1.18 and 0.63-1.36) and of restarting controls (-0.17 to 0.15 and -0.18 to 0.47), so the pre-set rule returns 'neither'. At paragraph breaks both pooled strengths fit a restart. This softens round 1's statement that the y-then-qo link is lost at gaps.",
+     "controls": "The same control texts. For Rule 2 alone at gaps the right verdict comes only 23-46% of the time, at paragraph breaks 0-26%. For the pooled strengths at gaps it is 93-99%.",
+     "discriminates": "Little on meaning. A mix of narrow gaps (carried) and wide gaps (restarted) would give the same intermediate value; gap widths are not in the transcription.",
+     "confidence": 0.7,
+     "reproduce": "python -m investigation.r3_breaks_verdict final; python -m investigation.r3_breaks_cycle2 (section gaps)"
+    },
+    {
+     "id": "breaks-3-anatomy",
+     "claim": "Rule 2 is a glyph-level habit spread over many words, not a few stored phrases. It acts only between immediate neighbours and holds along the line, but looks weaker between a line's first and second words.",
+     "bears_on": "how",
+     "evidence": "ZL: the 894 sh-then-q cases use 173 different sh- words and 244 different q- words; the commonest pair, shedy qokedy, occurs 21 times. Same-remainder odds ratio 2.08; without the 10 largest sh- types 2.08 [1.70, 2.50]; without the 10 commonest q- words 2.15 [1.85, 2.50]; without both 1.94 [1.54, 2.50]. Words seen at most 3 times: 1.91 [1.39, 2.62] for sh-/ch- words, 2.50 [1.85, 3.32] for q- words; both rare 1.59 [0.80, 3.15], too few to decide. One common value fits all remainders (p 0.12). At distance 2 it is gone: 1.08 [0.96, 1.20]. By place from the line end there is no trend (p 0.48); the last pair of the line has 2.58. First to second word 1.30 [0.83, 2.01] against 2.54 later (p 0.003, chosen after seeing the table). An sh inside a word shows a weaker effect, 1.51 [1.22, 1.91]. IT agrees on every point (first-word contrast p 0.006).",
+     "controls": "Exact conditional tests with fixed margins within hand block; variation between words calibrated by simulation at one common odds ratio.",
+     "discriminates": "Against copying or memory of fixed phrases and against a codebook of word pairs. A cipher whose writer picks spellings by the previous glyph, and a message-free habit, both remain.",
+     "confidence": 0.88,
+     "reproduce": "python -m investigation.r3_breaks_anatomy"
+    },
+    {
+     "id": "breaks-4-map",
+     "claim": "There are a few more rules of this kind, mostly avoidances: sh- is seldom followed by ch- or l-, and q- is seldom followed by a gallows. Beyond the immediate neighbour nothing remains, so word starts along a line show no writing cycle.",
+     "bears_on": "how",
+     "evidence": "97 cells tested in each edition, found on one half of the sheets and confirmed on the other, both ways round, with Rule 1 and place in line in the null. ZL observed/expected: sh>q 660/489, sh>ch 153/224, sh>l 56/94, q>gallows 120/170. IT: 686/509, 169/240, 54/98, 129/176. ch>gallows is raised in both (325/262, 321/263) but fully confirmed only in ZL. No raised cell leads back to sh-, so there is no closed loop. Leftover order at distances 2, 3, 4, 5 (1 = chance): ZL 0.98, 1.08, 0.94, 0.75; IT 1.02, 0.91, 0.85, 1.00. Same-class returns are not significant (z at most 1.8). A first version without place in the null gave 2.3-2.6 at every distance; that was drift along the line, not a cycle.",
+     "controls": "Message-free v12 gave no cell in either half. A planted cycle with a hidden phase is detected clearly when it favours a class 2.7-fold (scores 1.5-2.9, z 3.7-15) but not reliably at 1.6-fold; a sham plant stays at chance. A cycle weaker than about twofold is therefore not excluded.",
+     "discriminates": "Against a strong periodic procedure, such as stepping round fixed columns in a set order. Neutral on meaning.",
+     "confidence": 0.83,
+     "reproduce": "python -m investigation.r3_breaks_map map; python -m investigation.r3_breaks_final; python -m investigation.r3_breaks_cycle2"
+    },
+    {
+     "id": "breaks-5-column",
+     "claim": "The start of a line depends on the start of the line above, mainly by not repeating it. This was unplanned. Generator v12 already had a fitted rule for it, but rounds 1-2 never reported it.",
+     "bears_on": "how",
+     "evidence": "Consecutive lines of a paragraph, first lines excluded, start with the same class 227 times against 381.4 expected in ZL (ratio 0.60, z -10.4) and 227 against 378.4 in IT. Hand 1 (Currier A) 0.46, hand 2 0.58, hand 3 0.78; the two halves of the sheets 0.57 and 0.62; lines 4 and later only 0.56. Line above > line below, observed/expected: q>q 16/70, o>o 13/48, q>ch 47/22, q>sh 48/25, o>q 121/83. s>s is not avoided (60/62). Two lines down the same start is raised (1.22, z 4.8); at three and four lines it is near chance. The information is about 0.105 bits per line. Last glyphs of lines show nothing (ratio 1.00) and second words slight likeness (1.08). It was found and tested on the same sheets, so the halves are a consistency check, not independent confirmation.",
+     "controls": "Expectation from permuting line starts among lines of the same page and similar line number. 19 natural texts in the same layout: ratios 0.90-1.11, z -2.3 to 3.2. Naibbe 1.13, Timm 1.07. v12 (fitted) 0.53; v13 goes the wrong way at 1.34. A folded letter stream, one letter per line, matches the distance-1 ratio and the information in most of five texts but falls short at distance 2 (upper limits 0.98-1.11 against 1.22).",
+     "discriminates": "Against any text, readable or enciphered, simply poured into lines without regard to where lines start. It fits a writer who looks at or remembers the line start above, or who wrote line starts as a column. Neutral between message and no message.",
+     "confidence": 0.9,
+     "reproduce": "python -m investigation.r3_breaks_column; python -m investigation.r3_breaks_map map (section DOWN); python -m investigation.r3_breaks_cycle2 (section column)"
+    }
+   ],
+   "remaining": [
+    "Drawing gaps by width: measure gap widths on the public Beinecke scans and test whether neighbour rules carry over narrow gaps and restart at wide ones. Feasible, but it needs image measurement of about 600 lines.",
+    "Line-start rule in the held-out contest: give every variant, with and without a message, a dependence on the line start above plus Rule 2 that restarts at each line, then see whether the Currier B rejection of dense messages survives. Feasible now.",
+    "Were line starts written first, as a column? Compare ink density and pen state of line-first glyphs with the next glyph and with the line above. Feasible on public scans, with moderate power.",
+    "Rule 2 at gaps and paragraph breaks cannot be settled from this manuscript: with 35-40 sh- words at each kind of boundary and q- at 3-4%, no better statistic will supply the missing counts.",
+    "The first-word weakness of Rule 2 (1.30 against 2.54) was noticed after the fact. No unused paragraph text remains to confirm it; the label and circular text could serve as a small independent sample.",
+    "Whether real scribes who encipher line by line develop such restarting habits needs a writing experiment; it cannot be answered from public data."
+   ]
+  },
+  {
+   "key": "contest",
+   "summary": "The repaired contest gives every cell a second word-edge table, a line-edge strength and the same freedom to retry words. It covers 27 cells, 400 draws each, 100-200 bootstraps, both split directions in Currier B, ZL, and 6 cells in IT.\n\n- **Gate:** no message now passes in both directions (p_fit .99/.61, p_test .33/.64).\n- **Excluded both ways, ZL and IT:** one code word per word (code book); letter pairs as whole-word classes; the 8x4 folded edge cipher at full rate. In ZL also the sheet-keyed versions of the first two and the unfolded pair cipher.\n- **Compatible both ways at one symbol per word:** differential glyph-sum ciphers and the 4x2 folded edge cipher. The best one (glyph sums mod 100, homophonic differences) carries about 19,000 letters in Currier B, decodes 100% with its key and scores like no message.\n- **Round 2's half-density exclusion is gone.**\n\nThe contest cannot separate those two ciphers from no message (AUC .27-.63). 92% of true texts of the best cipher pass as no message.\n\nMy stronger prediction, that no statistic could see them, failed. With both writers' habits tuned exactly, they still differ from no message by about 5 text-sds. That does not help, because the manuscript sits 32-46 text-sds from every cell tested, no message included. Errors in the habit model swamp the signal.\n\nOutside checks: Naibbe rejects no message and passes only the letter-to-word-class cell. Timm fits no cell.",
+   "answer": "No: as run, this contest cannot separate a habit-preserving message of about one letter (or 3 bits) per word from no message, so these statistics cannot settle meaning for that class. They do exclude, in Currier B, one-word-per-word code books, letter pairs as whole-word classes, unfolded letter-pair edge ciphers, and 8x4 folded edge ciphers at full rate.",
+   "claims": [
+    {
+     "id": "contest3-1-repaired-verdicts",
+     "claim": "With Rule 2, a line-edge strength and equal writer freedom in every cell, no message describes held-out Currier B sheets in both directions. The encodings that stay excluded in both directions are full-rate code books (one plaintext word per word), letter pairs as whole-word classes, unfolded letter-pair edge ciphers and 8x4 folded edge ciphers. One-letter glyph-sum difference ciphers and 4x2 folded edge ciphers are compatible in both. Round 2's exclusion at half density is gone.",
+     "bears_on": "meaning",
+     "evidence": "ZL, p_fit/p_test, original then swapped split. No message .99/.33, .61/.64. Eh@1.0 (difference cipher with homophones) .62/.525, .87/.415. Dh@1.0 .955/.17, .335/.27. F4h@1.0 (4x2) .985/.38, .605/.185. Excluded: Wh@1.0 0/0, 0/0; Ws@1.0 0/0, 0/0; Nh@1.0 0/0, 0/0; Ns@1.0 0/0, 0/0; Ph@1.0 0/0, 0/0; F8h@1.0 .01/.005, 0/0; F8nh@1.0 .01/0, 0/0. Weakly excluded: Mh@1.0 (letter as word middle) .03/.02, .01/.14. Undecided at full rate: Lh .03/.06, .11/.08; Ls; Ms; Gh; DNh. At half rate L, D, E, M, W and 4x2 are compatible both ways; Nh and F8h are undecided. IT (6 cells): no message .48/.315, .45/.775; E .415/.06, .45/.475; F4h 1.0/.285, .315/.71; F8h, Nh and Wh excluded both ways. Main misfits (z): code books, repeated words +4 to +8 and repeated pairs -3 to -5; letter pairs, repeated pairs -3 to -4; 8x4, line edges +3 to +7; unfolded pairs, line edges about +200.",
+     "controls": "All cells have the same 9 parameters, 400 draws, surrogate and search. Word book and tables come from the fit half only. The message writer follows the no-message law restricted to the required class, by retrying up to 200 times. Bootstraps: 200 for key cells, 100 for the rest. Gate and verdict rules were written before the run. The E cell was added after a generator-only check, when only the no-message manuscript score had been seen. 108 ZL p-values plus 24 IT, uncorrected, so only verdicts with p < .01 in each direction are called firm. IT is a sensitivity check, not a replication.",
+     "discriminates": "Separates encodings that flatten word frequencies, force repeated pairs or break line-edge habits from no message and from one-symbol ciphers that keep the habits. Caveats: F4h@1.0 passes the 15 statistics but usually shows too little sh-then-q (median log ratio .10 against .42; about 8% of 120 random glyph deals reach .30). In one IT direction the fitted no-message point also misses Rule 2, so the 15 statistics feel that rule only weakly.",
+     "confidence": 0.8,
+     "reproduce": "ED=ZL FIT=0 python -m investigation.r3_contest_run table ms (also FIT=1, ED=IT with CELLS=...); python -m investigation.r3_contest_fold; python -m investigation.r3_contest_report -> /home/user/voynich-manuscript/investigation/results/r3_contest.json (cells, verdict)"
+    },
+    {
+     "id": "contest3-2-cannot-separate",
+     "claim": "Constructive result: a cipher that carries one plaintext letter in every word, decodes perfectly with its key and keeps all the modelled habits cannot be told from no message by the held-out contest. A pass for 'no message' is therefore not evidence against that class of message.",
+     "bears_on": "meaning",
+     "evidence": "Cipher E: each glyph has a number, a word's class is its glyph sum mod 100, and each letter owns as many of the 100 differences between neighbouring classes as its frequency asks. At the manuscript-fitted parameters it decodes 100% over 18,932 words of Currier B (19-20 letters after medieval spelling merges; 3.75-3.93 bits a letter). Recovery at the manuscript-fitted parameters, 24 texts per message cell against 60 with no message, original/swapped split. AUC of D(cell) minus D(no message): E .33/.55, F4h .27/.63, Dh .55/.83, Lh .56/.69, Mh .74/.76, F8h .80/.95, Nh .97/1.00, Wh 1.00/1.00. True E texts pass as no message in 92%/92% of cases, and no-message texts pass as E in 92%/90%. The manuscript's own difference is ordinary under both (E: 83% and 55% of message and no-message texts at least as high; swapped 25% and 35%).",
+     "controls": "Plaintexts for recovery (Dante, Cruydeboeck, Vulgate) were never used in fitting. Rule set in advance: can tell if AUC >= .80, cannot if <= .65. E and F4h fall under 'cannot' in both directions; W, N and F8h under 'can'. So the same test has power against the excluded encodings.",
+     "discriminates": "Shows which carriers the contest can see (code book, letter pairs, 8x4 fold) and which it is blind to (one-letter glyph-sum differences, 4x2 fold). It does not make E historically likely: retrying words until a mod-100 sum fits is laborious, and I know of no such practice from 1404-1438.",
+     "confidence": 0.85,
+     "reproduce": "ED=ZL FIT=0 python -m investigation.r3_contest_run recover (also FIT=1); results/r3_contest.json key recovery"
+    },
+    {
+     "id": "contest3-3-model-error-swamps",
+     "claim": "It is not true that no statistic could ever see these ciphers. If the writer's habits were known exactly, the E and 4x2 ciphers would still differ from no message by about 5 times one text's scatter. But the best-tuned model of every kind misses the manuscript by 32-46 such units, so the habit model, not the message, is the bottleneck.",
+     "bears_on": "both",
+     "evidence": "27 whole-text statistics (the contest's 15 plus 12 new), with the imitating side's 10 habits tuned to the other. E against its closest no-message imitator: distance 4.7 (3.3 on the contest's 15). E imitating no message: 5.8 (4.1). F4h: 5.4 (2.9) and 5.7 (3.8). AUC .98-1.00 throughout. Control, no message against no message: 0.9, AUC .67. What stays visible: page unevenness and repeats of common words (E), Rule 2 and middle-to-middle information (F4h). Manuscript against each tuned cell, squared distance with about 17 expected: no message 1356, E 1057, Lh 1152, F4h 1330, Nh 2144. No message falls short by about 15 sds on word-length correlation of neighbours, on middle-to-middle information, and on two-glyph information across the word space.",
+     "controls": "The no-message control was tuned by the same procedure. This contradicts my own prediction that E would be hidden. It took two repairs, both logged in the docstring: a finer last tuning round, and a 10th habit for how strongly common words are preferred. With 9 habits the control was clean (AUC .55) and E stood 7-8 units off. With 10 habits the control AUC (.67) just missed my .65 validity limit. An earlier fixed-setting comparison is void: two no-message settings also separated perfectly. D and L were not run in the final version.",
+     "discriminates": "Separates 'the statistics hold no information on a message' (false for these ciphers) from 'the information cannot be used without a far better habit model' (supported). E fits the manuscript better than no message here, but with every cell so far off that is not evidence for a message.",
+     "confidence": 0.7,
+     "reproduce": "ED=ZL FIT=0 python -m investigation.r3_contest_sharp ab control Eh@1.0 F4h@1.0; same with ms none Eh@1.0 F4h@1.0 Nh@1.0 Lh@1.0; results/r3_contest.json keys sharp_*"
+    },
+    {
+     "id": "contest3-4-outside-texts",
+     "claim": "Outside check: given its own word book, the contest rejects 'no message' for a real enciphered text (Naibbe) and passes only the carrier closest to its mechanism. It gives no verdict for Timm's message-free text, because no cell fits it.",
+     "bears_on": "meaning",
+     "evidence": "p_fit/p_test. Naibbe (Pliny, 18,001 words in Currier B's lines): no message .015/.01; E .585/.005; F4h .04/.015; Nh 0/.01; Wh 0/0; letter to whole-word class Lh .45/.14, the only pass. Timm (self-citation program, 15,933 words, own lines and pages): no message 0/0, with the lowest held-out distance (48.8) but still rejected; Lh 0/.01 (50.3); all others 0/0.",
+     "controls": "Word book, rule tables and surrogates were rebuilt for each text. Same 9 parameters, 400 draws and bootstraps as for the manuscript. One text of each kind, one split direction, 6 cells. My prediction for Naibbe held. My prediction that Timm would pass or nearly pass no message failed.",
+     "discriminates": "Shows that the contest can reject no message when a cipher ignores scribal habits, and that a pass is not automatic. It does not validate the family for message-free texts written by another process.",
+     "confidence": 0.65,
+     "reproduce": "ED=NAIBBE FIT=0 CELLS=none,Eh@1.0,F4h@1.0,Lh@1.0,Nh@1.0,Wh@1.0 python -m investigation.r3_contest_run table ms; same with ED=TIMM (run Timm's public jar first with text.lines_to_create=2400, output in scratchpad/r3_contest/timm)"
+    },
+    {
+     "id": "contest3-5-length-link",
+     "claim": "Exploratory: part of what every cell misses is that neighbouring words in Currier B have bodies of similar length, beyond page style and both word edges. Short words next to short words carry much of it, so wrongly split words may explain part of it.",
+     "bears_on": "how",
+     "evidence": "Correlation of middle length (glyph units between first and last glyph) between a word and the next, above a shuffle within the same page, first glyph, last glyph and place in the segment. ZL +.054 (z 9.9), IT +.059 (z 10.3); all three blocks z 3.6-7.6. It fades with distance: ZL .023, .013, -.002 at 2, 3 and 4 words. With only words of 4 or more glyph units: ZL +.024 (z 2.7), IT +.049 (z 6.2). Message-free v12 +.072; Timm -.016; Naibbe -.016; the contest's no-message family -.007.",
+     "controls": "The shuffle keeps page style and every edge rule. 200 shuffles. Tested on two message-free outside texts, one enciphered text and the contest's own generator. ZL falls below my z >= 4 rule once short words are dropped; IT does not. Prompted by the misfit just seen, not predicted.",
+     "discriminates": "Separates a link between neighbours from page or section style. It does not bear on meaning: a message-free generator (v12) shows it too. It names a habit the next generators need.",
+     "confidence": 0.55,
+     "reproduce": "python -m investigation.r3_contest_middle; results/r3_contest.json key neighbour_body_length"
+    }
+   ],
+   "remaining": [
+    "A better habit model is the bottleneck. Every cell misses the manuscript by more than 30 text-sds on 27 statistics, mainly neighbour word length, middle-to-middle information and two-glyph information across the space. Adding those habits to all cells and repeating r3_contest_sharp would show whether the roughly 5-sd message signal can ever be reached. Feasible from public data.",
+    "A ciphertext-only attack on glyph-sum ciphers. With the true key the plaintext comes out whole, so the information is in the text. An attack with proven power on generated E and D texts could exclude the class directly, which this contest cannot. Feasible, but round 2's hill-climb failed on its own positive control.",
+    "Full-rate letter-to-word-class ciphers (Lh, Ls), plain glyph sums (Gh), sheet-keyed middles (Ms) and letter pairs in glyph-sum differences (DNh) sit near p .05 and stay undecided. About 500 bootstraps and a sharper surrogate would settle most of them within this family. Feasible.",
+    "The 4x2 folded edge cipher passes the 15 statistics but reproduces Rule 2 only with rare glyph deals. Adding Rule 2 as a required statistic and choosing the deal to suit it would test this last edge escape. Feasible.",
+    "The exclusions hold for one family of writing procedures in Currier B only. Herbal A was not rerun. Outside checks used one text of each kind and one split direction; more enciphered and message-free texts would calibrate the method. Feasible.",
+    "In principle no statistic can exclude every message. A writer who picks words with exactly the no-message probabilities, driven by an evened-out message stream, produces text with the same law. Only a working decipherment, a key, or outside evidence on how the book was made could settle that. Not feasible from the text alone."
+   ]
+  },
+  {
+   "key": "attack",
+   "summary": "I built ciphertext-only attacks and checked their power first on positive controls. The controls were written by the contest generator at the manuscript's fitted no-message habits, with a cipher class injected: Currier B, 18,900/7,000/2,000 tokens; Herbal A, 7,000/2,000. Plaintexts were Vulgate, Dante and Luther; the language models were trained on other texts. Nulls were the generator without a message, v12, v13, the manuscript shuffled within lines and timm, all at equal effort. Pre-set rule: tau = max(null) + 2 sd.\n(a) Differential glyph-sum: a staged beam scores partial keys only on items whose glyphs are already assigned. It recovers the exact key (27/27 glyph numbers), which round 2's hill-climb could not. Detection uses J = H(class) - H(difference), which needs no language model. All positives are detected in B at every size, and in Herbal A at 7,000 even with 25% token errors. ZL and IT are null-like everywhere; IT at 18,900 (0.0057) is above every null but below tau (0.0060).\n(b) One-letter homophonic ciphers keyed on (first, last), (first, last, gallows) or (last, length): an annealer with the maximum-likelihood homophonic score (trigram + H(decoded)) reads the positives at 95-99% of letters. The manuscript is null-like in all 9 attack settings, 0.08-0.31 bits below tau. Power is lost at 25% token errors, at 20% nulls with 7,000 tokens, and partly at 2,000 tokens.\n(c) Folded edge stream: no positive is detected at any size, and even the true key scores inside the null range. This statistic is blind to that class.\nNaibbe (a message-bearing cipher of another family) is null-like in all three attacks.",
+   "answer": "At the demonstrated power, both the one-key differential glyph-sum cipher and the one-letter-per-token homophonic ciphers keyed on first/last glyph (with gallows or length) are excluded for Currier B and for Herbal A at 7,000 tokens, because ZL and IT score like no-message texts while every matched cipher control is detected. The folded 4x2 edge stream cannot be decided this way: even its true key scores inside the null range.",
+   "claims": [
+    {
+     "id": "attack-1-dsum-excluded",
+     "claim": "A one-key differential glyph-sum cipher (moduli 21-26, one letter per token in reading order) is excluded in Currier B at 2,000-18,900 tokens and in Herbal A at 7,000 tokens. It is excluded even with 20% unmarked nulls (B, 2,000-18,900 tokens) or 25% token errors (B at 18,900 and Herbal A at 7,000). The staged beam recovers such keys exactly, and the manuscript's best key looks like no message.",
+     "bears_on": "meaning",
+     "evidence": "Currier B, 18,900 tokens: positives J = 0.4913 (la), 0.3808 (it), 0.6196 (de), 0.2976 (la, 20% nulls), 0.1259 (10% errors), 0.0438 (25% errors). Nulls 0.0018-0.0043 (3x generator without message, v12, v13, 2x shuffled); tau 0.0060. ZL 0.0026, IT 0.0057. At 7,000: positives 0.153-0.627, nulls 0.0049-0.0188, tau 0.028, ZL 0.0099, IT 0.0112. At 2,000: positives 0.055-0.164, tau 0.048, ZL 0.0345, IT 0.0315. Herbal A at 7,000: positives 0.034-0.225, tau 0.031, ZL 0.0035, IT 0.0034. Found key = true key (27/27 glyph numbers up to a unit multiple; J equals the true-key J 0.4913).",
+     "controls": "Matched null texts in the same frame and size, with the same search (all 6 moduli; positives were given only their true n, a handicap). Leave-one-out false alarms 3/37 summed over the five frame/size settings. Naibbe (a message, another family) is null-like.",
+     "discriminates": "Separates 'the token stream is this cipher' (J at least 0.04, 7-100 times the null maximum) from no message. IT at 18,900 tops every null by 0.0014 but stays under the pre-set tau, so by rule it is not a lead. The final letter-solve step is weak (36-100% of letters), so the exclusion rests on detection, not on readout.",
+     "confidence": 0.8,
+     "reproduce": ". /tmp/claude-0/s/041493947802/scratchpad/env.sh; python -m investigation.r3_attack_run gen; python -m investigation.r3_attack_run a; python -m investigation.r3_attack_sum  -> investigation/results/r3_attack_a.json"
+    },
+    {
+     "id": "attack-2-feature-homophonic",
+     "claim": "One-key, one-letter-per-token homophonic ciphers whose letter depends on (first glyph, last glyph), (first, last, gallows) or (last glyph, length bin) are excluded in Currier B at 18,900 and 7,000 tokens (rate 1.0, up to 10% errors, plaintext in Latin, Italian or German). (first, last) is also excluded in Herbal A at 7,000 tokens, tested in Latin only. They are NOT excluded at 25% token errors, with 20% unmarked nulls at 7,000 tokens, or in short sections.",
+     "bears_on": "meaning",
+     "evidence": "The score is the maximum-likelihood homophonic score: trigram log2 P plus H(decoded); true Latin plaintext gives 0.587. B 18,900: first/last-keyed positives score about 0.72 and read 99.6% (la), 99.3% (it) and 88-95% (de). Thresholds by setting: -0.55 to -0.97. ZL best margin to tau -0.189, IT -0.237. Power: 4/4 per design at 18,900 (20% nulls included); 3/4, 3/4 and 4/4 at 7,000; 0/3 at 25% errors. Herbal A 7,000: 1/1 detected and read 98.7%; ZL margin -0.188, IT -0.166. The manuscript is null-like in all 45 settings x 2 editions.",
+     "controls": "Same 3 attacker alphabets x 3 language models on every null and on the manuscript; positives only with their true model. Leave-one-out false alarms 1/37. The plain-likelihood score was first found to be degenerate (every cell mapped to 'i', -2.38 on every text, the manuscript included) and was replaced before any full run.",
+     "discriminates": "Within these ciphers the attack reads only the class stream, which the plaintext and key fix whatever word the writer picks inside a class, so power does not depend on how realistic the generator is. A manuscript of this class would have scored more than 1 bit per symbol above where it sits.",
+     "confidence": 0.75,
+     "reproduce": "python -m investigation.r3_attack_run b; python -m investigation.r3_attack_sum -> investigation/results/r3_attack_b.json (scores, decode_acc, tau, verdict)"
+    },
+    {
+     "id": "attack-3-fold-undecidable",
+     "claim": "The folded edge stream (letter pairs onto 4 first-glyph and 2 last-glyph classes) cannot be detected by a trigram attack on the folded alphabet. Even with its true key, the cipher scores inside the range of no-message texts, so neither the manuscript's null-like score nor any search effort can settle this class this way.",
+     "bears_on": "both",
+     "evidence": "Positives detected: 0 of 4 at 18,900, 7,000 and 2,000 tokens (B), 0 of 1 in Herbal A. True-key scores 0.9965-1.0015 bits per symbol against null ranges 0.98-1.05 and tau 1.010-1.110 (r3_attack_oracle.json: 18/18 'blind statistic'). The attack recovers the 2 last-glyph classes at 0.6-0.98 and the 4 first-glyph classes at 0.54-0.67, so it partly finds the key but cannot tell it from the habits. Manuscript null-like (IT at 18,900: 1.0065, tau 1.0097).",
+     "controls": "True-key labelling scored under all 48 label permutations, best kept; same nulls and models as for the manuscript.",
+     "discriminates": "Shows the null is a blind statistic, not a weak search: the no-message texts' edge habits fit the folded language model as well as a real folded message does.",
+     "confidence": 0.7,
+     "reproduce": "python -m investigation.r3_attack_run c; python -m investigation.r3_attack_oracle -> investigation/results/r3_attack_c.json, r3_attack_oracle.json"
+    },
+    {
+     "id": "attack-4-scope",
+     "claim": "These nulls exclude only the classes attacked: other cipher families pass unseen. The message-bearing Naibbe ciphertext is null-like in all three attacks. Re-keyed (per-sheet) variants, word-middle or whole-word codebook classes, the non-differential glyph sum, and plaintexts outside Latin, Italian and German (for b) were not attacked.",
+     "bears_on": "meaning",
+     "evidence": "Naibbe: (a) J 0.0021 at 18,900 (nulls 0.0018-0.0043); (b) margin -0.32 at 18,900; (c) margin -0.016. Verdict null-like in every frame and size.",
+     "controls": "Naibbe was run with the same effort as the manuscript and the nulls.",
+     "discriminates": "Keeps the exclusions of claims 1-2 from being read as 'no message'. They remove two specific hand-workable designs, not ciphers in general.",
+     "confidence": 0.85,
+     "reproduce": "python -m investigation.r3_attack_sum -> investigation/results/r3_attack_summary.json, key 'naibbe' in every row"
+    }
+   ],
+   "remaining": [
+    "Feasible now: per-sheet re-keyed versions of (a) and (b). The same attacks per sheet will lose power, which has to be measured at about 300-1,000 tokens per sheet.",
+    "Feasible now: the non-differential glyph-sum class, and classes keyed on word middles (r2 midhash). These need an objective that cannot be met by a degenerate key, e.g. a homophonic likelihood over partial keys.",
+    "Feasible now: a stronger letter-solve step for (a), with more restarts or a 4-gram model, so that recovered keys are also read reliably, not just detected.",
+    "Feasible now: a folded-stream test made conditional on a fitted edge-habit model (Rule 1, Rule 2, line edges), scoring only what is left over. That is the only route left for class (c); this attack is blind to it.",
+    "Feasible now: more nulls (only 7-8 per setting; tau = max + 2 sd is coarse), and (b) language models for other candidate plaintexts (Czech, Hebrew, Greek in Latin letters, abbreviated Latin).",
+    "Not reachable this way: ciphers that drop or merge letters (25% token errors already kill (b)), Naibbe-type verbose ciphers, and transposed streams."
+   ]
+  },
+  {
+   "key": "frontier",
+   "summary": "I rebuilt the edge frontier with two-sided rules on held-out sheets of ZL (blocks A1, B2, B3). Each cipher is written by a scribe who obeys every edge habit fitted to the tuning half. The habit model is a field along each line with Rule 1, first-to-first and last-to-last tables plus line-start and line-end terms. Each construction gets its strengths refitted. I scored 158 constructions on 9 statistics: T, F1, L1, S2, S2rev, ST, EN, PAIR and HAP. They span folds 4x2 to 16x8, glyph assignments, nulls up to 85%, sheet keys, page transposition and hybrids, over 4 plaintexts. Higher orders were scored on 15 texts against 12 calibrators.\n\nReadability comes from a character 6-gram reader trained on other authors. It decodes without word spaces, so these numbers are far lower than round 2's same-author ones.\n\nEverything that passes, including higher orders, is a lossy channel. The best cases are 8x4 with 30% or more nulls (38-62% of words) and 8x8 with 70-85% nulls in Latin and English only (65-74% of words, at 0.9-1.7 bits per token). Nothing reaches 80%. The 16x8 fold, the only one readable in most languages, never passes, even with 85% nulls.\n\nThe hybrid reads 100% but fails exact word pairs in all 24 points. Coining new words to escape that breaks the hapax share instead.\n\nEvery passing cipher needs the first-to-first habit (Rule 2) as a separate habit. The no-message writer needs it too.\n\nThe free-choice bounds are loose: 5.3 bits per token for edges under all habits, 11.2 for whole tokens. What binds is the pattern of plaintext dependence, not capacity.\n\nThe bands are generous because the no-message control misses line-start, line-end, hapax share and exact pairs on held-out sheets. Under strict bands nothing passes, the control included.",
+   "answer": "Under two-sided held-out tests, every edge cipher that passes all statistics (including higher orders) recovers at most 38-74% of plaintext words for a key-holding other-author reader without word spaces, at 0.9-3.4 bits per token. The hybrid that restores readability fails the exact-word-pair test in all 24 cases. So within this machinery the edge escape is a lossy channel or nothing, not a readable message, and it still needs Rule 2 as a separate writing habit.",
+   "claims": [
+    {
+     "id": "frontier-1-two-sided",
+     "claim": "Required two-sided on held-out sheets, reading-order single-key edge ciphers pass only at the 4x2 fold (about 3 bits per token) in all four plaintexts. At 4x4 they pass the 9 local statistics in Latin and Italian but fail L1 in German and English, and fail higher orders in Latin (disfavoured) and Italian (incompatible). At 8x4 and above they fail F1, L1, S2 and line-start, and higher orders by z about 10. Nulls rescue 8x4 in all four languages (q 0.3 to 0.85). 8x8 passes only in Latin (q 0.7, 0.85) and English (q 0.85). 16x8 never passes, at any null rate, with sheet keys or with transposition. Sheet keys and page transposition fail above 4x4 or 8x2, mostly on S2 and F1.",
+     "bears_on": "both",
+     "evidence": "Held-out ZL: T 229.4, F1 50.0, L1 11.4, S2 0.604, S2rev 0.005, ST 127.6, EN 43.2 mbit, PAIR 1.256, HAP 0.222. 4x2 single misfit 0.75-0.78 in la, it, de and en. 8x4 single misfit 1.57-2.83 (fails F1, L1, S2, ST). 8x8 single 5.4-9.5. 16x8 single 6.8-12.1. 8x4 with nulls 0.3: 0.77-0.90, passes. 16x8 with nulls 0.85: 1.09-1.51, fails F1. Higher orders (o45 beyond the rule null, 12 calibrators: mean -1.5/-2.7, sd 12.6/12.0, held/swap): ZL 15.5/18.2; 4x2 ciphers 7-46 (z against ZL -0.8 to 1.7, compatible); la 4x4 66.7/73.8 (z 2.34/2.95, disfavoured); it 4x4 z 1.30/2.07 (incompatible); 8x4 with nulls 0.3 z 0.4-1.9 (compatible); la 8x4 single 168/184; la 16x8 single 551/569.",
+     "controls": "No-message control: the same habit field, same fitting, 6 seeds. Bands were set on it before any cipher was scored: |ctrl - ms| + 3 sqrt2 max(sd, 5% of |ms|). The control passes its own bands, so these are calibrated but generous. It misses ST (100 against 128), EN (59 against 43), HAP (0.094 against 0.222) and PAIR (1.02 against 1.26) on held-out sheets. Under strict bands nothing passes, the control included. IT held-out values fall inside the ZL bands (agreement between readings, not replication). Plaintexts: Pliny, Dante, the German herbal, Culpeper. Strengths are fitted on the tuning half and scored on the held-out half with a fresh seed.",
+     "discriminates": "It separates a dense, readable reading-order edge cipher (fails) from a lossy or null-diluted one (passes). It does not separate a diluted cipher from no message: the best passing points sit within about 2.6 sd of the control on every statistic except HAP (hapax share), and T for English (4.3).",
+     "confidence": 0.7,
+     "reproduce": "python -m investigation.r3_frontier_sweep; python -m investigation.r3_frontier_extra; python -m investigation.r3_frontier_ngram la_pliny:4x2_single ... (list in investigation/results/r3_frontier_ngram.json); python -m investigation.r3_frontier_final"
+    },
+    {
+     "id": "frontier-2-readability",
+     "claim": "A reader who knows the key, uses a character 6-gram model trained on other authors in the same language, and sees no word spaces recovers few words. Fully correct words: 4x2 7-17%, 4x4 19-39%, 8x4 38-62%, 8x8 52-74%, 16x8 68-87% (Latin, Italian, German, English). The most readable construction that passes everything: Latin 8x8 with 70% nulls (65% of words, 1.71 bits per token); English 8x8 with 85% nulls (74%, 0.86 bits); Italian 8x4 with 30% nulls (47%, 3.41 bits); German 8x4 with 30% nulls (38%, 3.35 bits). None reaches the 80% mark fixed in advance. Folds readable at that level (16x8 in Latin, Italian and English) fail in every variant.",
+     "bears_on": "meaning",
+     "evidence": "r3_frontier_read, 2 passages of 1500 letters per language. Words recovered: la 0.067/0.193/0.189/0.454/0.647/0.802 (4x2, 4x4, 8x2, 8x4, 8x8, 16x8); it 0.089/0.229/0.239/0.465/0.676/0.866; de 0.102/0.228/0.228/0.376/0.522/0.677; en 0.169/0.392/0.365/0.616/0.741/0.849. Reader cross-entropy on the plaintext: 3.0-4.4 bits per symbol.",
+     "controls": "The readers are trained on different authors: Vulgate, Apicius and Macer for Pliny; Alberti, Artusi and Diodati for Dante; Luther and Faust for the herbal; KJV and Secreta Alberti for Culpeper. Training is capped at 700k characters. The fold rule (frequency rank mod k) is the ciphers' own. Nulls, sheet keys and transposition are assumed known to the reader, which is the best case for the cipher.",
+     "discriminates": "It tells 'recoverable by its owner' apart from 'lossy' for edge-only messages. A human reader with context, or a stronger model, could do better, so these are lower bounds on readability.",
+     "confidence": 0.6,
+     "reproduce": "python -m investigation.r3_frontier_read (writes scratchpad r3_frontier/read.json)"
+    },
+    {
+     "id": "frontier-3-hybrid",
+     "claim": "The hybrid (the edge gives the class, the word middle gives the member) reads 100% but fails the exact-word-pair test in all 24 points (6 folds x 4 languages). Plaintext letter 4-grams recur as repeated word pairs that edge-fixed permutation breaks. Spelling new words instead lowers the excess only partly while pushing hapax share far above the manuscript's. No coinage rate passes both.",
+     "bears_on": "meaning",
+     "evidence": "Hybrid PAIR 2.2-6.6 against ms 1.256 (control 1.02, sd 0.058; band upper about 1.76); misfit 3.2-12.1. At 4x2 and 4x4, PAIR is the only failure. Fresh coinage for empty groups: PAIR 3.4-4.9 at 4x2. Coinage rate rho 0.25-1.0 (Latin, Italian; 4x2, 4x4, 8x2): PAIR never below 2.42; HAP 0.28-0.86 (ms 0.222), failing from rho 0.5. The middle must carry 2.6-6.2 bits per token, and the lexicon needed coined words for 11-34% of tokens.",
+     "controls": "The edges are identical to the non-hybrid cipher, which passes PAIR (0.95-1.07), so the failure comes from the message in the middle. Middle groups are balanced by frequency, and the within-group choice follows frequency.",
+     "discriminates": "It tells a readable one-key hybrid apart from no message. Not tested: a hybrid that writes the index by a systematic spelling rule rather than a lookup. In the rho runs, the coined word for an empty group was reused, which keeps PAIR high at large rho.",
+     "confidence": 0.6,
+     "reproduce": "python -m investigation.r3_frontier_sweep (hyb_ and hybf_ fields); python -m investigation.r3_frontier_extra (hybrid_rho)"
+    },
+    {
+     "id": "frontier-4-rule2-habit",
+     "claim": "Rule 2 must be a separate habit of the writer whether or not there is a message. Without the first-to-first habit, a passing 4x2 cipher loses Rule 2 and shows a reversed tendency. The no-message writer without it misses F1. In reading-order folds of 8x4 and above, plaintext dependence flattens Rule 2 and raises its reverse even with the habit.",
+     "bears_on": "how",
+     "evidence": "Raw held-out ZL counts in reading order (observed/expected from the last-glyph rule): sh->q 418/263.4, ch->q 309/356.4, q->sh 234/208.8, q->ch 370/331.9 (S2 0.604, S2rev 0.005). Latin 4x2 with the habit: S2 0.46, S2rev -0.06 (passes). With gamma=0: S2 -0.09, S2rev 0.25 (fails). Latin 8x4 single: S2 0.09, S2rev 0.36 with the habit, 0.08 and 0.40 without. No-message writer without the habit: F1 -13.3 against 50.0 (fails), S2 0.26.",
+     "controls": "Same fitting procedure, gamma fixed at 0, same held-out half and bands.",
+     "discriminates": "It separates 'Rule 2 comes from a writing habit' from 'Rule 2 comes from the plaintext'. A message does not produce it; it works against it at the readable folds.",
+     "confidence": 0.8,
+     "reproduce": "python -m investigation.r3_frontier_sweep (rows 4x2:single_noB, 8x4:single_noB, and ctrl_noB in sweep_base.json)"
+    },
+    {
+     "id": "frontier-5-free-bits",
+     "claim": "Free choice left once the fitted habits are obeyed is an upper bound on the message rate whatever the cipher. It is at most about 5.3 bits per token in the edges and about 11.2 bits per token for whole tokens (held-out cross-entropy). The habits remove only about 0.3 bits from the edges. So capacity does not bind. The binding constraint is the pattern of plaintext dependence (F1, L1, S2, higher orders), and that caps passing edge constructions at about 3.4 bits per token (8x4 with 30% nulls).",
+     "bears_on": "both",
+     "evidence": "Edge cross-entropy under the habit field (forward algorithm, trained on the tuning half, scored on held-out): 5.322 bits per token, against an edge unigram of 5.618. Glyph n-gram over lines with spaces: orders 2-6 give 12.18, 11.22, 11.52, 12.23, 13.15 bits per token. Higher-order structure in ZL itself, against 12 calibrators: z 1.35/1.74 (not significant). IT: z 2.48/3.70.",
+     "controls": "Models are trained on the tuning half and scored on the held-out half, per hand block. Cross-entropy is at least the entropy rate, so these are upper bounds. Sheet heterogeneity inflates them.",
+     "discriminates": "It bounds what any cipher could carry. Too loose to exclude a readable message by capacity alone.",
+     "confidence": 0.6,
+     "reproduce": "python -m investigation.r3_frontier_extra (bits in scratchpad r3_frontier/extra.json; copied into investigation/results/r3_frontier.json)"
+    }
+   ],
+   "remaining": [
+    "The habit field does not reproduce line-start, line-end, hapax share or exact pairs on held-out sheets, so the relative bands are generous and strict bands reject everything, the control included. A no-message writer that matches those (for example with copying and sheet-level drift) would sharpen the test. Feasible.",
+    "Readability rests on a 6-gram reader trained on other authors, capped at 700k characters. A neural model or larger corpora could raise the 38-74% figures, perhaps past 80% at 8x8 with nulls. Feasible with public texts.",
+    "Only lookup-table hybrids were tested. A hybrid that writes the index by a systematic middle-spelling rule, scored on middle-glyph statistics, is untested. Feasible.",
+    "Additions made after the main sweep are exploratory: the heavier null sweep and the coinage trade-off. Higher orders were tested on 15 of 53 passing constructions. ZL only for ciphers; blocks pooled, not Herbal A and Currier B separately. Feasible.",
+    "Thin or null-diluted messages (under about 2 bits per token) still cannot be told from no message: the best passing points sit within about 2.6 sd of the no-message control on most statistics. External evidence (a key or a crib) would be needed; not feasible from the text alone.",
+    "Files: investigation/r3_frontier_{lib,sweep,read,extra,ngram,final}.py. Results: investigation/results/r3_frontier.json (60,901 bytes, just under 60 KiB but over 60 KB in decimal units; one more trim would be needed if the limit is meant in decimal KB) and investigation/results/r3_frontier_ngram.json. Scratch: /tmp/claude-0/s/041493947802/scratchpad/r3_frontier/frontier.svg, a small-multiples plot of words recovered against misfit. It was not visually checked because no SVG renderer was available."
+   ]
+  },
+  {
+   "key": "gaps",
+   "summary": "I settled what the key-like sequences are not, and added one test from a class of evidence the panel had not used. The panel's file says one hand wrote the f57v ring, and the Yale image agrees with it. It is exactly 4 x 17 signs. It starts at a visible radial stroke and repeats with no sign added or dropped. Only 2 or 3 of its 68 cells vary in form. The ring cannot be the alphabet of the running text. Four of its signs occur only in the key-like sequences, and eight of the commonest text glyphs (e, a, i, ch, n, q, sh, s) are missing from it. The f49v column repeats a 6-sign block, (f|p) o r y e @140, three times. The ring also alternates f and p, at one of its 17 places. None of the four sign columns matches its lines, follows the ring's order or reads like words downward. That leaves a counting sequence or a stock fill, and the data cannot separate the two. On f116v, the two Voynich-letter words are attested Voynichese (sheey 144 times, oror 5 times). Whoever added them could write or copy the script, but no line pairs a Voynich word with a readable equivalent. The new test is that no word ever runs across a line break: the upper bound is 0.7% of breaks, with 67-86% sensitivity to splits I planted. This fits writing line by line, or a cipher whose words are fixed units. It does not decide meaning. The 2023-2026 papers I found agree with the established items and change none. Zhang and Sheng independently find that two-key ciphers tie with no message, which favours the reviewer who weakened the Currier B rejection. About 99 tests were run. The column tests are exploratory.",
+   "answer": "The key-like sequences are ordered, repeating lists of signs, partly in signs the text never uses, so they are neither an alphabet of the text nor a gloss or index to its lines. No marginal note shows anyone reading the script, and Voynich words never cross a line break. None of this decides whether the text has meaning.",
+   "claims": [
+    {
+     "id": "gaps-1",
+     "claim": "The f57v ring is a strictly periodic sequence of 17 signs written four times. It starts at a radial stroke at about 10:30. Only 2 or 3 of its 68 cells differ in form: place 9 reads f,f,p,p in both editions, place 8 is k or m in IT only, and one cell is c or I. Its sign set is not the alphabet of the running text. @169, @170 and @171 occur only in key-like sequences, @172 once elsewhere in a circle, v once in paragraph text and x 22 times. The eight commonest running glyphs (e a i ch n q sh s) are missing. Ring signs cover 54% of glyph occurrences and 11% of word tokens, against 98% and 92% for the 17 commonest glyphs. The inner line f57v.5 reuses the rare ring signs but not in ring order.",
+     "bears_on": "how",
+     "evidence": "Agreement at lag 17 is 0.961 in ZL and 0.904 in IT; the median at other lags is 0.0 and 0.05. Of the 17 places, 15 agree in all four cycles in ZL. I unwrapped the ring from the Yale image (/tmp/claude-0/s/041493947802/scratchpad/r3_gaps/img/u57v.jpg). All four cycles show the same order, and each cycle ends at the stroke with nothing extra. At that resolution I cannot settle f against p or k against m. The inner line follows ring order no better than chance (Kendall concordance 12 against a null of -0.13, p 0.39).",
+     "controls": "For the inner line, the null reorders its signs at random (20,000 draws). The coverage comparison uses the 17 commonest glyphs of the running text in ZL, excluding the key pages.",
+     "discriminates": "This rules out the ring being a list of the text's letters, which a key, an abecedary or a cipher alphabet for the running text would need. It is compatible with a scale or counter in four quarters and with ornamental fill. Because writing one fixed order four times is a copying task, place 9 reading f,f,p,p shows that this writer treated f and p as interchangeable.",
+     "confidence": 0.85,
+     "reproduce": "python -m investigation.r3_gaps_keys (sections T1, T2, T8) -> investigation/results/r3_gaps_keys.json"
+    },
+    {
+     "id": "gaps-2",
+     "claim": "The f49v column repeats a 6-sign block, (f|p) o r y e @140, three times, broken by short fillers (k s, @164) and ending in d y e k y. It is the second fixed repeating sequence in the book, and it has the same f/p swap at its head as the f57v ring. Taken together, the f49v, f66r, f76r and f75v columns show no link to their lines. The sign does not equal the line's first glyph, Rule 1 does not join them, and sign plus first word is not an attested word. No column follows the ring's order or shares letter pairs with another column. Read downward, none is word-like. f66r has no repeats but uses the ring-only signs @169 and @172, as well as x.",
+     "bears_on": "both",
+     "evidence": "In f49v the longest repeated run is 6 signs, against 1.9 for a shuffled column (p 0.00025 in ZL, 0.001 in IT). Equal bigram pairs number 12 against 1.7. Over the 72 pairs of sign and line, 5 signs match the line's first glyph, against 4.5 expected (p 0.46). The edge statistic gives p 0.18, attested words p 0.82, and ring order p at least 0.16. On the image, a later hand wrote '1 2 3 4 5' beside the first five block signs, a reader's numbering. The f66r alignment of 34 signs to 32 lines skips two signs, and that choice is mine.",
+     "controls": "Each test shuffles the signs within their page (4,000 draws). As controls, I took columns of line-first glyphs from 26 consecutive real lines and from 17 natural texts in the same frame. Their longest repeat reaches at most 5, and 5 occurs in only 1.3% and 0.6% of columns.",
+     "discriminates": "This rejects the columns as line initials, an index or a gloss, and rejects a message written down the column. The 72 pairs give the test good power: initials would push equality far above 4.5. It cannot separate a cyclic count or numbering from a scribe repeating a stock sequence. I had seen the f49v repeat by eye before writing the test, so the test is exploratory.",
+     "confidence": 0.75,
+     "reproduce": "python -m investigation.r3_gaps_keys (sections T3, T4, T5, T7, T3_controls); crops in /tmp/claude-0/s/041493947802/scratchpad/r3_gaps/img/c49v_col.jpg, c66r_a.jpg, c66r_low.jpg"
+    },
+    {
+     "id": "gaps-3",
+     "claim": "No marginal note shows that an early user could read the script. On f116v, line 4 begins with two words in Voynich-like letter forms; ZL reads them 'oror sheey', and both are attested Voynichese words. They are followed by German-like 'valsch vbren ... gaf mich o', with no translation relation. The other lines are cross-separated pseudo-Latin. The f66r note in Latin script beside a Voynich label and the f17r top note in Latin cursive are not glosses that I can read.",
+     "bears_on": "meaning",
+     "evidence": "On the Yale image I read line 2 as '+ anchiton (or michiton) oladabad + multos(?) + te + [ligature] cere + portad + m..', line 3 as '..x + marix + morix + vix + ..+ ma[t]ria +', and line 4 as '[aror/oror] [c-c-c-y-like word] valsch vbren [s]o nim gaf mich o'. The first line I cannot read. Its first letter has a looped ascender like a Voynich gallows. On f17r I can make out only 'ma..er a..ar' and a word with an abbreviation stroke. On f66r I can see 'mus' and '-del' at the cut-off left edge. In ZL paragraph text, sheey occurs 144 times, oror 5, aror 6. IT does not transcribe f116v.",
+     "controls": "Readings published by others: ZL's own comments, Newbold's 'michiton oladabas', and the Voynich Ninja f116v thread (https://www.voynich.ninja/archive/index.php/thread-710.html). Round 1 had already noted German colour notes, French month names and Marci's letter columns on f1r (https://www.theartnewspaper.com/2024/09/25/voynich-manuscript-scans-reveal-early-decoding-attempt).",
+     "discriminates": "The note shows that someone, possibly a scribe, could write well-formed, attested Voynich words, or copy them from the book. That is evidence of writing, not of reading. A bilingual gloss would have been strong evidence for meaning, and none exists. The note is equally compatible with no message.",
+     "confidence": 0.7,
+     "reproduce": "Crops /tmp/claude-0/s/041493947802/scratchpad/r3_gaps/img/c116v_top.jpg, c116v_lines.jpg, c17r_zoom.jpg, c66r_bot.jpg from https://collections.library.yale.edu/manifests/2002046; word counts in r3_gaps_keys.json T8_f116v_words_in_text"
+    },
+    {
+     "id": "gaps-4",
+     "claim": "This class of evidence is new to the panel: no Voynich word continues across a line break. Joining the last token of a line to the first token of the next gives an attested word no more often than random pairs from the same page. The estimated split rate is about 0, with an upper 95% bound of 0.3-0.7% of line breaks in Currier A and B and in both editions. Neighbours inside a line join into attested words far more often than chance.",
+     "bears_on": "how",
+     "evidence": "The excess E over the page-shuffled null is -2.9 (ZL A, 761 pairs), -0.9 (ZL B, 1,633), -4.1 (IT A) and +2.3 (IT B, p 0.32). The upper bounds are 0.0057, 0.0066, 0.0032 and 0.0073. For neighbours inside a line, E is +89 to +170 (p 0.001).",
+     "controls": "As a positive control, I split the next line's first word in the manuscript itself, at rates of 5, 10 and 20%. Sensitivity is 0.67 in Currier A and 0.81-0.86 in B. Natural Latin, German and Italian texts poured without splits stay near null: Vulgate E 4.3 (p 0.024), German herbal 3.0, Italian -2.6. With 10% planted splits they show E of 83-179. The null permutes next-line starts within each page, 1,000 draws.",
+     "discriminates": "This excludes a copyist who carried an exemplar's continuous text and split words at line ends. Lines are filled with whole tokens, consistent with the line as the unit of writing, which agrees with Rule 1 stopping at line breaks. A cipher whose tokens are units predicts the same, so this does not bear on meaning. A split whose rejoined word is a hapax cannot be detected. I found no verified medieval rate of words split at line ends, so how unusual zero is remains unquantified.",
+     "confidence": 0.8,
+     "reproduce": "python -m investigation.r3_gaps_split -> investigation/results/r3_gaps_split.json (about 50 s)"
+    },
+    {
+     "id": "gaps-5",
+     "claim": "The 2023-2026 literature contains no independently checked decipherment, and none of the papers below overturns an established item. Several are unreviewed preprints, but they independently reach the same results as the panel. Zhang and Sheng find that ciphers with two keys, or ciphers of word classes, tie with Timm and Schinner's copying. That supports the reviewer who found the Currier B rejection fragile. Two papers report the strong coupling between word edges and the reset at line breaks, which independently supports Rule 1. Chunaev finds that the Naibbe cipher shares the manuscript's copy-and-edit profile, which supports treating copying statistics as neutral.",
+     "bears_on": "both",
+     "evidence": "Greshko 2025, Cryptologia, the Naibbe cipher (https://doi.org/10.1080/01611194.2025.2566408): its author says it is almost certainly not how the manuscript was made. Zhang and Sheng (https://arxiv.org/abs/2610.34499): word pairs sharing a line recur across the book at 0.071 in ZL and 0.053 in IT, against 0.139-0.411 in 28 natural texts; solvers find nothing readable; a nomenclator with two keys and heavy miscopying is excluded except for Arabic and Hebrew. Rozanova and Temerev (https://arxiv.org/abs/2608.17096): word edges share 0.2 bits, more than any prose control, and Naibbe and self-citation fail to reproduce this. Schwartz preprint, labelled preliminary and partly AI-generated (https://bootloops.ai/voynich.pdf): no generator reproduces the edge coupling. Kummervold (https://arxiv.org/abs/2612.17262): memory of word boundaries resets at every line break in all five hands. Chunaev (https://arxiv.org/abs/2612.21159): edited copies carry 25-35% of held-out weight against 1.5-8.9% in natural texts. Parisel: per-folio ch/sh vowel switch (https://arxiv.org/abs/2604.25979) and directional layers (https://arxiv.org/abs/2604.19762). Davis and Layfield, singulion and misbinding (https://doi.org/10.4000/16k0a). Not checked, abstracts not retrieved: Timm 2026 (https://doi.org/10.1080/01611194.2026.2693462), Kinnison 2026 (https://doi.org/10.1080/01611194.2026.2697318), Ou 2026 (https://doi.org/10.21203/rs.3.rs-9755825/v1), and 'One Hand, Five Labels' against the five hands (https://zenodo.org/records/19169450, unreviewed). The decipherment claims I found, such as https://doi.org/10.5281/zenodo.21861922 on f57v and https://arxiv.org/abs/2505.02261, are self-published with no independent check.",
+     "controls": "I sampled the arXiv listing, Crossref and OpenAlex for 'voynich' since 2023, and read the abstracts or full text that were openly available. I found no new multispectral results for f1r beyond Davis 2024. The search was not exhaustive, and paywalled papers were read only through their titles or secondary summaries.",
+     "discriminates": "The independent support for Rule 1 and the tie between two-key ciphers and no message point the same way as the panel's open items. Parisel's per-folio ch/sh switch could confound Rule 2, which concerns sh against ch words, and has not been tested against it.",
+     "confidence": 0.65,
+     "reproduce": "Sources saved in /tmp/claude-0/s/041493947802/scratchpad/r3_gaps/web/ (arx.html, abs_*.html, p_*.pdf/txt, schwartz.txt, cr.json, oa.json)"
+    }
+   ],
+   "remaining": [
+    "Test Rule 2 within folios that share one state of Parisel's ch/sh vowel switch. This is feasible now with the ZL and IT files.",
+    "Measure how often medieval scribes split words at line ends, using public diplomatic transcriptions with line breaks (for example TEI corpora of Latin and German herbals). This would show whether the zero in gaps-4 is unusual or ordinary. Feasible from public data.",
+    "Settle place 9 (f against p) and place 8 (k against m) of the ring, and @192 against r on f49v, from multispectral or higher-resolution images. The public IIIF images used here are too coarse.",
+    "Read line 1 of f116v from the 2016 multispectral images that Cipher Mysteries reports. This is feasible if those images are public.",
+    "Read the Timm 2026 and Kinnison 2026 Cryptologia papers. They are paywalled; access through a library is feasible.",
+    "Find out whether the later numerals 1-5 on f49v line up with the column signs or with the lines. This needs a closer physical or ink examination and decides whether a later reader took the signs to be numerals."
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "key": "stats",
+   "verdicts": [
+    {
+     "id": "breaks-1-line",
+     "verdict": "narrowed",
+     "reason": "All numbers reproduce (r3_breaks_verdict, r3_breaks_raw). Rule 1 restarts (lamG 0.06, se 0.04). Rule 2 needs narrowing. I wrote a power test that uses the manuscript's own break margins and no generator (r3_review_stats_breakpower): line-last and line-first words are re-paired within page, weighted by psi for sh- then q-. Full carry-over at the within-line strength is excluded (P(OR <= observed) .003 in ZL and in IT). Half-strength carry-over (psi 1.55) gives .033 in ZL and .095 in IT. Carry-over at Rule 2's own first-to-second-word strength (1.30) gives .087 and .255. Surviving wording: Rule 2 is not carried across line breaks at its within-line strength; a weak carry-over, as weak as Rule 2 at a line's first word, cannot be excluded. Rule 1 does restart.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "breaks-2-gaps",
+     "verdict": "narrowed",
+     "reason": "Reproduces: at gaps lamR is 0.57 (se 0.22) and lamG 0.29 (se 0.10), with the verdict 'NEITHER' in both editions; Rule 2 alone has 1-2 cases. 'Neither' means the value lies outside both control families, so the controls may not describe gap words at all. Surviving wording: Rule 2 cannot be tested at gaps or paragraph breaks. Pooled neighbour rules at gaps fall between the carried and restarting controls. That is a mixture of gap kinds or a misfit of the controls, not established evidence that a drawing interrupts less than a line end does.",
+     "checked_by_running": true,
+     "confidence": 0.6
+    },
+    {
+     "id": "breaks-3-anatomy",
+     "verdict": "confirmed",
+     "reason": "r3_breaks_anatomy reproduces: 173 sh- types and 244 q- types; odds ratios without the top word types 1.94-2.33; first-to-second word 1.30 against 2.54 later (p .003, chosen after the fact). The run also gives a place-from-start heterogeneity p of .014, which the dossier leaves out; it is driven by the first pair. I checked the confound with Parisel's per-folio ch/sh switch (r3_review_stats_rule2page). Stratified by page and last glyph, the odds ratio is 2.45 [2.22, 2.67] in ZL. In each third of pages ranked by sh- share it is 2.30-2.67, and IT agrees, so per-folio switching does not produce Rule 2.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "breaks-4-map",
+     "verdict": "confirmed",
+     "reason": "r3_breaks_final reproduces the four firm cells in both editions (sh>q, sh>ch, sh>l, q>gal) and ch>gal in ZL only. The split-half confirmation over 97 cells is sound. The planted-cycle check bounds only cycles of about twofold or more, as the claim already says. Surviving wording as stated: no strong periodic procedure; a weak cycle is not excluded.",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "breaks-5-column",
+     "verdict": "confirmed",
+     "reason": "I re-implemented it independently with investigation.common's parser and a within-page shuffle (r3_review_stats_misc). Ratio 0.58 (z -9.1) in ZL and 0.57 (z -9.6) in IT; 25 of 28 sheets in ZL and 27 of 29 in IT fall below expectation, so no single sheet carries it. The finding is post hoc, so the halves are a consistency check, as the dossier says.",
+     "checked_by_running": true,
+     "confidence": 0.88
+    },
+    {
+     "id": "contest3-1-repaired-verdicts",
+     "verdict": "narrowed",
+     "reason": "The table reproduces from the stored files. Two problems. (1) The pass for no message is a pass under a surrogate whose residual sd is 2.2-2.5 times one text's scatter for no message, and 1.2-1.8 times for the message cells (r3_review_stats_contestdirect). I scored the manuscript's held-out statistics directly against 200 fresh texts at each cell's fitted point, with refit jitter added. No message gives D 159 in ZL0 (median 15, p .000; line edges z 11-13) and D 37 in ZL1 (p .025). Every other cell also fails, so 'compatible' means 'inside a wide surrogate tolerance'. (2) The firm 8x4 exclusion is an artefact of the prior box: F8h's fitted beta (2.5) and lam (2.6-3.0) sit on the box edge. Widening only the box (beta to 6, gam to 4, lam to 7), with the same draws, surrogate and bootstrap, gives F8h p_fit/p_test .12/.06 (ZL0) and .07/.22 (ZL1), which is compatible both ways by the pre-set rule (r3_review_stats_foldbox). Nh and Wh stay at p 0 in the wide box, and no message passes (.95/.88, 1.0/1.0). Surviving wording: within this family, code books (W), letter pairs as whole-word classes (N) and the unfolded pair cipher (P) are rejected in both directions, robust to a wider box. The 8x4 fold is undecided. No cell, no message included, fits the held-out sheets once surrogate error is removed.",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "contest3-2-cannot-separate",
+     "verdict": "narrowed",
+     "reason": "Confirmed: E decodes 100% at the fitted parameters (my run: reader 1.0). The AUCs reproduce from rec_ZL0 and rec_ZL1. But AUC for E is .33 [.21, .44] and for F4h .27 [.16, .38] in ZL0, both significantly BELOW .5: true message texts fit their own cell worse, relative to no message, than message-free texts do. The contest is biased between cells, not simply blind, and the bias flips between splits (.55 and .63 in ZL1). Surviving wording: the surrogate contest cannot usefully separate E or F4h from no message, and its D differences between cells are miscalibrated, so a no-message pass is no evidence against these carriers.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "contest3-3-model-error-swamps",
+     "verdict": "confirmed",
+     "reason": "Supported independently: in my direct non-surrogate check every cell misses the manuscript's held-out statistics by D 30-200 against a median of 15. Caveat on rules: the 10-habit version was added after the 9-habit result was seen, and its control AUC (.67) fails the author's own validity limit (.65). The valid 9-habit version (control AUC .55) shows E at 7-8 units, so 'E is visible when both sides are tuned' holds either way. Model error, not the message, is the bottleneck.",
+     "checked_by_running": true,
+     "confidence": 0.75
+    },
+    {
+     "id": "contest3-4-outside-texts",
+     "verdict": "narrowed",
+     "reason": "Not rerun. As reported, the contest rejects 'no message' for Timm's message-free text (0/0) as firmly as for Naibbe (.015/.01). Rejecting no message is therefore not specific to texts that carry a message; it signals that the text lies outside the family. Naibbe's only pass, Lh (.45/.14), is weak positive evidence. Surviving wording: one enciphered and one message-free outside text are both rejected as no message; the contest shows misfit to its family, not the presence of a message.",
+     "checked_by_running": false,
+     "confidence": 0.7
+    },
+    {
+     "id": "contest3-5-length-link",
+     "verdict": "confirmed",
+     "reason": "r3_contest_middle reproduces exactly: ZL +.054 (z 9.9), IT +.059; long words only ZL +.024 (z 2.7, below the author's z >= 4 rule), IT z 6.2; v12 +.072. It is exploratory and does not bear on meaning, as stated.",
+     "checked_by_running": true,
+     "confidence": 0.6
+    },
+    {
+     "id": "attack-1-dsum-excluded",
+     "verdict": "narrowed",
+     "reason": "Power holds in the manuscript's own frame for D (r3_review_stats_attackpower). D texts written by the round-3 contest writer at the manuscript-fitted parameters (Rule 2, line edges, patient writer; plaintexts Dante, Cruydeboeck, Vulgate) give beam J of 0.21-0.57 at 18,900 tokens and 0.49-0.59 at 7,000, against tau .006/.028. The beam still detects D when the scribe counts glyph units differently from the attacker (e-runs, i-runs, qo as single signs): J 0.04-0.18 and 0.07-0.24. I added new nulls with Rule 2, from the IT-fitted contest generator, plus IT shuffled within lines: max J .0019-.0036. IT's .0057 tops all 13 nulls (rank p about .07), but it is 1/8 of the weakest positive (25% errors). The scope must narrow, though. E, the contest's surviving homophonic glyph-sum cipher (mod 100), is invisible to J: J is null-like at moduli 21-26 (.0015-.0023), and even at the true key it is negative (-0.07 to -0.14). Surviving wording: non-homophonic differential glyph-sum ciphers with a modulus equal to the alphabet size are excluded in Currier B; homophonic differential sums (E) are not attacked by this statistic.",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "attack-2-feature-homophonic",
+     "verdict": "confirmed",
+     "reason": "Not rerun. The argument that power does not depend on how realistic the writer is holds for strict class-homophonic ciphers, because the attack reads only the class stream. Nulls that include Rule 2 could only raise tau, making the manuscript more null-like. The exclusion is limited, as stated, to rate 1.0 with at most 10% errors, 3 plaintext languages, and 7-8 nulls per setting.",
+     "checked_by_running": false,
+     "confidence": 0.7
+    },
+    {
+     "id": "attack-3-fold-undecidable",
+     "verdict": "confirmed",
+     "reason": "The oracle file shows the true-key scores inside the null range in 18 of 18 settings, so the statistic is blind; this is correctly reported as undecidable.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "attack-4-scope",
+     "verdict": "confirmed",
+     "reason": "Correct, and the scope is narrower than listed: the contest's best surviving carrier, E (homophonic glyph-sum differences), is also outside the attack (my run: J null-like, and negative at the true key).",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "frontier-1-two-sided",
+     "verdict": "refuted",
+     "reason": "'16x8 never passes, at any null rate' does not hold. (1) It rests on one writer seed: with 3 fits x 4 seeds under the author's own fitting, 16x8 at 85% nulls passes 1-4 of 12 (r3_review_stats_frontierseeds). (2) fit_strength matches PLUG-IN information, and message tokens inflate it. The fit therefore cuts the writer's first-to-first habit to 0.2-0.4, against 0.82-0.98 for no message. Held-out F1 falls to 15-19 against 50, and the cipher fails for lacking F1. Even with no message carried (99.9% nulls) the fitted F1 varies, 40-57. I chose strengths on the TUNING half with the study's own judge: a 25-point grid between the author's fitted strengths and the control's. With bands untouched and 12 held-out seeds (r3_review_stats_frontierfit), 16x8 at 70% nulls passes 10/12 (Latin), 11/12 (Italian) and 3/12 (English). At 85% nulls it passes 10/12, 11/12 and 12/12. All five constructions I tested are also compatible on higher orders (r3_review_stats_frontierho; z -1.45 to -0.3). At 30-50% nulls 16x8 still fails. Surviving wording: dense reading-order edge ciphers above 4x2 or 4x4 fail; null-diluted ones at about 1-2 bits per token pass at every fold, 16x8 included.",
+     "checked_by_running": true,
+     "confidence": 0.75
+    },
+    {
+     "id": "frontier-2-readability",
+     "verdict": "narrowed",
+     "reason": "The per-fold readability numbers were not rerun and are plausible lower bounds. The conclusion 'none reaches 80%' is refuted, because 16x8 with 70-85% nulls passes once strengths are fitted fairly (see frontier-1), and the author's own reader recovers 80% (la), 87% (it) and 85% (en) of words at that fold. That is about 1-2 bits per token, if the reader knows the null rule. Surviving wording: a dense edge message is lossy, but a thin edge message (15-30% of tokens carrying) can be readable at 80% or more and still pass all two-sided statistics.",
+     "checked_by_running": true,
+     "confidence": 0.65
+    },
+    {
+     "id": "frontier-3-hybrid",
+     "verdict": "not_checked",
+     "reason": "Not rerun. It is one seed per point, but PAIR misses by 1.3-4x the band in all 24 points, so it is probably robust. The systematic-spelling hybrid is untested, as stated.",
+     "checked_by_running": false,
+     "confidence": 0.55
+    },
+    {
+     "id": "frontier-4-rule2-habit",
+     "verdict": "narrowed",
+     "reason": "That Rule 2 needs a separate writing habit with or without a message stands: the gamma=0 control fails F1, and my null runs keep it. That plaintext dependence flattens Rule 2 at readable folds holds only for dense ciphers. With 70-85% nulls and fair strengths, 16x8 reproduces S2 in most runs (1-6 S2 failures out of 12).",
+     "checked_by_running": true,
+     "confidence": 0.7
+    },
+    {
+     "id": "frontier-5-free-bits",
+     "verdict": "confirmed",
+     "reason": "Not rerun. These are upper bounds from held-out cross-entropy, correctly stated as too loose to bind. Consistent with my finding that thin messages pass.",
+     "checked_by_running": false,
+     "confidence": 0.6
+    },
+    {
+     "id": "gaps-1",
+     "verdict": "confirmed",
+     "reason": "r3_gaps_keys reproduces: agreement 0.961 at lag 17 and 0.912 at lag 34 in ZL; place 9 reads f,f,p,p; IT has 69 cells with k/m variants. The image readings were not checked.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "gaps-2",
+     "verdict": "confirmed",
+     "reason": "Reproduces: f49v longest repeat 6 against a null of 1.9 (p .00025). It is exploratory, as stated, since the repeat had been seen by eye first. The power argument for the 72 sign-line pairs is sound.",
+     "checked_by_running": true,
+     "confidence": 0.7
+    },
+    {
+     "id": "gaps-3",
+     "verdict": "not_checked",
+     "reason": "Image readings, not re-examined. 'Evidence of writing, not of reading' is a correctly limited conclusion.",
+     "checked_by_running": false,
+     "confidence": 0.6
+    },
+    {
+     "id": "gaps-4",
+     "verdict": "narrowed",
+     "reason": "Counts reproduce, but the stated upper bounds of 0.3-0.7% use a NEGATIVE excess (E -2.9 and -4.1), which makes them tighter than the data support. Floored at zero, the bounds are 1.1% (ZL A), 0.7% (ZL B), 1.1% (IT A) and 0.6% (IT B). Planted splits used only words seen at least twice, and 14-20% of long tokens are seen once, so over all long words the bounds become 0.7-1.4% (r3_review_stats_misc). 'No word ever runs across a line break' overstates: the result is a split rate of at most about 1.5% of breaks, still below the pre-set 2% rule.",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "gaps-5",
+     "verdict": "confirmed",
+     "reason": "The saved abstracts (scratchpad r3_gaps/web) match the summaries for 2610.34499, 2612.17262, 2612.21159, 2604.25979, 2604.19762 and 2608.17096. Paywalled items are correctly flagged. I tested Parisel's per-folio switch as a confound of Rule 2 and found none (see breaks-3).",
+     "checked_by_running": true,
+     "confidence": 0.65
+    }
+   ],
+   "changes": [
+    "Round 2 dispute on Currier B: the reviewer who said the half-density exclusion disappears once Rule 2 is added to every cell is vindicated (r3 table: Lh, Dh, Eh, Mh, Wh at 0.5 compatible). The joined contest does NOT settle what remains: its no-message pass is a pass under surrogate error about 2x one text's scatter. Scored directly, no cell fits the held-out sheets, and the 8x4 'firm exclusion' disappears when the prior box is widened. Only code books, letter-pair word classes and the unfolded pair cipher stay rejected.",
+    "Round 2 judge's 'lossy edge fold; reader recovers half to four fifths' and round 3 frontier's 'nothing readable passes': revised. With strengths fitted fairly (plug-in matching biased against ciphers with nulls), a 16x8 edge cipher with 70-85% nulls passes all 9 two-sided statistics and higher orders in Latin, Italian and English. It reads 80-87% of words at 1-2 bits per token. Readable THIN edge messages are not excluded.",
+    "Round 2's differential nomenclator (cipher reviewer's construction, modulus = alphabet size) is now excluded in Currier B by attack (a), with power confirmed at the manuscript-fitted habits and under glyph-unit mis-segmentation. Its homophonic mod-100 variant E survives both the contest and the attack: J is blind to it even with the true key.",
+    "Round 2 judge's low-power hint that the directional excess restarts at line breaks is now powered: full carry-over is excluded (p .003 using the manuscript's own margins), weak carry-over (OR about 1.3) is not."
+   ],
+   "missed": [
+    "Unequal surrogate tolerance: the contest's out-of-fold surrogate residual sd is 2.2-2.5x one text's sd for no message, against 1.2-1.8x for message cells, so no message gets the widest tolerance. Without the surrogate, every cell including no message misses the held-out sheets (D 30-200 against a median of 15).",
+    "Box-boundary fits: F8h (beta 2.5 and lam 3.0 at the upper bound) and no message in ZL0 (lam near the lower bound 0.5) were fitted at the edge of the prior box. Widening it turns F8h from 'excluded (firm)' to compatible in both directions.",
+    "Recovery AUCs for E (.33) and F4h (.27) in ZL0 are significantly below .5. The contest is biased between cells, not only blind, and the sign flips between splits.",
+    "The attack's J statistic cannot see the homophonic glyph-sum cipher E (negative J at the true key), the contest's best survivor. 'Glyph-sum ciphers excluded' must not be read as covering E.",
+    "fit_strength in r3_frontier_lib matches plug-in mutual information. For ciphers, rare glyphs inflate it and the fit cuts the first-to-first habit, so ciphers with nulls fail F1 on held-out sheets by construction. Fairly fitted, readable thin ciphers pass.",
+    "The split-word upper bounds use negative excesses and planted splits only of words seen at least twice. The conservative bound is about 1-1.5%, not 0.3-0.7%.",
+    "The contest rejects 'no message' for Timm's message-free text, so rejecting no message is a sign of misfit to the family, not of a message."
+   ],
+   "next_tests": [
+    {
+     "test": "A ciphertext-only attack on the homophonic differential glyph-sum cipher E (mod 100, differences shared out by letter frequency), using a statistic that sees homophonic difference classes, for example the mutual information between successive class differences under a fitted key. Check its power on E texts from the round-3 writer.",
+     "why_decisive": "E is the one dense (one letter per word, fully decodable) carrier that survives both the contest and the attack. Power against it would close the last dense escape the panel built.",
+     "feasible_now": true,
+     "expected_shift": 0.03
+    },
+    {
+     "test": "Re-run the contest with a direct, non-surrogate held-out score and prior boxes widened for every cell, including the lam lower bound, at 100 bootstraps.",
+     "why_decisive": "It shows which exclusions survive once surrogate tolerance and box edges are removed. My partial run already keeps W, N and P excluded and frees F8.",
+     "feasible_now": true,
+     "expected_shift": 0.02
+    },
+    {
+     "test": "Fit the frontier's writer strengths with bias-corrected information (or the judge on the tuning half) for every construction, with 12 seeds per point and a second reader model.",
+     "why_decisive": "It would map exactly how much readable message an edge cipher can hide at each null rate, replacing the single-seed, biased-fit frontier.",
+     "feasible_now": true,
+     "expected_shift": 0.02
+    }
+   ],
+   "stop": {
+    "should_stop": true,
+    "why": "The remaining feasible tests would move the boundary of which cipher designs are excluded, not the answer on meaning. Every model, no message included, misses the manuscript by tens of text-sds, so no statistic of this kind can yet separate a habit-preserving or thin message from none. My corrections, a readable thin edge message passing and the 8x4 exclusion being an artefact of the prior box, already fix this round's conclusions. Another round on public data would change decimals and the wording of particular exclusions, not a conclusion."
+   },
+   "p_message_recoverable": 0.13,
+   "p_message_lost": 0.25,
+   "p_no_message": 0.62,
+   "position": "How it was written: line by line, by a practised writer with fixed glyph-level neighbour habits. Rule 1 restarts at line breaks, and Rule 2 is not carried over at its within-line strength. Line starts avoid repeating the line above, and words are almost never split across lines (at most about 1.5% of breaks). The writer also has avoidances such as sh then ch and q then gallows. Per-folio ch/sh switching does not explain Rule 2.\n\nMeaning: still undecided by statistics. Robustly excluded: code books, letter pairs as whole-word classes, unfolded edge pairs, non-homophonic differential glyph sums and strict first/last-keyed homophonic ciphers. Not excluded: the homophonic glyph-sum cipher E, the 4x2 and 8x4 folds, and readable thin edge messages at 1-2 bits per token, which pass all two-sided tests once fitted fairly. 'No message passes' is a surrogate artefact: directly, no model fits.\n\nMy probabilities rest on parsimony (every escape needs extra machinery and a separate habit layer), a century without a decipherment, and no positive signature of a message. They do not rest on any statistic separating message from none."
+  },
+  {
+   "key": "cipher",
+   "verdicts": [
+    {
+     "id": "breaks-1-line",
+     "verdict": "confirmed",
+     "reason": "I wrote my own count without strata (investigation/r3_review_msg_column.py). In ZL, the odds of a q- word after an sh- word are 3.11 [2.85, 3.40] within lines and 0.99 [0.59, 1.66] across breaks (17 of 120). IT gives 3.01 and 1.16 [0.71, 1.92]. Re-running r3_breaks_raw reproduces IT 1.01 [0.59, 1.67]. Restricted to Currier B, the across-break figure is 1.36 [0.69, 2.70] on 55 sh- words, which is thin but below the within-line value of 3.4 [3.07, 3.77]. I agree this tells us nothing about meaning: a writer who applies his habits line by line passes it whether or not he is enciphering.",
+     "checked_by_running": true,
+     "confidence": 0.88
+    },
+    {
+     "id": "breaks-2-gaps",
+     "verdict": "narrowed",
+     "reason": "The re-run counts match: 2 of 35 at IT paragraph breaks, with 1.4 expected. What survives: Rule 2 cannot be tested at drawing gaps or paragraph breaks, and the pooled strength at gaps falls between both control ranges, which by the pre-set rule means 'neither'. 'A drawing is a softer interruption than a line end' is one reading of a 'neither' result. Gap widths are unknown, so a mix of narrow and wide gaps explains it just as well.",
+     "checked_by_running": true,
+     "confidence": 0.6
+    },
+    {
+     "id": "breaks-3-anatomy",
+     "verdict": "confirmed",
+     "reason": "In my own count the first-to-second-word pair is weaker. ZL, all hands: 1.33 [0.90, 1.97] against 3.11 within lines. Currier B alone: 1.94 [1.19, 3.16] against 3.40. So the first-word weakness is mostly outside Currier B, and it was found after the fact. I did not re-check the phrase-removal part. The reading 'glyph-level habit, not stored phrases' is sound as worded and says nothing about meaning.",
+     "checked_by_running": true,
+     "confidence": 0.72
+    },
+    {
+     "id": "breaks-4-map",
+     "verdict": "narrowed",
+     "reason": "Not re-run. By the lane's own planted-cycle power test, what survives is: no writing cycle that favours a class about 2.7-fold or more. Weaker cycles (1.6-2x) are not excluded. The four avoidance cells rest on a discovery/confirmation split by sheet, which is reasonable.",
+     "checked_by_running": false,
+     "confidence": 0.7
+    },
+    {
+     "id": "breaks-5-column",
+     "verdict": "confirmed",
+     "reason": "An independent count with my own classes and a page-only permutation gives the effect at least as strongly. ZL: 240 same-class starts against 558 expected (ratio 0.43, z -16). IT: 0.42. Currier A 0.27, Currier B 0.55. With q- starts removed it is still 0.52, so it is not driven by q alone. The lane's null also bins by line number and gives 0.60, so part of my stronger value is line-number structure. Either way it belongs to the writer, not to a cipher stream, and it is neutral on meaning. A cipher clerk told to vary his homophones would produce it too.",
+     "checked_by_running": true,
+     "confidence": 0.88
+    },
+    {
+     "id": "contest3-1-repaired-verdicts",
+     "verdict": "narrowed",
+     "reason": "The exclusions in Currier B stand within this family: code books Wh/Ws, pair classes Nh/Ns, the unfolded pair cipher Ph, and 8x4 folds at full rate. Two corrections. (1) Dh is 'compatible' in the contest, but attack-1 now excludes that same non-homophonic difference cipher at moduli 21-26. (2) Lh@1.0 (letter onto arbitrary whole-word classes), Gh, Ls and Ms are undecided, and neither the contest nor any attack covers them. With E, these form the surviving family: one letter per word, carried by a property of the whole word.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "contest3-2-cannot-separate",
+     "verdict": "confirmed",
+     "reason": "Confirmed, and it reaches further than the lane says. I wrote E texts at the ZL-fitted habits (investigation/r3_review_msg_ecover.py). They decode 100% with the key, yet they are invisible to both attacks. Attack (a) gives J 0.0023 and 0.0018 against a null range of 0.0018-0.0043 (tau 0.006). Even at E's true key with n=100, J is -0.08 and -0.07. Attack (b) on first/last cells with the Latin model gives -1.01 and -0.96 against tau -0.73. The information is still there: at the true key, the mutual information between successive differences stands 0.41-0.43 bits above shuffle (sd 0.005); a no-message text under the same key gives about 0. One caveat: the AUC for E (.33 [.21, .44]) and for 4x2 (.27 [.16, .38]) in the original split lies significantly below .5. The discriminator is biased, not merely blind.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "contest3-3-model-error-swamps",
+     "verdict": "narrowed",
+     "reason": "The 10th habit was added after E's 9-habit result had been seen. Its control (AUC .67) then failed the pre-set validity limit of .65. The run that is valid by the lane's own rule (9 habits, control AUC .55, distance 0.4) puts E 7.3-8.0 text-sd from no message, mostly through flatter word frequencies. What survives: within the family, with habits tuned on both sides, E is separable by about 5-8 sd; yet every tuned cell, no message included, misses the manuscript by 32-46 sd. So the habit model is the bottleneck. 'About 5' rests on the run that failed its own check.",
+     "checked_by_running": false,
+     "confidence": 0.65
+    },
+    {
+     "id": "contest3-4-outside-texts",
+     "verdict": "narrowed",
+     "reason": "One text of each kind and one split direction. By the contest's own rule, excluding something needs both directions, so 'rejects no message for Naibbe' holds in one direction only. Timm fits no cell, so the family is misspecified for at least one message-free process. The manuscript's pass for 'no message' is therefore relative to this family, not absolute.",
+     "checked_by_running": false,
+     "confidence": 0.6
+    },
+    {
+     "id": "contest3-5-length-link",
+     "verdict": "not_checked",
+     "reason": "Not run. As reported it is exploratory: ZL falls below the lane's own z >= 4 rule once short words are dropped, and message-free v12 shows the effect too. Neutral on meaning.",
+     "checked_by_running": false,
+     "confidence": 0.5
+    },
+    {
+     "id": "attack-1-dsum-excluded",
+     "verdict": "narrowed",
+     "reason": "My re-run of r3_attack_sum reproduces the summary exactly. What survives: the NON-homophonic differential glyph-sum cipher at moduli 21-26, with one key and one letter per token, is excluded in Currier B and in Herbal A at 7,000 tokens. That is a real gain over the contest, which could not exclude Dh. It does not cover the contest's surviving homophonic version E (mod 100). In my run, E texts at the manuscript-fitted habits score inside the null range, and even E's true key gives a negative J. So the lane's answer, 'the one-key differential glyph-sum cipher ... excluded', overclaims unless it says 'non-homophonic'.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "attack-2-feature-homophonic",
+     "verdict": "narrowed",
+     "reason": "The reproduced summary shows 4/4 detected at 18,900 and 3/4 at 7,000, where the missed positives are the 20%-null ones, as stated. Power holds only for ciphers keyed exactly on the attacker's features (first/last glyph, gallows, length). Some detections read poorly, e.g. 31% of letters for AZG Latin at 7,000, so the exclusion rests on detection. Herbal A rests on a single Latin positive. E and other whole-word classes are null-like: -1.01 and -0.96 against tau -0.73 in my run.",
+     "checked_by_running": true,
+     "confidence": 0.75
+    },
+    {
+     "id": "attack-3-fold-undecidable",
+     "verdict": "confirmed",
+     "reason": "The oracle logic is sound: a true-key score at or below tau means the statistic itself is blind. The reproduced summary shows 0 positives detected at every size. This keeps the 4x2 fold open as a lossy escape.",
+     "checked_by_running": true,
+     "confidence": 0.75
+    },
+    {
+     "id": "attack-4-scope",
+     "verdict": "confirmed",
+     "reason": "Correct, and E should be added to the unattacked list. Homophonic differential sums (E), letters onto arbitrary whole-word classes (Lh) and plain glyph sums (Gh) all pass every attack run. My run shows E null-like in attacks (a) and (b).",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "frontier-1-two-sided",
+     "verdict": "narrowed",
+     "reason": "Not re-run. 'Passes' means within generous bands set around a no-message control that itself misses 4 of the 9 held-out statistics; under strict bands nothing passes. What survives: relative to that control, single-key reading-order edge folds above 4x4 fit worse, and null dilution makes 8x4 and 8x8 fit as well as the control. It covers edge carriers only.",
+     "checked_by_running": false,
+     "confidence": 0.6
+    },
+    {
+     "id": "frontier-2-readability",
+     "verdict": "narrowed",
+     "reason": "These are lower bounds from a weak reader: a 6-gram model, no word spaces, other authors, at most 700k characters. The 80% mark is arbitrary. What survives: edge-only messages that fit the statistics are lossy for an outside reader without context. An author reading back his own text, as an aide-memoire, could recover far more, which places these under 'lost', not 'no message'.",
+     "checked_by_running": false,
+     "confidence": 0.55
+    },
+    {
+     "id": "frontier-3-hybrid",
+     "verdict": "narrowed",
+     "reason": "This holds for lookup-table hybrids, where the edge gives the class and the middle gives the member. It does not extend to whole-word homophonic classes: E has no deterministic plaintext-to-word map and passes the contest's repeated-pair statistics.",
+     "checked_by_running": false,
+     "confidence": 0.6
+    },
+    {
+     "id": "frontier-4-rule2-habit",
+     "verdict": "confirmed",
+     "reason": "This agrees with breaks-1 and with my independent count showing Rule 2 restarting at line breaks. The plaintext does not produce Rule 2. Any surviving cipher needs it as a writer habit riding on free choices.",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "frontier-5-free-bits",
+     "verdict": "confirmed",
+     "reason": "These are upper bounds, from held-out cross-entropy, and loose. They leave room for E's roughly 4 bits per token. Capacity does not bind.",
+     "checked_by_running": false,
+     "confidence": 0.6
+    },
+    {
+     "id": "gaps-1",
+     "verdict": "not_checked",
+     "reason": "Not run. If correct, it removes the ring as an alphabet or key for the running text; it does not bear on a whole-word cipher whose key was kept elsewhere.",
+     "checked_by_running": false,
+     "confidence": 0.65
+    },
+    {
+     "id": "gaps-2",
+     "verdict": "not_checked",
+     "reason": "Not run. Exploratory by the lane's own account: the repeat had been seen before the test was written. Neutral on meaning.",
+     "checked_by_running": false,
+     "confidence": 0.6
+    },
+    {
+     "id": "gaps-3",
+     "verdict": "not_checked",
+     "reason": "These are image readings that I did not repeat. The conclusion that no gloss or bilingual line exists agrees with the published record. The f116v note shows writing, not reading.",
+     "checked_by_running": false,
+     "confidence": 0.65
+    },
+    {
+     "id": "gaps-4",
+     "verdict": "confirmed",
+     "reason": "Re-run with saving redirected, it reproduces exactly: E -2.94 (A) and -0.93 (B), upper bounds 0.0057 and 0.0066, sensitivity 0.67 and 0.81, natural-text controls 83-179 with planted splits. Token-unit ciphers predict the same, so it is neutral on meaning.",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "gaps-5",
+     "verdict": "narrowed",
+     "reason": "The cited PDFs (Zhang and Sheng, Kummervold, Chunaev) are present in the scratchpad and their titles match. Most are unreviewed preprints that were read only in part. The 'independent support' they give is weak corroboration, not confirmation.",
+     "checked_by_running": false,
+     "confidence": 0.55
+    }
+   ],
+   "changes": [
+    "Round 2's non-homophonic differential glyph-sum cipher (the cipher reviewer's construction, contest cell Dh) is now excluded by attack (a). Its homophonic version E (mod 100) is not: it passes the contest and is invisible to attacks (a) and (b). So the cipher escape is narrowed but not closed.",
+    "Round 2's exclusion of half-density messages in Currier B is gone. No dense one-letter-per-word cipher that keeps the habits is excluded, so the r1/r2 'Currier B disfavours dense messages' reading should be dropped.",
+    "Rule 2 (sh- then q-), round 2's firmest new fact, is a writer habit that restarts at each line, and the plaintext works against it. It is not a message signal. The same holds for the new line-start avoidance.",
+    "Round 1's dense edge escape (6.5 bits per token) is closed. Edge-only messages that fit are lossy (3 bits per token or less, poorly readable by an outside reader), which moves edge-carried mass from 'recoverable' to 'lost'.",
+    "The failure of a century of attacks counts less against the surviving whole-word class. In my test, a staged key search on E gets no signal until 12 of the 16 commonest glyph numbers are right (z 2.2 at 10, 11.3 at 12), so such a cipher would not be recovered ciphertext-only."
+   ],
+   "missed": [
+    "The attack lane's answer ('both the one-key differential glyph-sum cipher ... excluded') overclaims. It covers only the non-homophonic version at moduli 21-26. E texts written at the ZL-fitted habits score J 0.0018-0.0023 (null range 0.0018-0.0043, tau 0.006), E's true key gives J -0.08, and attack (b) gives -1.01/-0.96 against tau -0.73. The contest lane's best surviving cipher therefore survives the attacks too, and the two lanes were never joined (investigation/r3_review_msg_ecover.py, results/r3_review_msg_ecover.json).",
+    "E's message is present but practically out of reach. At the true key, successive class differences share 0.41-0.43 bits above shuffle; a no-message text under the same key shares about 0. Partial keys show nothing until about 12 of 16 glyph numbers are correct (investigation/r3_review_msg_eattack.py). This is the right objective for a future attack, but a staged beam cannot climb to it.",
+    "The surviving message family is 'one letter per word, set by a whole-word property': E, Lh (undecided at full rate in the contest, compatible at half rate) and Gh (undecided). None of them is attacked by any lane.",
+    "contest3-3: the valid 9-habit run (control AUC .55) puts E 7-8 sd from no message. The 10-habit version that reports about 5 was added after that result was seen, and its control (AUC .67) fails the pre-set limit of .65.",
+    "Recovery AUCs of .33 [.21, .44] for E and .27 [.16, .38] for 4x2 lie significantly below .5 in one split. The contest's discriminator is biased by surrogate or fit error, not merely blind, and this was not reported.",
+    "The cost argument 'no such practice from 1404-1438' is too strong for the summing step. Summing letter values modulo a number was a familiar medieval operation in onomantic 'spheres', though this comes from general knowledge and was not checked here. The differential step and the allocation of hundreds of homophones remain unattested before Alberti (1467).",
+    "The column effect in my independent count is stronger with a page-only null (ZL 0.43, Currier A 0.27) than with the lane's line-number-binned null (0.60). Part of the effect depends on line-number structure. Its direction is robust."
+   ],
+   "next_tests": [
+    {
+     "test": "Ciphertext-only attack on the E class (homophonic differential glyph sums, mod 50-100). Score candidate keys by the shuffle-corrected information between successive class differences, search with annealing over whole keys (not staged), and use word pairs that differ by one glyph to pin down single glyph numbers. Calibrate power on E positives at the manuscript-fitted habits, then run on ZL and IT.",
+     "why_decisive": "E is the best surviving dense message and is now untestable by every lane. With demonstrated power and a null-like manuscript it would be excluded; a hit would be the first positive signal.",
+     "feasible_now": true,
+     "expected_shift": 0.04
+    },
+    {
+     "test": "Dedicated attacks on Gh (plain glyph sum, one letter per class) and on Lh at full rate (letters onto whole-word classes), with positive controls. For Gh: beam search over glyph numbers scored by a homophonic trigram likelihood. For Lh: test whether repeated word pairs and n-gram reuse leave a solvable trace.",
+     "why_decisive": "These are the two remaining cells of the surviving family that no statistic has touched.",
+     "feasible_now": true,
+     "expected_shift": 0.02
+    },
+    {
+     "test": "Add neighbour body length, middle-to-middle information and the line-start column habit to every contest cell, then repeat the sharp both-sides test against the manuscript.",
+     "why_decisive": "It shows whether the 5-8 sd message signature can be reached with a better habit model, or whether misfit to the manuscript keeps swamping it.",
+     "feasible_now": true,
+     "expected_shift": 0.02
+    }
+   ],
+   "stop": {
+    "should_stop": true,
+    "why": "The central result is structural. A message whose writer picks each word by the no-message habits, restricted to a class, cannot be separated from no message by statistics whose model misses the manuscript by 30+ sd, and my partial-key test suggests it cannot be recovered ciphertext-only either. The feasible tests above would trim decimals or close one cell each. None would change the conclusion that the text alone does not decide meaning."
+   },
+   "p_message_recoverable": 0.13,
+   "p_message_lost": 0.21,
+   "p_no_message": 0.66,
+   "position": "How it was written: one practised procedure, written line by line. Glyph habits (touching rule, sh- then q-, avoiding the line start above) restart at each line, habits drift by sheet, words are copied nearby, and no word is split across lines.\n\nBest surviving message: one plaintext letter per word, fixed by a property of the whole word, such as a glyph-value sum mod 100 with homophonic differences (cell E) or a table of word classes (Lh). The words are then chosen by the same habits. E carries about 19,000 letters in Currier B, decodes 100% with its key, passes the contest and is invisible to all three attacks. Costs: hundreds of homophones per letter, a lookup or sum for every word, no precedent before about 1467, and no prediction beyond the no-message writer's.\n\nA believer must concede: no positive sign of a message exists. Plain prose, code books, letter pairs per word, edge-keyed and non-homophonic sum ciphers are out in Currier B. Edge-only messages are lossy. The local rules are writer habits. The key-like sequences are not keys.\n\nMy probabilities rest on the prior for a costly illustrated codex, discounted for how exotic every surviving cipher class is."
+  },
+  {
+   "key": "judge",
+   "verdicts": [
+    {
+     "id": "breaks-1-line",
+     "verdict": "narrowed",
+     "reason": "My own code (common.voynich lines, clean lines only, MH by Currier language, hand and last glyph) reproduces it. Within lines the odds ratio is 2.47 (ZL, page bootstrap 2.18-2.82) and 2.32 (IT). Across line breaks it is 0.92 [0.42, 1.63] (ZL, 85 sh- words) and 1.28 [0.72, 2.13] (IT, 87). Surviving wording: Rule 1 restarts at line breaks (pooled strength about 0.06). Rule 2 shows no carry-over across breaks: the point estimates are about 1, but the upper bounds of 1.4-2.1 come close to the within-line value, so Rule 2 alone is only moderately powered there. The restart verdict draws its power mainly from Rule 1 and the pooled tables. Kummervold 2026 (arXiv 2612.17262) independently reports the reset at line breaks in all five hands.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "breaks-2-gaps",
+     "verdict": "narrowed",
+     "reason": "Not re-run, but the stored numbers are internally consistent. Surviving wording: Rule 2 cannot be tested at gaps or paragraph breaks. On the pooled rules, drawing gaps are intermediate (Rule 1 about 0.3, against about 0.06 at line breaks). That difference is only about 2 se, and unknown gap widths could produce it, so 'a drawing is a softer interruption' is a tentative reading, not a measurement.",
+     "checked_by_running": false,
+     "confidence": 0.65
+    },
+    {
+     "id": "breaks-3-anatomy",
+     "verdict": "confirmed",
+     "reason": "The overall within-line odds ratio reproduces independently (2.47 ZL, 2.32 IT), and so does the near-absence at distance 2 implied by my map check. The robustness to removing big types and common q- words is read from the stored results, not re-run. The first-word weakness is correctly labelled post hoc ('looks weaker').",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "breaks-4-map",
+     "verdict": "narrowed",
+     "reason": "An independent null (P(next class | hand block, last glyph, place bin)) reproduces every listed cell in both editions and both sheet halves. ZL: sh>ch 0.65, sh>l 0.55, q>gallows 0.55, ch>gallows 1.15, sh>q 1.57. IT: 0.68, 0.55, 0.58, 1.17, 1.53. Surviving wording for the cycle part: no periodic cycle of about 2.7-fold strength or more; weaker cycles (under about twofold) are not excluded, as the author's own planted-cycle control shows.",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "breaks-5-column",
+     "verdict": "confirmed",
+     "reason": "Independently reproduced under three nulls, permuting line starts within the page, within the paragraph, and within page plus line-number bin. ZL class ratio 0.54/0.60/0.61 (z -11.5/-10.6/-10.2). Exact first glyph 0.53/0.59/0.60. IT 0.53/0.58/0.59. The within-paragraph null rules out paragraph composition as the cause. It is not new to the literature: Kummervold 2026 (arXiv 2612.17262, in the gaps lane's own saved sources) reports qo- starts suppressed 3.1-fold on the next line (Z -6.86, 0 of 198 controls) with a rebound at lag 2 (Z +3.40). So this is an independent replication.",
+     "checked_by_running": true,
+     "confidence": 0.9
+    },
+    {
+     "id": "contest3-1-repaired-verdicts",
+     "verdict": "narrowed",
+     "reason": "The stored p-values and verdicts match the dossier: no message .99/.33 and .61/.64; W, N, P, F8 at full rate 0/0. Surviving wording: within this family, judged on the 15 blunt held-out statistics, no message passes the gate, and code books, letter-pair word classes, unfolded pair ciphers and 8x4 folds at full rate fit far worse than no message. The family itself misses the manuscript by 32-46 text-sds on 27 statistics (contest3-3), so the exclusions are relative to a misspecified family. The firm exclusions have large D margins and recovery AUC >= .8, so they stand. The marginal ones (Mh@1.0, Lh/Ls/Gh/DNh) should be treated as undecided, because the D-difference is miscalibrated for some cells (see contest3-2).",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "contest3-2-cannot-separate",
+     "verdict": "confirmed",
+     "reason": "Confirmed and stronger than stated. In ZL0 the recovery AUC is .33 [.21, .44] for E and .27 [.16, .38] for F4h, significantly BELOW .5. True E and 4x2 texts fit the no-message cell better than their own cell, so the comparison leans toward no message for these carriers rather than being merely blind. My oracle check also shows that attack (a)'s statistic J cannot see E. With the true mod-100 table, E texts give J -0.06 to -0.08, against -0.13 to -0.16 for no-message texts under the same table, while J-maximising searches on null texts reach about 0 or above at moduli 21-26. E decodes 100% with its key. No panel test excludes it.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "contest3-3-model-error-swamps",
+     "verdict": "narrowed",
+     "reason": "The stored numbers match: delta2_27 is 1057-2144 for all cells, none 1356. But the 10-habit comparison breaks the author's own validity rule: control AUC .67 against the limit of .65. The 10th habit was also added after E was seen. Surviving wording: in the valid 9-habit run (control AUC .55), E stays 7-8 text-sds from its best no-message imitator, so a message signal of order 5-8 sds exists in principle. Every tuned cell, no message included, misses the manuscript by more than 30 sds, so the habit model, not the message, limits what these statistics can say.",
+     "checked_by_running": false,
+     "confidence": 0.7
+    },
+    {
+     "id": "contest3-4-outside-texts",
+     "verdict": "confirmed",
+     "reason": "The stored values match: Naibbe none .015/.01, Lh .45/.14, E .585/.005; Timm fails every cell, with none 0/0. One split direction and one text of each kind, as stated. Timm's rejection also shows that the no-message cell is one specific procedure. A rejection of 'no message' (as for Naibbe) therefore means 'not this procedure', not 'message present'.",
+     "checked_by_running": false,
+     "confidence": 0.65
+    },
+    {
+     "id": "contest3-5-length-link",
+     "verdict": "narrowed",
+     "reason": "The stored values match. By the author's own z >= 4 rule, ZL fails once short words are dropped (z 2.7); only IT holds (z 6.2). The test was prompted by the misfit. Surviving wording: an exploratory neighbour body-length correlation, robust in IT and for short words in ZL, possibly partly from wrongly split words. It bears on generator realism, not meaning.",
+     "checked_by_running": false,
+     "confidence": 0.55
+    },
+    {
+     "id": "attack-1-dsum-excluded",
+     "verdict": "narrowed",
+     "reason": "The stored results match: B 18,900 tau .0060, ZL .0026, IT .0057, positives .044-.62; Herbal A 7,000 tau .0313, positives .034-.225. Two limits. (1) At 25% errors in Herbal A the positive sits at tau (.0336 against .0313, margin .002), and leave-one-out false alarms are 3/37. (2) Scope: this is the NON-homophonic cipher at moduli 21-26. My oracle check shows that the homophonic mod-100 version (contest cell E, the panel's best surviving cipher) has a true-key J below zero (-0.06 to -0.08), so this attack cannot see it. Surviving wording: one-key, non-homophonic differential glyph-sum ciphers (n 21-26, one letter per token) are excluded in Currier B (7,000-18,900 tokens, robust to 20% nulls and 10% errors; 2,000 with small margins) and in Herbal A at 7,000 tokens. Homophonic-difference versions are not excluded.",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "attack-2-feature-homophonic",
+     "verdict": "confirmed",
+     "reason": "Read from the stored per-cell scores. At 18,900 the manuscript sits 0.15-0.4 bits below tau in every alphabet and model. As expected, it is above the within-line shuffles and level with the generator nulls. Clean positives sit 1.1-1.6 bits above tau and read 95-99%. The stated limits (25% errors, 20% nulls at 7,000, short sections) are correct. One overstatement: 'power does not depend on generator realism' is too strong, since the generator's habits drive the choice among homophone cells. The homophonic solver should cope with that, though.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "attack-3-fold-undecidable",
+     "verdict": "confirmed",
+     "reason": "The stored oracle and attack files agree: 0 of 4 positives detected at every size, and true-key scores inside the null range. This is a blind statistic, correctly reported as such.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "attack-4-scope",
+     "verdict": "narrowed",
+     "reason": "Correct as far as it goes, but it omits the most important unattacked class. The homophonic mod-100 differential cipher (contest cell E) is not attacked, and J cannot see it (my oracle check). Surviving wording: the attacks exclude non-homophonic difference sums at n 21-26 and first/last-keyed one-letter homophonic ciphers. They do not touch homophonic difference sums, re-keyed variants, middle or whole-word classes, plain glyph sums, verbose (Naibbe-type) or folded edge ciphers.",
+     "checked_by_running": true,
+     "confidence": 0.85
+    },
+    {
+     "id": "frontier-1-two-sided",
+     "verdict": "narrowed",
+     "reason": "The stored sweep matches. The bands are very generous: the control misses ST, EN, HAP and PAIR, HAP is allowed from 0.05 to 0.40, and strict bands reject the control itself. So the failures (8x4 and above in reading order, 16x8 everywhere, hybrids) are robust, and the passes are weak. The sweep's own pass list also includes 4x4 sheet keys and 4x4 transposed (3.9-4.0 bits) in all four languages, 8x2 single in English and 8x2 transposed in German. Higher orders were tested on none of these.",
+     "checked_by_running": false,
+     "confidence": 0.7
+    },
+    {
+     "id": "frontier-2-readability",
+     "verdict": "narrowed",
+     "reason": "The numbers match read.json. They are lower bounds from a weak reader: a character 6-gram model with no word spaces, trained on another author and capped at 700k characters. The 80% mark is a convention. A key-holder reading Latin 8x8 with nulls at 65% of words, or English at 74%, would plausibly read the text with context. Surviving wording: an automatic other-author reader recovers at most 38-74% of words from any passing edge-only construction; human readability is untested; denser folds that read well fail the statistics.",
+     "checked_by_running": false,
+     "confidence": 0.6
+    },
+    {
+     "id": "frontier-3-hybrid",
+     "verdict": "confirmed",
+     "reason": "Hybrid PAIR is 2.2-6.6 against a generous upper band of about 1.76, in all 24 points, and no hybrid passes in any sweep file. The scope is lookup-table hybrids only, as stated.",
+     "checked_by_running": false,
+     "confidence": 0.65
+    },
+    {
+     "id": "frontier-4-rule2-habit",
+     "verdict": "narrowed",
+     "reason": "Supported in both modelled families (the frontier habit field, gamma = 0 runs; and the contest's gam). 'Must' goes beyond the evidence. Surviving wording: in every construction modelled, with or without a message, Rule 2 has to be supplied as a separate writing habit; plaintext dependence does not produce it, and at reading-order folds of 8x4 and above it works against it.",
+     "checked_by_running": false,
+     "confidence": 0.75
+    },
+    {
+     "id": "frontier-5-free-bits",
+     "verdict": "narrowed",
+     "reason": "The capacity bounds stand as stated. The sentence 'caps passing edge constructions at about 3.4 bits per token' is contradicted by the sweep's own files: 4x4 sheet-key and 4x4 transposed constructions pass all 9 local statistics at 3.9-4.0 bits per token in Latin, Italian, German and English (higher orders untested). Surviving wording: capacity does not bind; passing edge constructions found so far reach about 4 bits per token with sheet keys or page transposition (about 3 in single-key reading order, about 3.4 with nulls at 8x4).",
+     "checked_by_running": false,
+     "confidence": 0.7
+    },
+    {
+     "id": "gaps-1",
+     "verdict": "confirmed",
+     "reason": "Stored results agree: lag-17 agreement is .961 in ZL and .904 in IT (median elsewhere about 0); place 9 reads f,f,p,p; the eight commonest running glyphs are missing from the ring; the inner line does not follow ring order (p .39).",
+     "checked_by_running": false,
+     "confidence": 0.8
+    },
+    {
+     "id": "gaps-2",
+     "verdict": "confirmed",
+     "reason": "Stored results agree: the longest run is 6 (null about 2, p .00025 in ZL, .001 in IT); first-glyph equality is 5 against 4.5 expected. Correctly labelled exploratory, because the repeat was seen first.",
+     "checked_by_running": false,
+     "confidence": 0.7
+    },
+    {
+     "id": "gaps-3",
+     "verdict": "confirmed",
+     "reason": "Not re-read on the images. The word counts in the stored results match (sheey 144, oror 5). The conclusion is properly limited: the note shows the script being written, not read.",
+     "checked_by_running": false,
+     "confidence": 0.7
+    },
+    {
+     "id": "gaps-4",
+     "verdict": "confirmed",
+     "reason": "Re-ran r3_gaps_split; the output is identical to the stored file (upper bounds .0057/.0066/.0032/.0073, sensitivity .67-.86). The scope is limited correctly: it bears on how the text was written, not on meaning, and the medieval base rate of line-end splits is unquantified.",
+     "checked_by_running": true,
+     "confidence": 0.8
+    },
+    {
+     "id": "gaps-5",
+     "verdict": "confirmed",
+     "reason": "The saved sources exist, and I checked the cited content by grep: Zhang and Sheng (two-key ciphers tie with copying; nomenclator escapes only with more than 50% miscopying); Kummervold (reset at every line break); the authors and dates match. Omission: the same Kummervold paper reports the line-start anti-duplication with a lag-2 rebound, which is the panel's breaks-5 result, and the lanes did not connect the two.",
+     "checked_by_running": true,
+     "confidence": 0.65
+    }
+   ],
+   "changes": [
+    "Round 2's firmest new fact (Rule 2, sh- then q-) is now located. It acts only between immediate neighbours inside a line and shows no carry-over across line breaks, like Rule 1. Three further avoidances (sh>ch, sh>l, q>gallows) are confirmed independently.",
+    "A further line-level habit is established and independently replicated, here and in Kummervold 2026: each line's first word avoids the start class of the line above (ratio about 0.6), with a rebound two lines down. Round 1's 'neighbour rules' are therefore line-local writing habits plus a vertical habit at line starts, not properties of a continuous stream.",
+    "Round 1's statement that the y-then-qo link is lost at drawing gaps is softened: pooled neighbour rules are partly carried at gaps (about 0.3), and Rule 2 alone cannot be tested there.",
+    "Round 2's Currier B rejection of half-density messages is gone once every cell has Rule 2, line-edge strength and equal writer freedom. What remains excluded at full rate: code books, letter-pair word classes, unfolded pair edge ciphers and 8x4 folds (and, by attack, non-homophonic difference sums and first/last-keyed homophonic letters).",
+    "Round 2's differential glyph-sum construction splits in two. The non-homophonic form (n 21-26) is now excluded by an attack with shown power. The homophonic mod-100 form (E) survives the contest, and no panel statistic sees it, including attack (a)'s J (my oracle check).",
+    "Round 2's edge frontier (about 3 bits per token, up to 4) holds under two-sided held-out tests: 4x2 single key at 3 bits, and 4x4 with sheet keys or page transposition at about 4 bits, pass the local statistics; denser reading-order folds fail; readable lookup hybrids fail exact pairs. Passing edge-only messages are lossy for an automatic reader, and human readability is untested.",
+    "Rounds 1-2's 'no statistic separates message from no message' is refined, not overturned. With known habits, E and 4x2 messages differ from no message by about 5-8 text-sds, but every model misses the manuscript by 30 or more, so in practice the statement still holds."
+   ],
+   "missed": [
+    "The breaks lane calls the line-start column effect an unplanned find. The gaps lane's own saved source, Kummervold 2026 (arXiv 2612.17262), already reports it: qo- starts suppressed 3.1-fold on the next line, Z -6.86, 0 of 198 controls, lag-2 rebound Z +3.40. The lanes never connected the two. It is an independent replication, which makes it more solid.",
+    "The attack and contest lanes contradict each other in their headline answers. One says differential glyph-sum ciphers are excluded, the other that they are compatible. The attack covers only non-homophonic moduli 21-26. For the contest's surviving homophonic mod-100 cipher E, the true-key J is -0.06 to -0.08, below what J-max search finds on null texts, so attack (a) cannot see E (r3_review_adjudicator_ejblind).",
+    "Contest recovery AUCs for E (.33 [.21, .44]) and 4x2 (.27 [.16, .38]) in ZL0 are significantly below .5. The D_test difference systematically favours no message for true message texts of these classes. The comparison is miscalibrated, not merely blind, and marginal cell verdicts should not be read as evidence either way.",
+    "frontier-5's 3.4-bit cap ignores its own passing 4x4 sheet-key and transposed constructions at 3.9-4.0 bits in all four languages. Higher orders were never tested on them.",
+    "contest3-3 quotes its decisive separations (about 5 sds) from a run whose control broke the author's own validity limit (AUC .67 > .65). Only the 9-habit run, where E stood 7-8 sds off, is in-rule.",
+    "Rule 2's absence across line breaks rests on 85-114 sh- words per edition, with upper bounds of 1.4-2.1 against 2.3-2.5 within lines. The restart verdict draws its power from Rule 1 and the pooled tables, not from Rule 2 alone.",
+    "No cipher construction tested gives the writer free choice at line starts (for example line-initial nulls or homophone choice of the first word). That is the one design that could reconcile the column habit and the line-first-word weakness of Rule 2 with a message, and it was not modelled.",
+    "The contest, frontier and attack lanes each use a different habit model and edge abstraction, and none reproduces all measured habits at once: Rule 1, Rule 2 within line, line-start column, line edges, body-length link, copying, sheet drift. Every exclusion is relative to its own family."
+   ],
+   "next_tests": [
+    {
+     "test": "Build one no-message generator that has every measured habit at once (Rule 1, line-local Rule 2 and avoidances, line-start column rule with lag-2 rebound, line edges, body-length link, copying, sheet drift), then rerun r3_contest_sharp, with E, 4x2 and line-start-null ciphers written by the same habits.",
+     "why_decisive": "Only if the manuscript misfit falls from 30 or more text-sds toward the 5-8 sd message signal can any whole-text statistic bear on meaning for the surviving classes. Otherwise meaning stays undecidable from the text.",
+     "feasible_now": true,
+     "expected_shift": 0.05
+    },
+    {
+     "test": "Ciphertext-only attack on the homophonic mod-100 difference cipher (E), with an objective that sees homophonic differences (for example a homophonic trigram likelihood over the difference stream inside the glyph-number beam), with power shown on E positives before the manuscript is scored.",
+     "why_decisive": "E is the only surviving one-letter-per-word carrier that decodes 100% with its key. A powered null result would exclude it directly, which no current panel statistic can do.",
+     "feasible_now": true,
+     "expected_shift": 0.03
+    },
+    {
+     "test": "Per-sheet re-keyed versions of attacks (a) and (b), with power measured at 300-1,000 tokens per sheet.",
+     "why_decisive": "Sheet-wise production is established, so per-sheet keys are the natural escape from the current exclusions.",
+     "feasible_now": true,
+     "expected_shift": 0.02
+    },
+    {
+     "test": "Rule 2 and the neighbour rules at drawing gaps sorted by measured gap width on the Beinecke images (about 600 lines).",
+     "why_decisive": "It would settle whether drawings were placed before the text (restart at wide gaps) or worked around while writing. That bears on how the book was made, not on meaning.",
+     "feasible_now": true,
+     "expected_shift": 0.01
+    }
+   ],
+   "stop": {
+    "should_stop": true,
+    "why": "Another round of the same kind would move decimals, not conclusions. The findings on how the text was written replicate across editions, nulls and an outside paper: line-local habits, a vertical line-start habit, no split words, and sheet drift. On meaning, the dense classical carriers are excluded within the modelled families, and the surviving carriers (homophonic sums, lossy folds, verbose or re-keyed ciphers) cannot be separated from no message while every habit model misses the manuscript by 30 or more text-sds. Closing that gap is a modelling project, not a round, and a definitive answer needs outside evidence (a key, crib or gloss)."
+   },
+   "p_message_recoverable": 0.1,
+   "p_message_lost": 0.24,
+   "p_no_message": 0.66,
+   "position": "Measured: the text was written line by line. Inside a line, word edges follow strong neighbour rules: touching glyphs; sh- then q- (odds ratio about 2.4); three avoidances. All act only between immediate neighbours. At line breaks Rule 1 restarts and Rule 2 shows no carry-over. No word runs across a line. Each line's start avoids the start class of the line above (ratio about 0.6), replicated here and by Kummervold 2026. Habits drift by sheet. The key-like sequences are counting or fill sequences, not an alphabet, and no gloss shows anyone reading the script. Inferred: within the modelled families, dense classical carriers are excluded: code books, letter-pair classes, unfolded or 8x4 edge ciphers, non-homophonic difference sums, and first/last-keyed letters. Homophonic difference sums, 4x2 folds, null-diluted folds, and re-keyed or verbose ciphers survive. Nothing built so far separates them from no message, because every model misses the manuscript by more than 30 text-sds. Plausibility: every surviving carrier is laborious or lossy and must add each habit separately, while a message-free procedure produces them all natively, and a century has passed without a reading. Hence 0.66 no message, 0.24 message lost, 0.10 recoverable. The text alone cannot settle meaning."
+  }
+ ]
+}

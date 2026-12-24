@@ -90,6 +90,7 @@ def tokens(text):
 RAW = Path(os.environ.get("VOYNICH_CONTROLS", "/nonexistent"))  # downloaded texts, read in place
 GRESHKO = Path(os.environ.get("NAIBBE_CLONE", "/nonexistent"))  # greshko/naibbe-cipher
 TIMM = Path(os.environ.get("TIMM_CLONE", "/nonexistent"))  # TorstenTimm/SelfCitationTextgenerator
+SCRATCH = Path(os.environ.get("VOYNICH_SCRATCH", "build/investigation")).absolute()  # large intermediate files
 
 BOWERN = {  # texts distributed with Gaskell and Bowern (2022)
     "la_vulgate_nt": "Historical - Latin - Literary - NT (Vulgate)",

@@ -18,8 +18,9 @@ from pathlib import Path
 import numpy as np
 import investigation.r2_contest_lib as CL
 import investigation.r2_contest_run as CR
+from investigation.common import SCRATCH
 
-SP = Path('/tmp/claude-0/s/041493947802/scratchpad/review_crypto')
+SP = SCRATCH / "review_crypto"
 OUT = Path(__file__).parent / 'results' / 'r2_review_crypto_classes.json'
 
 

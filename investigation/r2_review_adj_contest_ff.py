@@ -14,8 +14,9 @@ from scipy.optimize import minimize
 from investigation import r2_contest_lib as CL
 from investigation.r1_prod_edges import segments
 from investigation.common import save
+from investigation.common import SCRATCH
 
-OUT = Path("/tmp/claude-0/s/041493947802/scratchpad/adj")
+OUT = SCRATCH / "adj"
 SRC = CL.SRC.replace("const f32*LE,\n  const double*th", "const f32*LE,const f32*FF,\n  const double*th")
 SRC = SRC.replace("rho=th[5],nu=th[6];", "rho=th[5],nu=th[6],gam=th[7];")
 SRC = SRC.replace("if(st==0&&i>0){const f32*e=E+(g*NZ+L->Z[out[i-1]])*NA;for(int a=0;a<NA;a++)fa[a]=expf(beta*e[a]);}",

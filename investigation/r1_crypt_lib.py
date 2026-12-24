@@ -31,8 +31,9 @@ from corpus import DATA, parse, verified
 from investigation.common import (
     GRESHKO, Line, generated, gibberish, natural, natural_text, tokens, voynich, words, wrap,
 )
+from investigation.common import SCRATCH
 
-TIMM_RUNS = Path(os.environ.get("TIMM_RUNS", "/tmp/claude-0/s/041493947802/scratchpad/crypt/run"))
+TIMM_RUNS = Path(os.environ.get("TIMM_RUNS", SCRATCH / "crypt/run"))
 DECK = ["alpha"] * 20 + ["beta1"] * 8 + ["beta2"] * 8 + ["beta3"] * 8 + ["gamma1"] * 4 + ["gamma2"] * 4
 
 
